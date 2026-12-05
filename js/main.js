@@ -10,13 +10,13 @@
       hello: "Hello, I'm", discover: "Discover my work", touch: "Get in touch", now: "Currently", updated: "Updated", aboutT: "About me",
       workT: "Selected work", experienceT: "Experience", educationT: "Education", skillsT: "Skills", beyondT: "Beyond work",
       beyondNote: "The person behind the CV.", talk: "Let's talk.", copy: "Copy", copied: "Copied ✓", copyFail: "Select & copy", top: "Back to top ↑",
-      all: "All", goal: "Goal", role: "My role", results: "Results", code: "Code", demo: "Live demo", paper: "Read the thesis",
+      all: "All", goal: "Goal", role: "My role", results: "Results", code: "Code", demo: "Live demo", paper: "Read the note",
       highlight: "Highlight", blog: "Blog", writingT: "Writing", allPostsR: "All posts →", linksTodo: "Liens GitHub / démo à ajouter", photoTodo: "Photo à ajouter : assets/portrait.jpg" },
     fr: { skip: "Aller au contenu", about: "À propos", work: "Projets", experience: "Expériences", education: "Formation", skills: "Compétences", beyond: "Au-delà",
       hello: "Bonjour, je suis", discover: "Découvrir mon travail", touch: "Me contacter", now: "En ce moment", updated: "Mis à jour", aboutT: "Qui suis-je ?",
       workT: "Projets choisis", experienceT: "Expériences", educationT: "Formation", skillsT: "Compétences", beyondT: "Au-delà du parcours",
       beyondNote: "La personne derrière le CV.", talk: "Parlons-en.", copy: "Copier", copied: "Copié ✓", copyFail: "Sélectionne et copie", top: "Haut de page ↑",
-      all: "Tous", goal: "Objectif", role: "Mon rôle", results: "Résultats", code: "Code", demo: "Démo", paper: "Lire la thèse",
+      all: "Tous", goal: "Objectif", role: "Mon rôle", results: "Résultats", code: "Code", demo: "Démo", paper: "Lire la note",
       highlight: "Fait marquant", blog: "Blog", writingT: "Publications", allPostsR: "Toutes les publications →", linksTodo: "Liens GitHub / démo à ajouter", photoTodo: "Photo à ajouter : assets/portrait.jpg" }
   };
   const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} } };
@@ -158,7 +158,7 @@
     <img src="${esc(g.src)}" alt="${esc(plain(g.alt))}" loading="lazy" decoding="async">${has(g.caption) ? `<figcaption>${t(g.caption)}</figcaption>` : ""}</figure>`).join("");
 
   /* ---------- DERNIÈRES PUBLICATIONS ---------- */
-  const posts = (window.POSTS || []).filter((p) => !(LIVE && p.draft)).sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 3);
+  const posts = (window.POSTS || []).filter((p) => !(LIVE && p.draft) && p.home !== false).sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 3);
   $("writing").hidden = !posts.length;
   const fmtDate = (d) => { const [y, m, j] = String(d).split("-").map(Number); return new Date(y, (m || 1) - 1, j || 1).toLocaleDateString(lang === "fr" ? "fr-FR" : "en-GB", j ? { day: "numeric", month: "long", year: "numeric" } : { month: "long", year: "numeric" }); };
   $("latestPosts").innerHTML = posts.map((p) => `<li class="post-item"><a href="article.html?a=${encodeURIComponent(p.slug)}">

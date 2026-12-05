@@ -1,6 +1,6 @@
 **XRP COMME COUCHE DE SETTLEMENT-COLLATERAL**
 
-Thèse d'investissement — Actif neutre de règlement et de collatéral inter-silos dans la nouvelle plomberie financière tokenisée
+Note d'investissement personnelle — Actif neutre de règlement et de collatéral inter-silos dans la nouvelle plomberie financière tokenisée
 
 **Note d'analyse — Juillet 2026**
 

@@ -22,22 +22,14 @@ const NOTE = { fr: "Note d'analyse", en: "Analysis note" };
 
 window.POSTS = [
   {
-    slug: "logique-generale-du-systeme-automne-2026",
-    date: "2026-12-05", lang: "fr", draft: false,
-    type: { fr: "Analyse", en: "Analysis" }, disclaimer: true,
-    title: "Un système sous contrainte : la logique commune à une vingtaine de fiches d'analyse",
-    summary: "Analyse générale du système : dominance fiscale, choc énergétique, crédit privé et IA, maillon français, tokenisation. Toutes les sources citées.",
-    tags: ["Dette souveraine", "Dominance fiscale", "Énergie", "IA"],
-    file: "posts/logique-generale-du-systeme-automne-2026.md"
-  },
-  {
     slug: "these-xrp-correspondent-banking",
     date: "2026-07", lang: "fr", draft: false,
-    type: { fr: "Thèse", en: "Thesis" },
+    type: { fr: "Note d'investissement personnelle", en: "Personal investment note" },
     title: "XRP comme couche de settlement-collateral",
-    summary: "Thèse d'investissement — Actif neutre de règlement et de collatéral inter-silos dans la nouvelle plomberie financière tokenisée.",
+    summary: "Note d'investissement personnelle (2026) — Actif neutre de règlement et de collatéral inter-silos dans la nouvelle plomberie financière tokenisée.",
     tags: ["XRP", "Collatéral", "Tokenisation", "Triffin", "RLUSD"],
     file: "posts/these-xrp-correspondent-banking.md", disclaimer: true,
+    home: false, // pas mis en avant sur l'accueil (reste visible sur blog.html)
     pdf: ""
   }
 ];

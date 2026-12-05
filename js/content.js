@@ -55,10 +55,7 @@ window.SITE = {
                 fr: "En M1 du MSc X-HEC Data Science & AI." } },
       { label: { en: "Next", fr: "Prochaine étape" },
         text: { en: "Sovereign Advisory internship at Rothschild & Co, Paris, in 2027.",
-                fr: "Stage en Sovereign Advisory chez Rothschild & Co, à Paris, en 2027." } },
-      { label: { en: "Writing", fr: "J'écris" },
-        text: { en: "A thesis on XRP as a settlement-collateral layer, now on the blog.",
-                fr: "Une thèse sur le XRP comme couche de settlement-collateral, à lire sur le blog." } }
+                fr: "Stage en Sovereign Advisory chez Rothschild & Co, à Paris, en 2027." } }
     ]
   },
 
@@ -96,22 +93,6 @@ window.SITE = {
 
   /* Projets : featured: true => grande carte en tête. */
   projects: [
-    {
-      // Thèse — texte complet sur la page article.html?a=these-xrp-correspondent-banking
-      title: "XRP comme couche de settlement-collateral",
-      year: "2026",
-      category: { en: "Research", fr: "Recherche" },
-      context: { en: "Thesis", fr: "Thèse" },
-      featured: true,
-      summary: "Thèse d'investissement — Actif neutre de règlement et de collatéral inter-silos dans la nouvelle plomberie financière tokenisée.",
-      problem: "La thèse en trois mots : settlement, collatéral, inter-silos.",
-      role: { en: "Author", fr: "Auteur" },
-      results: "",
-      tech: ["XRP", "Collatéral", "Tokenisation", "Triffin", "RLUSD"],
-      post: "these-xrp-correspondent-banking", // => bouton « Lire la thèse »
-      paper: "",  // ex. "assets/docs/these-xrp.pdf"
-      repo: "", demo: "", image: ""
-    },
     {
       title: { en: "AI stack for a private equity fund", fr: "La pile IA d'un fonds de private equity" },
       year: "2026–27",
@@ -198,6 +179,21 @@ window.SITE = {
       problem: "", role: "",
       results: "[[Un outil livré / un résultat concret]]",
       tech: ["AI", "ML"],
+      repo: "", demo: "", image: ""
+    },
+    {
+      // Note d'investissement personnelle (ex-« thèse ») — texte complet sur la page article.html?a=these-xrp-correspondent-banking
+      title: "XRP comme couche de settlement-collateral",
+      year: "2026",
+      category: { en: "Research", fr: "Recherche" },
+      context: { en: "Personal investment note (2026)", fr: "Note d'investissement personnelle (2026)" },
+      summary: "Note d'investissement personnelle — Actif neutre de règlement et de collatéral inter-silos dans la nouvelle plomberie financière tokenisée.",
+      problem: "",
+      role: { en: "Author", fr: "Auteur" },
+      results: "",
+      tech: ["XRP", "Collatéral", "Tokenisation", "Triffin", "RLUSD"],
+      post: "these-xrp-correspondent-banking", // => bouton « Lire la thèse »
+      paper: "",  // ex. "assets/docs/these-xrp.pdf"
       repo: "", demo: "", image: ""
     }
   ],

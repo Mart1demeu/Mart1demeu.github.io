@@ -176,7 +176,7 @@
   /* ---------- SEO : titre, description, données structurées ---------- */
   const M = S.meta || {};
   if (has(M.title) && !isPh(M.title)) document.title = M.title;
-  if (has(M.description) && !isPh(M.description)) document.querySelector('meta[name="description"]').setAttribute("content", M.description);
+  if (has(M.description) && !isPh(M.description)) document.querySelectorAll('meta[name="description"],meta[property="og:description"]').forEach((m) => m.setAttribute("content", plain(M.description)));
   const ld = document.createElement("script");
   ld.type = "application/ld+json";
   ld.textContent = JSON.stringify({

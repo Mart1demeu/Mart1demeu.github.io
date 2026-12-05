@@ -1,20 +1,53 @@
-> **Note de recherche personnelle — données arrêtées au 5 décembre 2026.** Cette note remplace la version du 19 octobre 2026. Elle s'appuie sur un modèle simplifié de dynamique de la dette, calé sur la trajectoire publiée par le FMI. Ce n'est pas la DSA du FMI. Plusieurs paramètres sont des approximations de l'auteur ; la section « Limites » les détaille.
+> **Note de recherche personnelle — données arrêtées au 5 décembre 2026.** Elle construit quatre scénarios pour la dette publique égyptienne, les confronte aux faits observés, puis relance le modèle avec les données réelles. Le modèle est simplifié et calé sur la trajectoire du FMI ; ce n'est pas la DSA du FMI (voir « Limites »).
 
 ## L'essentiel
 
-- **La sortie du programme FMI se fait sans successeur annoncé.** Les deux facilités expirent le 15 décembre 2026. Le gouvernement affirme ne pas avoir besoin d'un nouveau programme. L'ancrage extérieur des cinq dernières années disparaît donc au moment où le risque régional est au plus haut.
-- **Recalé sur les données observées, le modèle ne voit plus la dette baisser cette année.** Elle se stabilise à 85,7 % du PIB en FY2026/27, contre 82,8 % dans la base du FMI. Elle descend ensuite à 74,3 % en FY2030/31, soit 3,5 points au-dessus de la base. Cette trajectoire est proche du scénario défavorable du FMI. Elle reste loin du scénario de choc militaire, qui atteignait 80,4 %.
-- **Le premier facteur de l'écart est la désinflation, avant le change.** L'inflation reflue plus vite que prévu, ce qui érode moins le stock de dette : l'effet est d'environ +1,5 point de PIB en FY2026/27. La dépréciation de la livre ajoute environ +0,8 point. La hausse des taux et le coût du déploiement militaire ajoutent chacun environ +0,3 à +0,4 point.
-- **Le risque principal reste le refinancement, pas le stock.** Les besoins de financement bruts atteignent environ 38 % du PIB en FY2026/27. Le Trésor emprunte à un an autour de 26 %. Les non-résidents ont vendu environ 2 Md$ de titres en une semaine fin octobre.
-- **Le point de bascule est budgétaire.** Si l'excédent primaire retombe à 4 % du PIB une fois la tutelle du FMI levée, et si la livre glisse vers 58 pour un dollar, la dette finit à 80,8 % en FY2030/31. C'est le niveau du scénario de choc militaire, sans qu'aucune guerre supplémentaire soit nécessaire.
+**En une phrase.** L'Égypte a absorbé le choc de la guerre mieux que prévu, mais elle sort du programme du FMI avec une dette qui ne baisse plus cette année et un refinancement fragile : la suite dépend désormais de sa propre discipline budgétaire.
 
-![Dette publique de l'Égypte en % du PIB : quatre scénarios d'octobre et trajectoire recalée au 5 décembre 2026](posts/media/dsa-egypte-quatre-scenarios-2026/trajectoires-dette.svg)
+**Cinq messages clés**
 
-## Ce qui a changé depuis octobre
+1. **La guerre a eu lieu, le choc de dette non.** Dans le scénario « engagement militaire », la dette montait à 89 % du PIB. L'engagement a eu lieu, mais il est resté défensif et le trafic à Suez a repris. Recalée sur les faits, la dette plafonne à 85,7 %.
+2. **La dette ne baisse plus cette année.** Elle atteint 85,7 % du PIB en 2026/27, contre 82,8 % prévus par le FMI. Elle reprend sa baisse ensuite, vers 74 % en 2030/31.
+3. **Le vrai risque est le refinancement, pas le stock.** L'État doit emprunter chaque année l'équivalent d'environ 38 % du PIB, à un taux proche de 26 % sur un an. Une semaine de sorties des investisseurs étrangers suffit à faire bouger la livre et les taux.
+4. **Le Golfe a fait gagner du temps, sans réduire la dette.** Riyad aurait prolongé son dépôt de 5,3 Md$, mais aucun apport nouveau n'est venu réduire le stock.
+5. **Tout se joue sur l'excédent primaire après le 15 décembre.** S'il reste à 5 % du PIB, la dette descend vers 74 %. S'il tombe à 4 % et que la livre glisse à 58 pour un dollar, elle finit à 81 % : le niveau du scénario de guerre, sans guerre.
 
-La version d'octobre testait quatre scénarios. Sept semaines plus tard, la réalité ne correspond à aucun des quatre. Les comptes extérieurs ressemblent au scénario de base. Le change et les taux ressemblent à une version atténuée du scénario de choc. Le soutien du Golfe améliore le refinancement sans réduire la dette, ce qui éloigne le scénario 4.
+**Trois priorités pour un décideur** *(lecture de l'auteur)*
 
-| Variable | Hypothèse d'octobre | Observé au 5 décembre | Lecture |
+- **Verrouiller l'excédent primaire** à au moins 4,5 à 5 % du PIB dans le budget 2027/28 et dans le programme national 2027–2030.
+- **Allonger la maturité de la dette intérieure**, pour tenir l'objectif officiel d'une baisse de 5 points de PIB des besoins de financement.
+- **Garder un ancrage extérieur, même sans argent.** Un instrument de suivi du FMI sans décaissement, comme l'instrument de coordination des politiques (PCI), rassure les investisseurs à moindre coût politique.
+
+![Dette publique de l'Égypte en % du PIB : quatre scénarios et trajectoire recalée au 5 décembre 2026](posts/media/dsa-egypte-quatre-scenarios-2026/trajectoires-dette.svg)
+
+## La logique en un coup d'œil
+
+La question est simple : l'engagement militaire de l'Égypte aux côtés de l'Arabie saoudite peut-il faire dérailler sa dette ? Le modèle teste quatre scénarios, du plus favorable au plus dur :
+
+- **Base FMI** : la trajectoire du programme, avec une dette qui baisse de 85,6 % à 70,8 % du PIB d'ici 2030/31 ;
+- **Défavorable FMI** : pétrole à 103 $, Suez figé, tourisme en baisse, avec une dette finale de 73,4 % ;
+- **Mer Rouge et engagement militaire** : dépréciation de la livre de 26 %, taux +300 pb, excédent primaire réduit, avec un pic de dette à 89,0 % ;
+- **Choc et soutien saoudien** : le même choc, atténué par 15 Md$ du Golfe affectés au désendettement, avec une dette finale de 74,1 %.
+
+Les faits observés au 5 décembre permettent de trancher entre ces scénarios.
+
+| Question | Ce que disent les scénarios | Ce que montrent les faits | Conclusion |
+| --- | --- | --- | --- |
+| La guerre fait-elle dérailler la dette ? | Oui dans le scénario de choc : pic à 89 % | Engagement défensif, Suez repart, livre +9,7 % au lieu de +26 % | Non à ce stade : pic à 85,7 % |
+| D'où vient le risque ? | Du refinancement plus que du stock | 2 Md$ de sorties en une semaine, taux +100 pb | Confirmé |
+| Le Golfe peut-il compenser ? | Oui : 15 Md$ effaceraient les deux tiers du choc | Dépôt de 5,3 Md$ prolongé, aucun apport | Non : il gagne du temps, sans réduire la dette |
+| Où est le point de bascule ? | Dans un choc extérieur | Le choc extérieur est absorbé, le FMI s'en va | Le point de bascule devient budgétaire |
+| La dette baisse-t-elle en 2026/27 ? | Oui dans la base : 82,8 % | Inflation plus basse, livre plus faible, taux plus hauts | Non : 85,7 %, puis baisse vers 74,3 % en 2030/31 |
+
+Le schéma ci-dessous résume la logique. Le choc régional passe par quatre canaux. Deux pèsent sur la dette : la fuite des capitaux étrangers et le budget. Un l'atténue : les recettes en devises. Le quatrième, le soutien du Golfe, ne joue qu'à moitié.
+
+![Schéma : comment le choc régional se transmet à la dette égyptienne, canal par canal](posts/media/dsa-egypte-quatre-scenarios-2026/schema-transmission.svg)
+
+## Les faits, canal par canal
+
+Cette section détaille les faits derrière chaque canal du schéma. Les comptes extérieurs ressemblent au scénario de base. Le change et les taux ressemblent à une version atténuée du scénario de choc. Le soutien du Golfe améliore le refinancement sans réduire la dette, ce qui éloigne le scénario 4.
+
+| Variable | Hypothèse des scénarios | Observé au 5 décembre | Lecture |
 | --- | --- | --- | --- |
 | Engagement militaire | Scénario 3 : engagement aux côtés de Riyad | Autorisé par le Parlement en octobre ; présence confirmée le 10 novembre, mission « défensive » | Réalisé, sous forme défensive |
 | Livre (EGP pour 1 $) | Base : +6 % sur l'exercice ; choc militaire : +26 % | 49,13 au 30 juin, record à 56,31 le 27 octobre, 53,92 le 4 décembre | +9,7 % depuis juillet : entre la base et le scénario défavorable |
@@ -59,7 +92,7 @@ Le conflit s'est durci en novembre :
 
 **Pourquoi deux chiffres de dépréciation.** Depuis l'avant-guerre, le dollar a pris 12,4 % face à la livre, et jusqu'à 17 % au plus haut d'octobre. Le modèle, lui, raisonne par exercice budgétaire, qui commence le 1ᵉʳ juillet. Le bon point de départ est donc le cours du 30 juin, 49,13. Sur cette base, la hausse est de 9,7 %. La dépréciation subie entre mars et juin appartient à l'exercice 2025/26, déjà intégré au point de départ de 85,6 %.
 
-**Lecture.** La hausse de taux visait d'abord les capitaux étrangers. La banque centrale l'a qualifiée de « préventive », pour contenir l'inflation importée. Elle est intervenue au moment où la livre passait 56 et où les non-résidents vendaient massivement des bons du Trésor. L'inflation, elle, baissait. C'est le canal que la version d'octobre identifiait : le refinancement domestique dépend de la confiance des investisseurs étrangers.
+**Lecture.** La hausse de taux visait d'abord les capitaux étrangers. La banque centrale l'a qualifiée de « préventive », pour contenir l'inflation importée. Elle est intervenue au moment où la livre passait 56 et où les non-résidents vendaient massivement des bons du Trésor. L'inflation, elle, baissait. C'est le canal décisif : le refinancement domestique dépend de la confiance des investisseurs étrangers.
 
 ### Financement officiel
 
@@ -111,6 +144,8 @@ Le recalage ne modifie que les paramètres pour lesquels une donnée observée e
 | Choc + soutien saoudien (15 Md$) | 83,4 % | 83,4 % | 74,1 % | 40,6 % |
 | **Recalé au 5 décembre** | **85,7 %** | **84,3 %** | **74,3 %** | **38,4 %** |
 
+![Pont de la dette 2026/27 : de 82,8 % du PIB dans la base du FMI à 85,7 % dans le scénario recalé](posts/media/dsa-egypte-quatre-scenarios-2026/pont-dette-2026-27.svg)
+
 Pour FY2026/27, la dette recalée se situe 2,9 points au-dessus de la base. Le tableau suivant isole la contribution de chaque paramètre, en faisant varier un seul paramètre à la fois.
 
 | Facteur | Effet sur la dette FY26/27 (pts de PIB) | Effet en FY30/31 |
@@ -128,6 +163,10 @@ Ce résultat va à l'encontre de l'intuition. Pour un pays endetté en monnaie l
 En FY2026/27, l'excédent primaire qui stabiliserait la dette est d'environ 4,8 % du PIB. L'excédent recalé est de 4,7 %. La dette fait donc du sur-place cette année : elle ne baisse plus, mais elle ne s'emballe pas.
 
 ## Sensibilités : ce qui ferait basculer la trajectoire
+
+Après le 15 décembre, deux variables décident de la trajectoire : la discipline budgétaire, que le FMI ne garantira plus, et la livre. L'arbre ci-dessous croise les deux.
+
+![Arbre de décision : selon l'excédent primaire et le cours de la livre, la dette finit entre 74,3 % et 80,8 % du PIB en 2030/31](posts/media/dsa-egypte-quatre-scenarios-2026/arbre-decision.svg)
 
 | Variante (à partir du scénario recalé) | FY26/27 | FY30/31 |
 | --- | --- | --- |

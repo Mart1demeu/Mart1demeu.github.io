@@ -269,6 +269,7 @@ html[lang=fr] .lang [data-l=fr],html[lang=en] .lang [data-l=en]{background:var(-
 .keybox ul{margin-top:.6em}
 .keybox li{font-size:16px;line-height:1.6}
 .keybox li+li{margin-top:.7em}
+.keybox p{margin:.9em 0 .4em}.keybox ol{margin-top:.6em}
 .fig{margin:1.8em 0;padding:16px;border:1px solid var(--line);border-radius:10px;background:#fff}
 .fig img{margin:0 auto!important;width:100%;max-width:560px;height:auto;display:block}
 .fig figcaption{margin-top:10px;font-size:13px;color:var(--muted);text-align:center}

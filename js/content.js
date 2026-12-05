@@ -379,13 +379,13 @@ window.SITE = {
   /* Galerie « Au-delà » : photos compressées, sans métadonnées, dans assets/beyond/.
      caption : lieu ou légende (les [[...]] sont masqués en ligne). */
   gallery: [
-    { src: "assets/beyond/lac-montagnes.jpg", alt: { fr: "Martin assis sur un rocher au-dessus d'un lac entouré de montagnes", en: "Martin sitting on a rock above a lake surrounded by mountains" }, caption: "[[Lieu]]" },
+    { src: "assets/beyond/lac-montagnes.jpg", alt: { fr: "Martin assis sur un rocher au-dessus d'un lac entouré de montagnes", en: "Martin sitting on a rock above a lake surrounded by mountains" }, caption: { fr: "Près du lac de Pushkar, Inde", en: "Near Pushkar Lake, India" } },
     { src: "assets/beyond/drapeaux-prieres.jpg", alt: { fr: "Drapeaux de prières colorés le long d'un chemin", en: "Colourful prayer flags along a path" }, caption: "[[Lieu]]" },
     { src: "assets/beyond/terrasse-lac.jpg", alt: { fr: "Martin sur une terrasse au bord d'un lac, au coucher du soleil", en: "Martin on a lakeside terrace at sunset" }, caption: "[[Lieu]]" },
     { src: "assets/beyond/rugby-hec.jpg", alt: { fr: "L'équipe de rugby d'HEC posant sur le terrain", en: "The HEC rugby team posing on the pitch" }, caption: "Rugby HEC" },
     { src: "assets/beyond/plaine-enneigee.jpg", alt: { fr: "Plaine enneigée avec des yourtes au loin", en: "Snowy plain with yurts in the distance" }, caption: "[[Lieu]]" },
     { src: "assets/beyond/ville-montagne.jpg", alt: { fr: "Ville à flanc de montagne, sommets enneigés au fond", en: "Hillside town with snowy peaks behind" }, caption: "[[Lieu]]" },
-    { src: "assets/beyond/sculpture-glace.jpg", alt: { fr: "Sculpture de glace sur un lac gelé", en: "Ice sculpture on a frozen lake" }, caption: "[[Lieu]]" },
+    { src: "assets/beyond/sculpture-glace.jpg", alt: { fr: "Sculpture de glace sur un lac gelé", en: "Ice sculpture on a frozen lake" }, caption: { fr: "Lac Baïkal, février 2021", en: "Lake Baikal, February 2021" } },
     { src: "assets/beyond/coucher-soleil-eau.jpg", alt: { fr: "Coucher de soleil sur l'eau, une barque au loin", en: "Sunset over water, a boat in the distance" }, caption: "[[Lieu]]" },
     { src: "assets/beyond/coucher-soleil-collines.jpg", alt: { fr: "Coucher de soleil sur des collines boisées", en: "Sunset over wooded hills" }, caption: "[[Lieu]]" }
   ],

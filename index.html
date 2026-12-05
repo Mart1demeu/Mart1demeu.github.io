@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Martin Demeulenaere — Finance &amp; AI</title>
+<meta name="description" content="Martin Demeulenaere — HEC Paris, X-HEC Data Science &amp; AI. Finance and AI engineering: projects, experience and education.">
+<meta name="author" content="Martin Demeulenaere">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Martin Demeulenaere — Finance &amp; AI">
+<meta property="og:description" content="Projects, experience and the person behind the CV.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1f3a'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' text-anchor='middle' fill='%23fff'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="alternate" hreflang="fr" href="https://mart1demeu.github.io/?lang=fr">
+<link rel="alternate" hreflang="en" href="https://mart1demeu.github.io/?lang=en">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Back to top"><span class="mono">M</span><span id="navName">Martin</span></a>
+  <nav class="links scroll" aria-label="Sections">
+    <a href="#about" data-i18n="about">About</a>
+    <a href="#work" data-i18n="work">Work</a>
+    <a href="#experience" data-i18n="experience">Experience</a>
+    <a href="#education" data-i18n="education">Education</a>
+    <a href="#skills" data-i18n="skills">Skills</a>
+    <a href="#beyond" data-i18n="beyond">Beyond</a>
+    <a href="#contact" class="cta">Contact</a>
+  </nav>
+  <button class="lang" id="langBtn" type="button" aria-label="Changer de langue / Switch language"><span data-l="fr">FR</span><span data-l="en">EN</span></button>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero band" id="top">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <p class="hello" data-i18n="hello">Hello, I'm</p>
+        <h1 class="name"><span id="firstName">Martin</span> <span id="lastName" class="last"></span></h1>
+        <p class="tagline" id="tagline"></p>
+        <ul class="chips" id="interests" aria-label="Areas of interest"></ul>
+        <p class="where"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><span id="location"></span></p>
+        <div class="actions">
+          <a class="btn primary" href="#work" data-i18n="discover">Discover my work</a>
+          <a class="btn ghost" href="#contact" data-i18n="touch">Get in touch</a>
+        </div>
+        <ul class="socials" id="heroSocials" aria-label="Profiles"></ul>
+      </div>
+      <figure class="portrait" id="portrait"></figure>
+    </div>
+  </section>
+
+  <!-- CURRENTLY -->
+  <section class="now band" id="now" aria-labelledby="nowTitle">
+    <div class="wrap now-grid">
+      <div class="now-head">
+        <h2 id="nowTitle" class="h2" data-i18n="now">Currently</h2>
+        <p class="muted" id="nowUpdated"></p>
+      </div>
+      <dl class="now-list" id="nowList"></dl>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="band" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap about">
+      <h2 id="aboutTitle" class="h2" data-i18n="aboutT">About me</h2>
+      <div class="about-body">
+        <p class="lead" id="aboutLead"></p>
+        <div class="about-cols" id="aboutParas"></div>
+        <ol class="steps" id="steps" aria-label="Path"></ol>
+      </div>
+      <dl class="facts" id="facts"></dl>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="band work" id="work" aria-labelledby="workTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="workTitle" class="h2" data-i18n="workT">Selected work</h2>
+        <div class="filters" id="filters" role="toolbar" aria-label="Filter projects"></div>
+      </div>
+      <div class="projects" id="projects"></div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="band" id="experience" aria-labelledby="expTitle">
+    <div class="wrap">
+      <h2 id="expTitle" class="h2" data-i18n="experienceT">Experience</h2>
+      <ol class="timeline" id="timeline"></ol>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="band alt" id="education" aria-labelledby="eduTitle">
+    <div class="wrap">
+      <h2 id="eduTitle" class="h2" data-i18n="educationT">Education</h2>
+      <div class="edu" id="edu"></div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="band" id="skills" aria-labelledby="skillsTitle">
+    <div class="wrap">
+      <h2 id="skillsTitle" class="h2" data-i18n="skillsT">Skills</h2>
+      <div class="skills" id="skillGrid"></div>
+    </div>
+  </section>
+
+  <!-- BEYOND -->
+  <section class="band beyond" id="beyond" aria-labelledby="beyondTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="beyondTitle" class="h2" data-i18n="beyondT">Beyond work</h2>
+        <p class="muted sec-note" data-i18n="beyondNote">The person behind the CV.</p>
+      </div>
+      <div class="tiles" id="tiles"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact band" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap contact-grid">
+      <h2 id="contactTitle" class="big" data-i18n="talk">Let's talk.</h2>
+      <div>
+        <p class="pitch" id="pitch"></p>
+        <div class="mailrow">
+          <a class="mail" id="mail" href="#"></a>
+          <button class="copy" id="copyMail" type="button" data-i18n="copy">Copy</button>
+        </div>
+        <ul class="socials light" id="contactSocials" aria-label="Profiles"></ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <span id="footName">© Martin</span>
+    <a href="#top" data-i18n="top">Back to top ↑</a>
+  </div>
+</footer>
+
+<div class="phbar" id="phbar" hidden>
+  <span id="phCount"></span>
+  <button type="button" id="phToggle">Masquer les repères</button>
+</div>
+
+<script src="js/content.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

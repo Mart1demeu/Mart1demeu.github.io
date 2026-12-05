@@ -23,10 +23,10 @@ const NOTE = { fr: "Note d'analyse", en: "Analysis note" };
 window.POSTS = [
   {
     slug: "dsa-egypte-quatre-scenarios-2026",
-    date: "2026-10", lang: "fr", draft: false,
+    date: "2026-12-05", lang: "fr", draft: false,
     type: { fr: "Note souveraine", en: "Sovereign note" },
-    title: "Égypte : quatre scénarios pour la dette publique (2026–2031)",
-    summary: "Un mini-modèle de soutenabilité de la dette, calé sur la trajectoire du FMI. Il teste un choc mer Rouge avec engagement militaire, avec ou sans soutien du Golfe.",
+    title: "Égypte : la dette publique à la sortie du programme FMI",
+    summary: "Quatre scénarios recalés sur les données au 5 décembre 2026. La dette ne baisse plus cette année, le refinancement reste le risque principal, et la discipline budgétaire de l'après-FMI décidera de la trajectoire.",
     tags: ["Dette souveraine", "Égypte", "FMI", "Analyse de soutenabilité"],
     file: "posts/dsa-egypte-quatre-scenarios-2026.md"
   },

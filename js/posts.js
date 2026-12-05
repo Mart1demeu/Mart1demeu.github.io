@@ -33,10 +33,10 @@ window.POSTS = [
   },
   {
     slug: "these-xrp-correspondent-banking",
-    date: "2026-07", lang: "fr", draft: false,
+    date: "2026-12-05", lang: "fr", draft: false,
     type: { fr: "Note d'investissement personnelle", en: "Personal investment note" },
-    title: "XRP comme couche de settlement-collateral",
-    summary: "Note d'investissement personnelle (2026) — Actif neutre de règlement et de collatéral inter-silos dans la nouvelle plomberie financière tokenisée.",
+    title: "XRP, ou le pari d'un collatéral qui n'est la dette de personne",
+    summary: "La tokenisation accélère la finance mais supprime ses amortisseurs, et les rails numériques se multiplient sans se parler. Un actif neutre pourrait les relier. XRP a le profil du poste ; il n'a pas encore le contrat.",
     tags: ["XRP", "Collatéral", "Tokenisation", "Triffin", "RLUSD"],
     file: "posts/these-xrp-correspondent-banking.md", disclaimer: true,
     home: false, // pas mis en avant sur l'accueil (reste visible sur blog.html)

@@ -65,8 +65,58 @@
       body.innerHTML = ph(clean);
       body.querySelectorAll("table").forEach((tb) => { const w = document.createElement("div"); w.className = "scroll"; tb.replaceWith(w); w.appendChild(tb); });
       body.querySelectorAll('a[href^="http"]').forEach((a) => { a.target = "_blank"; a.rel = "noopener"; });
+      enhance(body);
     } catch { body.innerHTML = `<p class="muted">${u("loadErr")}</p>`; }
   };
+
+  /* ---------- mise en forme des articles ---------- */
+  const slug = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const enhance = (body) => {
+    // 1. note d'en-tête : premier bloc de citation
+    const first = body.firstElementChild;
+    if (first && first.tagName === "BLOCKQUOTE") first.classList.add("note");
+    // 2. encadré « L'essentiel »
+    body.querySelectorAll("h2").forEach((h) => {
+      if (/^(l.essentiel|en bref|key takeaways|synth[eè]se ex[eé]cutive)/i.test(h.textContent.trim())) {
+        const box = document.createElement("section"); box.className = "keybox";
+        h.before(box); box.appendChild(h);
+        const stop = (el) => !el || /^H[12]$/.test(el.tagName) || (el.tagName === "P" && el.querySelector("img"));
+        while (!stop(box.nextElementSibling)) box.appendChild(box.nextElementSibling);
+      }
+    });
+    // 3. images seules -> figures avec légende
+    body.querySelectorAll("p > img:only-child").forEach((img) => {
+      const fig = document.createElement("figure"); fig.className = "fig";
+      img.parentElement.replaceWith(fig); fig.appendChild(img);
+      if (img.alt) { const c = document.createElement("figcaption"); c.textContent = img.alt; fig.appendChild(c); }
+    });
+    // 4. tableaux : colonnes chiffrées alignées à droite, ligne de total
+    body.querySelectorAll("table").forEach((tb) => {
+      const rows = [...tb.rows];
+      const n = rows[0] ? rows[0].cells.length : 0;
+      for (let c = 1; c < n; c++) {
+        const cells = rows.slice(1).map((r) => r.cells[c]).filter(Boolean);
+        if (cells.length && cells.every((td) => /^[\s−+\-–]*[\d.,]+\s*(%|pts?|pb|Md\$|\$)?(\s*\(.*\))?\s*$/.test(td.textContent.trim()))) rows.forEach((r) => r.cells[c] && r.cells[c].classList.add("num"));
+      }
+      const last = rows[rows.length - 1];
+      if (last && last.cells[0] && last.cells[0].querySelector("strong")) last.classList.add("total");
+    });
+    // 5. sommaire
+    const hs = [...body.querySelectorAll("h2")];
+    hs.forEach((h) => { if (!h.id) h.id = slug(h.textContent); });
+    const toc = $("toc");
+    if (toc && hs.length >= 3) {
+      toc.innerHTML = `<details open><summary>${lang === "fr" ? "Sommaire" : "Contents"}</summary><ol>${hs.map((h) => `<li><a href="#${h.id}">${esc(h.textContent)}</a></li>`).join("")}</ol></details>`;
+      toc.hidden = false;
+      if (matchMedia("(max-width:1099px)").matches) toc.querySelector("details").open = false;
+      const links = [...toc.querySelectorAll("a")];
+      const obs = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) links.forEach((a) => a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id)); }), { rootMargin: "-20% 0px -70% 0px" });
+      hs.forEach((h) => obs.observe(h));
+    }
+  };
+  // barre de progression de lecture
+  const bar = $("progress");
+  if (bar) addEventListener("scroll", () => { const h = document.documentElement; bar.style.transform = `scaleX(${Math.min(1, h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight))})`; }, { passive: true });
 
   const render = () => {
     document.documentElement.lang = lang;

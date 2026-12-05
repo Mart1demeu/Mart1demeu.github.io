@@ -154,6 +154,8 @@
   $("tiles").innerHTML = (S.beyond || []).map((b, i) => `<article class="tile">
     <div class="pic">${img(b.image, b.title)}</div>
     <p class="k">${t(b.kind)}</p><h3>${t(b.title)}</h3><p>${t(b.text)}</p></article>`).join("");
+  $("gallery").innerHTML = (S.gallery || []).filter((g) => okUrl(g.src)).map((g) => `<figure class="ph-item">
+    <img src="${esc(g.src)}" alt="${esc(plain(g.alt))}" loading="lazy" decoding="async">${has(g.caption) ? `<figcaption>${t(g.caption)}</figcaption>` : ""}</figure>`).join("");
 
   /* ---------- DERNIÈRES PUBLICATIONS ---------- */
   const posts = (window.POSTS || []).filter((p) => !(LIVE && p.draft)).sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 3);

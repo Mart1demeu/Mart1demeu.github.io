@@ -10,6 +10,7 @@
      ou un objet { fr: "…", en: "…" }. Le bouton FR/EN du menu bascule.
    • Pour ajouter un projet / une expérience : copie un bloc { ... } existant.
    • Images : dépose-les dans /assets et indique le chemin, ex. "assets/moi.jpg".
+   • Logos : assets/logos/…  — logo: "chemin" ou logo: ["logo1", "logo2"].
    ========================================================================= */
 
 window.SITE = {
@@ -205,6 +206,7 @@ window.SITE = {
   experience: [
     {
       org: "Rothschild & Co",
+      logo: "assets/logos/rothschild.png",
       role: { en: "Intern, Sovereign Advisory", fr: "Stagiaire, Sovereign Advisory" },
       dates: "2027",
       location: "Paris",
@@ -214,6 +216,7 @@ window.SITE = {
     },
     {
       org: "Orso Partners",
+      logo: "assets/logos/orso-partners.png",
       role: "Founding GenAI Engineer",
       dates: { en: "Sep 2026 – Feb 2027", fr: "sept. 2026 – févr. 2027" },
       location: "Paris",
@@ -228,6 +231,7 @@ window.SITE = {
     },
     {
       org: "HEC Junior Conseil × Mistral AI",
+      logo: ["assets/logos/mistral-ai.png", "assets/logos/hec-junior-conseil.png"],
       role: "AI Engineer",
       dates: { en: "May 2026 – Aug 2026", fr: "mai 2026 – août 2026" },
       location: "Paris",
@@ -241,6 +245,7 @@ window.SITE = {
     },
     {
       org: "Société Générale CIB",
+      logo: "assets/logos/societe-generale.png",
       role: { en: "Project Finance Analyst · ECA Financing", fr: "Analyste Project Finance · Financements ECA" },
       dates: { en: "Jan 2026 – Jul 2026", fr: "janv. 2026 – juil. 2026" },
       location: "Paris",
@@ -254,6 +259,7 @@ window.SITE = {
     },
     {
       org: "Accuracy",
+      logo: "assets/logos/accuracy.png",
       role: { en: "Financial Advisory Analyst", fr: "Analyste Financial Advisory" },
       dates: { en: "Aug 2025 – Dec 2025", fr: "août 2025 – déc. 2025" },
       location: { en: "New Delhi, India", fr: "New Delhi, Inde" },
@@ -270,6 +276,7 @@ window.SITE = {
   education: [
     {
       school: "École polytechnique × HEC Paris",
+      logo: ["assets/logos/polytechnique.png", "assets/logos/hec-paris.png"],
       degree: { en: "X-HEC MSc", fr: "MSc X-HEC" },
       field: "Data Science & AI",
       dates: "2026 – 2028",
@@ -279,6 +286,7 @@ window.SITE = {
     },
     {
       school: "HEC Paris",
+      logo: "assets/logos/hec-paris.png",
       degree: { en: "Grande École Program (MiM)", fr: "Programme Grande École (MiM)" },
       field: "",
       dates: "2023 – 2028",
@@ -288,6 +296,7 @@ window.SITE = {
     },
     {
       school: "Université Paris-Saclay",
+      logo: "assets/logos/paris-saclay.png",
       degree: { en: "BSc in Fundamental Mathematics", fr: "Licence de mathématiques fondamentales" },
       field: "",
       dates: "2023 – 2024",
@@ -297,6 +306,7 @@ window.SITE = {
     },
     {
       school: "Lycée Henri-IV",
+      logo: "assets/logos/henri-iv.png",
       degree: { en: "Preparatory class B/L", fr: "Classe préparatoire B/L" },
       field: "",
       dates: "2021 – 2023",

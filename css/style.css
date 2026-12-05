@@ -159,6 +159,15 @@ html[lang=fr] .lang [data-l=fr],html[lang=en] .lang [data-l=en]{background:var(-
 .tl .hl{border-left:2px solid var(--accent);padding:2px 0 2px 14px;margin-bottom:12px;font-size:15px}
 .tl .hl b{color:var(--ink);font-weight:600}
 
+/* logos */
+.logos{display:flex;gap:8px;flex:none}
+.logo{display:flex;align-items:center;justify-content:center;overflow:hidden;width:120px;height:56px;padding:8px 12px;background:#fff;border:1px solid var(--line);border-radius:8px}
+.logo img{width:100%;height:100%;object-fit:contain}
+.logo.sq{width:56px;padding:5px}
+.tl .head{display:flex;gap:16px;align-items:center;margin-bottom:12px}
+.tl .head .org{margin-bottom:0}
+.edu .logos{margin-bottom:10px}
+
 /* education */
 .alt{background:var(--soft)}
 .edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
@@ -219,6 +228,9 @@ html[lang=fr] .lang [data-l=fr],html[lang=en] .lang [data-l=en]{background:var(-
   .steps li{padding-bottom:12px}
 }
 @media (max-width:600px){
+  .logo{width:96px;height:46px;padding:6px 8px}
+  .logo.sq{width:46px;padding:4px}
+  .tl .head{flex-wrap:wrap}
   .tl{grid-template-columns:minmax(0,1fr);gap:8px}
   .phbar{left:8px;right:8px;justify-content:space-between}
   .portrait{max-width:120px;border-radius:8px}

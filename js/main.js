@@ -114,13 +114,20 @@
     </article>`;
   }).join("");
 
+  const logos = (l, name) => {
+    const list = (Array.isArray(l) ? l : [l]).filter(okUrl);
+    return list.length ? `<div class="logos">${list.map((src) => `<span class="logo"><img src="${esc(src)}" alt="${esc(plain(name))}" loading="lazy"></span>`).join("")}</div>` : "";
+  };
+
   /* ---------- EXPERIENCE ---------- */
   $("timeline").innerHTML = (S.experience || []).map((e) => `<li class="tl">
     <div class="when"><b>${t(e.dates)}</b>${t(e.location)}</div>
     <span class="dot" aria-hidden="true"></span>
     <div class="what">
+      <div class="head">${logos(e.logo, e.org)}<div>
       <h3>${t(e.role)}</h3>
       <p class="org">${t(e.org)}${has(e.type) ? ` <span>· ${t(e.type)}</span>` : ""}</p>
+      </div></div>
       <ul class="m">${(e.missions || []).map((m) => `<li>${t(m)}</li>`).join("")}</ul>
       ${has(e.highlight) ? `<p class="hl"><b>${u("highlight")}</b> ${t(e.highlight)}</p>` : ""}
       <ul class="tags" aria-label="Skills developed">${(e.skills || []).filter(has).map((s) => `<li>${t(s)}</li>`).join("")}</ul>
@@ -128,6 +135,7 @@
 
   /* ---------- EDUCATION ---------- */
   $("edu").innerHTML = (S.education || []).map((e) => `<article>
+    ${logos(e.logo, e.school)}
     <p class="d">${t(e.dates)} · ${t(e.location)}</p>
     <h3>${t(e.school)}</h3>
     <p class="deg">${t(e.degree)}${has(e.field) ? ` — ${t(e.field)}` : ""}</p>
@@ -172,6 +180,11 @@
   const n = document.querySelectorAll("main .ph").length;
   $("phbar").hidden = !n;
   $("phCount").textContent = `${n} éléments à compléter`;
+  // logos carrés ou verticaux : cadre plus étroit
+  document.querySelectorAll(".logo img").forEach((im) => {
+    const fit = () => { if (im.naturalWidth && im.naturalWidth / im.naturalHeight < 1.4) im.parentElement.classList.add("sq"); };
+    if (im.complete) fit(); else im.addEventListener("load", fit);
+  });
   }; // fin render()
 
   render();

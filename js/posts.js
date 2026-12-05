@@ -22,6 +22,15 @@ const NOTE = { fr: "Note d'analyse", en: "Analysis note" };
 
 window.POSTS = [
   {
+    slug: "dsa-egypte-quatre-scenarios-2026",
+    date: "2026-10", lang: "fr", draft: false,
+    type: { fr: "Note souveraine", en: "Sovereign note" },
+    title: "Égypte : quatre scénarios pour la dette publique (2026–2031)",
+    summary: "Un mini-modèle de soutenabilité de la dette, calé sur la trajectoire du FMI. Il teste un choc mer Rouge avec engagement militaire, avec ou sans soutien du Golfe.",
+    tags: ["Dette souveraine", "Égypte", "FMI", "Analyse de soutenabilité"],
+    file: "posts/dsa-egypte-quatre-scenarios-2026.md"
+  },
+  {
     slug: "these-xrp-correspondent-banking",
     date: "2026-07", lang: "fr", draft: false,
     type: { fr: "Note d'investissement personnelle", en: "Personal investment note" },

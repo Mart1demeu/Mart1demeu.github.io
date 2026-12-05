@@ -1,231 +1,68 @@
-> **Note de recherche personnelle — données arrêtées au 5 décembre 2026.** Elle construit quatre scénarios pour la dette publique égyptienne, les confronte aux faits observés, puis relance le modèle avec les données réelles. Le modèle est simplifié et calé sur la trajectoire du FMI ; ce n'est pas la DSA du FMI (voir « Limites »).
+> **Note de recherche personnelle, données arrêtées au 5 décembre 2026.** Les projections viennent d'un modèle simplifié de la dette publique, calé sur les chiffres du FMI. La méthode, les hypothèses et les limites sont détaillées en fin d'article.
 
-## L'essentiel
+Le 10 novembre, à Paris, en marge d'une réunion des ministres du G7, Badr Abdelatty a dit tout haut ce que beaucoup savaient déjà. « Nous avons des troupes en Arabie saoudite depuis plusieurs mois, à des fins défensives », a reconnu le ministre égyptien des Affaires étrangères sur France 24. Puis il a ajouté : « La sécurité de l'Arabie saoudite est la sécurité de l'Égypte. » Pour un pays qui doit emprunter chaque année l'équivalent de 38 % de son PIB, l'aveu avait de quoi inquiéter ses créanciers. Un mois plus tard, ils ont plutôt des raisons d'être rassurés. Pour l'instant.
 
-**En une phrase.** L'Égypte a absorbé le choc de la guerre mieux que prévu, mais elle sort du programme du FMI avec une dette qui ne baisse plus cette année et un refinancement fragile : la suite dépend désormais de sa propre discipline budgétaire.
-
-**Cinq messages clés**
-
-1. **La guerre a eu lieu, le choc de dette non.** Dans le scénario « engagement militaire », la dette montait à 89 % du PIB. L'engagement a eu lieu, mais il est resté défensif et le trafic à Suez a repris. Recalée sur les faits, la dette plafonne à 85,7 %.
-2. **La dette ne baisse plus cette année.** Elle atteint 85,7 % du PIB en 2026/27, contre 82,8 % prévus par le FMI. Elle reprend sa baisse ensuite, vers 74 % en 2030/31.
-3. **Le vrai risque est le refinancement, pas le stock.** L'État doit emprunter chaque année l'équivalent d'environ 38 % du PIB, à un taux proche de 26 % sur un an. Une semaine de sorties des investisseurs étrangers suffit à faire bouger la livre et les taux.
-4. **Le Golfe a fait gagner du temps, sans réduire la dette.** Riyad aurait prolongé son dépôt de 5,3 Md$, mais aucun apport nouveau n'est venu réduire le stock.
-5. **Tout se joue sur l'excédent primaire après le 15 décembre.** S'il reste à 5 % du PIB, la dette descend vers 74 %. S'il tombe à 4 % et que la livre glisse à 58 pour un dollar, elle finit à 81 % : le niveau du scénario de guerre, sans guerre.
-
-**Trois priorités pour un décideur** *(lecture de l'auteur)*
-
-- **Verrouiller l'excédent primaire** à au moins 4,5 à 5 % du PIB dans le budget 2027/28 et dans le programme national 2027–2030.
-- **Allonger la maturité de la dette intérieure**, pour tenir l'objectif officiel d'une baisse de 5 points de PIB des besoins de financement.
-- **Garder un ancrage extérieur, même sans argent.** Un instrument de suivi du FMI sans décaissement, comme l'instrument de coordination des politiques (PCI), rassure les investisseurs à moindre coût politique.
+Sur le papier, la guerre aurait dû coûter cher. Un modèle simple de la dette publique, calé sur les projections du FMI, en donne la mesure. Si l'engagement militaire s'était accompagné d'une chute de la livre, d'une flambée des taux et de recettes en berne, la dette serait montée de 85,6 % du PIB à 89 % en 2027/28, au lieu de reculer vers 81 % comme le prévoit le Fonds. (L'exercice budgétaire égyptien court de juillet à juin.) Rien de tel ne s'est produit. Recalé sur les données observées au 5 décembre, le même modèle place la dette à 85,7 % cette année. Elle ne baisse plus, mais elle ne s'envole pas.
 
 ![Dette publique de l'Égypte en % du PIB : quatre scénarios et trajectoire recalée au 5 décembre 2026](posts/media/dsa-egypte-quatre-scenarios-2026/trajectoires-dette.svg)
 
-## La logique en un coup d'œil
+## Suez respire
 
-La question est simple : l'engagement militaire de l'Égypte aux côtés de l'Arabie saoudite peut-il faire dérailler sa dette ? Le modèle teste quatre scénarios, du plus favorable au plus dur :
-
-- **Base FMI** : la trajectoire du programme, avec une dette qui baisse de 85,6 % à 70,8 % du PIB d'ici 2030/31 ;
-- **Défavorable FMI** : pétrole à 103 $, Suez figé, tourisme en baisse, avec une dette finale de 73,4 % ;
-- **Mer Rouge et engagement militaire** : dépréciation de la livre de 26 %, taux +300 pb, excédent primaire réduit, avec un pic de dette à 89,0 % ;
-- **Choc et soutien saoudien** : le même choc, atténué par 15 Md$ du Golfe affectés au désendettement, avec une dette finale de 74,1 %.
-
-Les faits observés au 5 décembre permettent de trancher entre ces scénarios.
-
-| Question | Ce que disent les scénarios | Ce que montrent les faits | Conclusion |
-| --- | --- | --- | --- |
-| La guerre fait-elle dérailler la dette ? | Oui dans le scénario de choc : pic à 89 % | Engagement défensif, Suez repart, livre +9,7 % au lieu de +26 % | Non à ce stade : pic à 85,7 % |
-| D'où vient le risque ? | Du refinancement plus que du stock | 2 Md$ de sorties en une semaine, taux +100 pb | Confirmé |
-| Le Golfe peut-il compenser ? | Oui : 15 Md$ effaceraient les deux tiers du choc | Dépôt de 5,3 Md$ prolongé, aucun apport | Non : il gagne du temps, sans réduire la dette |
-| Où est le point de bascule ? | Dans un choc extérieur | Le choc extérieur est absorbé, le FMI s'en va | Le point de bascule devient budgétaire |
-| La dette baisse-t-elle en 2026/27 ? | Oui dans la base : 82,8 % | Inflation plus basse, livre plus faible, taux plus hauts | Non : 85,7 %, puis baisse vers 74,3 % en 2030/31 |
-
-Le schéma ci-dessous résume la logique. Le choc régional passe par quatre canaux. Deux pèsent sur la dette : la fuite des capitaux étrangers et le budget. Un l'atténue : les recettes en devises. Le quatrième, le soutien du Golfe, ne joue qu'à moitié.
-
-![Schéma : comment le choc régional se transmet à la dette égyptienne, canal par canal](posts/media/dsa-egypte-quatre-scenarios-2026/schema-transmission.svg)
-
-## Les faits, canal par canal
-
-Cette section détaille les faits derrière chaque canal du schéma. Les comptes extérieurs ressemblent au scénario de base. Le change et les taux ressemblent à une version atténuée du scénario de choc. Le soutien du Golfe améliore le refinancement sans réduire la dette, ce qui éloigne le scénario 4.
-
-| Variable | Hypothèse des scénarios | Observé au 5 décembre | Lecture |
-| --- | --- | --- | --- |
-| Engagement militaire | Scénario 3 : engagement aux côtés de Riyad | Autorisé par le Parlement en octobre ; présence confirmée le 10 novembre, mission « défensive » | Réalisé, sous forme défensive |
-| Livre (EGP pour 1 $) | Base : +6 % sur l'exercice ; choc militaire : +26 % | 49,13 au 30 juin, record à 56,31 le 27 octobre, 53,92 le 4 décembre | +9,7 % depuis juillet : entre la base et le scénario défavorable |
-| Taux directeur | Choc : +300 pb sur les émissions | +100 pb le 29 octobre (dépôt à 20 %, prêt à 21 %) | Resserrement préventif, plus modéré que le choc |
-| Inflation urbaine | FMI : environ 16,7 % en moyenne au S2 2026 | 12,7 % en octobre (13,9 % en septembre) | Plus basse que prévu |
-| Canal de Suez | Défavorable FMI : recettes figées | 724 M$ en octobre, 780 M$ en novembre | Contredit le scénario défavorable |
-| Pétrole (Brent) | Défavorable FMI : 103 $ | Environ 90 à 96 $ fin novembre | Moins pénalisant que prévu |
-| Soutien du Golfe | Scénario 4 : 15 Md$ affectés au désendettement | Aucun paquet annoncé ; prolongation du dépôt saoudien de 5,3 Md$ rapportée par une seule source | Le scénario 4 ne s'est pas matérialisé |
-
-### Front militaire et mer Rouge
-
-**Faits.** Le 17 octobre, le président al-Sissi s'est dit prêt à soutenir militairement l'Arabie saoudite. Le Parlement a autorisé l'envoi de forces le même mois. Le 10 novembre, sur France 24, le ministre des Affaires étrangères Badr Abdelatty a confirmé que des forces égyptiennes étaient déjà présentes dans le royaume depuis plusieurs mois. Leur mission est officiellement défensive : protéger des « sites sensibles », dont les lieux saints. Ni les effectifs ni les équipements n'ont été publiés.
-
-Le conflit s'est durci en novembre :
-- **9 novembre** : Riyad signale une nouvelle attaque contre l'oléoduc Est-Ouest, dans la région de Médine. L'incendie est limité et l'exploitation n'est pas interrompue. Cet oléoduc achemine environ 4 millions de barils par jour vers Yanbu, en contournement d'Ormuz. Les Houthis revendiquent aussi une frappe sur une installation d'Aramco à Yanbu, que Riyad n'a pas confirmée.
-- **15 novembre** : les forces alliées au gouvernement yéménite quittent les abords de Bab el-Mandeb pour défendre Aden.
-- **Fin novembre** : les Houthis menacent Djeddah et l'ensemble des ports saoudiens de la mer Rouge si la coalition frappe Hodeïda. Ils appellent les armateurs à en retirer leurs navires. La coalition annonce une opération contre le port de Hodeïda.
-
-**Lecture.** L'Égypte est désormais partie au conflit aux yeux des Houthis. Pourtant, le trafic à Suez repart. Cette reprise repose sur la retenue des Houthis envers les navires qui transitent, pas sur une sécurisation de la zone. Elle peut donc s'inverser du jour au lendemain.
-
-### Énergie
-
-**Faits.** Le Brent a perdu près de 19 % en novembre et clôturait autour de 90 à 96 $ le 30 novembre, selon l'échéance. C'est moins que les 103 $ du scénario défavorable du FMI. Le gaz pèse davantage. Le ministère du Pétrole avait budgété environ 10,1 Md$ d'importations de GNL pour l'exercice 2026/27. Il en avait déjà dépensé 5,8 Md$ au 6 octobre. Pour limiter la facture, le gouvernement a réduit d'un tiers les livraisons de gaz aux producteurs d'engrais début novembre, après une première baisse de 20 %.
-
-**Lecture.** Le pétrole soulage le compte courant, mais le GNL l'alourdit. Le dépassement probable du budget gazier est l'un des canaux par lesquels le solde primaire peut glisser sous 5 %.
-
-### Comptes extérieurs
+La première raison tient au canal. Malgré les menaces houthies, Suez a encaissé 780 M$ en novembre, deux fois plus qu'un an plus tôt, selon Osama Rabie, qui préside l'Autorité du canal. C'est 91 % de la moyenne mensuelle de 2023, l'année record. Le pétrole aide aussi : le Brent a perdu près de 19 % en novembre et finit le mois entre 90 et 96 $ le baril, loin des 103 $ du scénario noir du FMI. Les réserves de change ont atteint 57,5 Md$ fin octobre, un record.
 
 ![Recettes mensuelles du canal de Suez, en millions de dollars](posts/media/dsa-egypte-quatre-scenarios-2026/suez-recettes-2026.svg)
 
-**Faits.**
-- **Suez.** Les recettes ont atteint 724 M$ en octobre et 780 M$ en novembre, soit +105 % sur un an. Novembre représente 91 % de la moyenne mensuelle de 2023, l'année record (10,25 Md$).
-- **Réserves.** Les réserves nettes ont atteint 57,5 Md$ fin octobre, un record. Les chiffres de novembre ne sont pas encore publiés.
-- **Besoins extérieurs.** Le rapport du FMI de juillet projette des besoins de financement extérieurs d'environ 32,6 Md$.
-- **Accès au marché.** Le 3 novembre, le Trésor a levé 500 M$ en rouvrant deux obligations en dollars existantes (échéances 2030 et 2033). Le marché reste ouvert, mais pour de petits montants.
+Cette embellie reste fragile. Elle repose sur la retenue des Houthis envers les navires en transit, pas sur une sécurisation de la zone. Le 15 novembre, les forces yéménites alliées de Riyad ont quitté les abords du détroit de Bab el-Mandeb pour défendre Aden. Quelques jours plus tard, Yahya Saree, le porte-parole militaire des Houthis, promettait de faire de Djeddah et des autres ports saoudiens de la mer Rouge des « cibles ». Aux yeux des rebelles yéménites, l'Égypte est désormais partie au conflit. Un seul navire touché suffirait à renverser la tendance.
 
-### Change, taux et inflation
+## Le prix de la confiance
+
+Le vrai point faible de l'Égypte n'est pas le montant de sa dette, mais son renouvellement. L'État emprunte surtout à court terme et en livres, auprès des banques locales et d'investisseurs étrangers attirés par des rendements élevés. Fin octobre, ces derniers ont pris peur. Entre le 18 et le 22, ils ont vendu pour 115 Md EGP de titres d'État, environ 2 Md$, et le dollar a touché 56,31 livres le 27, un record.
+
+Deux jours plus tard, la banque centrale relevait ses taux de 100 points de base, à 20 % : sa première hausse depuis mars 2024. Elle a parlé d'une « mesure préventive » contre l'inflation importée. L'inflation, pourtant, reculait déjà, à 12,7 % en octobre. Le message s'adressait surtout aux capitaux étrangers. Mohamed Abdel Aal, banquier au Caire, y a vu une décision « à rebours des attentes de la plupart des acteurs de marché ».
 
 ![Cours du dollar en livres égyptiennes, fin de mois, 2026](posts/media/dsa-egypte-quatre-scenarios-2026/change-usd-egp-2026.svg)
 
-**Faits.** Le dollar valait 47,95 livres fin février, avant la guerre. Il a atteint un record de 56,31 livres le 27 octobre, puis est revenu à 53,92 le 4 décembre. La banque centrale a relevé ses taux de 100 pb le 29 octobre, pour la première fois depuis mars 2024. L'inflation urbaine est tombée à 12,7 % en octobre, et l'inflation sous-jacente à 13,1 %.
+La facture se lit dans les adjudications. Le 29 octobre, le Trésor empruntait à un an à 26,08 %, plus de 13 points au-dessus de l'inflation. Le FMI préférerait que la livre encaisse les chocs plutôt que les réserves ou les taux. « La flexibilité du taux de change doit rester la première ligne de défense face aux chocs extérieurs », rappelle Amine Mati, qui dirige la mission du Fonds au Caire. Le schéma ci-dessous résume les quatre canaux par lesquels la guerre atteint la dette, et l'état de chacun.
 
-**Pourquoi deux chiffres de dépréciation.** Depuis l'avant-guerre, le dollar a pris 12,4 % face à la livre, et jusqu'à 17 % au plus haut d'octobre. Le modèle, lui, raisonne par exercice budgétaire, qui commence le 1ᵉʳ juillet. Le bon point de départ est donc le cours du 30 juin, 49,13. Sur cette base, la hausse est de 9,7 %. La dépréciation subie entre mars et juin appartient à l'exercice 2025/26, déjà intégré au point de départ de 85,6 %.
+![Schéma : comment le choc régional se transmet à la dette égyptienne, canal par canal](posts/media/dsa-egypte-quatre-scenarios-2026/schema-transmission.svg)
 
-**Lecture.** La hausse de taux visait d'abord les capitaux étrangers. La banque centrale l'a qualifiée de « préventive », pour contenir l'inflation importée. Elle est intervenue au moment où la livre passait 56 et où les non-résidents vendaient massivement des bons du Trésor. L'inflation, elle, baissait. C'est le canal décisif : le refinancement domestique dépend de la confiance des investisseurs étrangers.
+## Le paradoxe de la désinflation
 
-### Financement officiel
+Pourquoi la dette cesse-t-elle de baisser, si la guerre n'a pas eu l'effet redouté ? La réponse surprend : le premier coupable est la baisse de l'inflation. Le FMI tablait sur 16,7 % au second semestre 2026 ; les prix n'augmentent plus que de 12,7 % sur un an. Pour un État endetté surtout dans sa propre monnaie, c'est une bonne nouvelle pour la stabilité, mais une mauvaise pour le ratio dette/PIB. Le PIB en valeur croît moins vite, et l'inflation « mange » moins la dette.
 
-**Faits.** Les services du FMI et le gouvernement ont conclu un accord sur la revue finale le 19 novembre. Son approbation débloquerait environ 2,3 Md$, soit 1,5 Md$ au titre de l'EFF et jusqu'à 0,8 Md$ au titre de la RSF. Le total versé sur le programme atteindrait alors environ 9,6 Md$. Les deux facilités expirent le 15 décembre. Le gouvernement dit ne pas avoir besoin d'un nouveau programme. Il présente à la place un programme national de transformation économique pour 2027–2030.
+L'effet vaut 1,5 point de PIB cette année, presque le double de celui de la livre (0,8 point). La hausse des taux (0,4 point) et le coût du déploiement militaire, net du surcroît de recettes de Suez (0,3 point), complètent le tableau. Avec le temps, une inflation plus basse fera aussi baisser les taux auxquels l'État emprunte. Le modèle ne le capte pas encore.
 
-Côté Golfe, l'Arabie saoudite détenait un dépôt d'environ 5,3 Md$ à la banque centrale, arrivant à échéance en octobre 2026. Selon Arab Finance, seule source à le rapporter, Riyad aurait accepté de le prolonger d'un an. Aucun nouveau paquet n'a été annoncé.
+![Pont de la dette 2026/27 : de 82,8 % du PIB dans la base du FMI à 85,7 % dans le scénario recalé](posts/media/dsa-egypte-quatre-scenarios-2026/pont-dette-2026-27.svg)
 
-**Lecture.** Un roulement de dépôt évite un pic de remboursement en devises. Il ne réduit pas le stock de dette. Le canal de désendettement direct du scénario 4, d'environ 2,7 points de PIB, ne joue donc pas.
+## Le Golfe gagne du temps
 
-## Le modèle recalé
+Le Golfe, qu'on attendait en sauveur, s'est contenté de gagner du temps. Selon Arab Finance, seule source à le rapporter, Riyad aurait prolongé d'un an un dépôt de 5,3 Md$ à la banque centrale égyptienne, qui arrivait à échéance en octobre. Cela évite à l'Égypte un remboursement en devises. Cela ne réduit pas sa dette d'un dollar. Un apport de 15 Md$ consacré au désendettement, de l'ampleur de l'accord de Ras El-Hekma conclu avec les Émirats en 2024, aurait effacé près de 3 points de PIB. Aucun n'a été annoncé.
 
-### Méthode
+## Après le FMI
 
-Le modèle suit l'équation standard d'accumulation de la dette, en pourcentage du PIB :
+Le vrai test commence le 15 décembre, quand expirent les deux facilités du FMI. Le 19 novembre, la mission d'Amine Mati a conclu un accord sur la dernière revue du programme, qui doit débloquer environ 2,3 Md$ et porter le total versé à 9,6 Md$. Ensuite, plus rien. Le gouvernement dit ne pas avoir besoin d'un nouveau programme et mise sur un plan national de transformation économique pour 2027–2030. À Washington, la porte-parole du Fonds, Julie Kozack, renvoie la suite « avant tout » aux autorités égyptiennes.
+
+Or c'est précisément la discipline budgétaire que le FMI garantissait. Le Caire vise un excédent primaire, c'est-à-dire des recettes supérieures aux dépenses hors intérêts, de 5 % du PIB. S'il tient, la dette retombe vers 74 % en 2030/31. S'il glisse à 4 %, elle finit à 78 %. Si en plus le dollar monte à 58 livres, elle atteint 81 % : le niveau du scénario de guerre, sans la guerre. Un point d'excédent en moins pendant quatre ans coûte quatre points de dette ; une nouvelle glissade de la livre d'environ 8 % n'en coûte que 1,7.
+
+![Arbre de décision : selon l'excédent primaire et le cours de la livre, la dette finit entre 74,3 % et 80,8 % du PIB en 2030/31](posts/media/dsa-egypte-quatre-scenarios-2026/arbre-decision.svg)
+
+Les tentations ne manquent pas. La facture de gaz naturel liquéfié dépasse déjà les prévisions : 5,8 Md$ dépensés dès le 6 octobre, sur 10,1 Md$ prévus pour tout l'exercice. Le gouvernement a dû réduire d'un tiers les livraisons de gaz aux producteurs d'engrais. L'armée est déployée hors des frontières. Et les engagements pris auprès du FMI sont loin d'être tenus : l'État a vendu pour environ 1,2 Md$ d'actifs publics, dont 658 M$ avec l'introduction en bourse de Banque du Caire, sur les 1,5 Md$ attendus.
+
+Rien de tout cela n'est fatal. Allonger la durée de la dette intérieure, tenir l'excédent dans le budget 2027/28 et garder un lien avec le FMI, même sans argent, suffirait à rassurer les marchés. Le Fonds dispose d'un outil pour cela, l'instrument de coordination des politiques, qui offre une revue régulière sans prêt. L'Égypte a traversé la guerre. Il lui reste à traverser la fin de la tutelle.
+
+## Méthode, hypothèses et limites
+
+Le modèle suit l'équation classique d'évolution de la dette en pourcentage du PIB :
 
 ```
 d(t) = d(t−1) × (1 + i + α·ε) / (1 + g) − solde primaire + ajustement stock-flux
 ```
 
-Dans cette équation :
-- *i* est le taux d'intérêt effectif nominal ;
-- *α* est la part de la dette libellée en devises (28 %) ;
-- *ε* est la dépréciation de la livre face au dollar ;
-- *g* est la croissance nominale du PIB.
+Ici, *i* est le taux d'intérêt moyen payé sur la dette, *α* la part de la dette en devises (28 %), *ε* la hausse du dollar face à la livre, et *g* la croissance du PIB en valeur. L'ajustement stock-flux regroupe ce qui modifie la dette sans passer par le budget, comme les garanties appelées ou les arriérés. Le scénario de base reproduit la trajectoire publiée par le FMI en juillet 2026 ; les trois autres (défavorable du FMI, mer Rouge et engagement militaire, choc atténué par un soutien saoudien de 15 Md$) sont construits comme des écarts à cette base.
 
-Les besoins de financement bruts (BFB) se calculent ainsi : intérêts + amortissements − solde primaire. Le scénario de base reproduit la trajectoire de la 7e revue du FMI (rapport pays 26/224, juillet 2026). Les autres scénarios sont saisis comme des écarts par rapport à cette base.
+Le recalage ne modifie, pour l'exercice 2026/27, que les paramètres pour lesquels une donnée observée existe. La hausse du dollar passe de 6 % à 9,7 %, celle observée entre le 30 juin (49,13 livres) et le 4 décembre (53,92). La hausse générale des prix dans l'économie (le déflateur du PIB) passe de 15 % à 13 %. Le taux moyen payé sur la dette monte d'un demi-point, l'excédent primaire recule de 5 % à 4,7 %, et les remboursements dus dans l'année augmentent d'un demi-point de PIB. Ces trois derniers ajustements sont des hypothèses de l'auteur. La croissance réelle reste à 4,4 %.
 
-### Ce qui change dans les paramètres
-
-Le recalage ne modifie que les paramètres pour lesquels une donnée observée existe. Les années suivantes restent celles de la base, sauf mention contraire.
-
-| Paramètre (FY2026/27) | Base FMI | Recalé | Justification |
-| --- | --- | --- | --- |
-| Dépréciation (hausse du cours EGP pour 1 $) | 6,0 % | 9,7 % | 49,13 au 30 juin, 53,92 le 4 décembre ; cours supposé stable jusqu'en juin 2027 |
-| Déflateur du PIB | 15,0 % | 13,0 % | Inflation de 12,7 % en octobre, contre environ 16,7 % attendus par le FMI |
-| Taux d'intérêt effectif | 16,5 % | 17,0 % | Hausse de 100 pb, transmise par le refinancement ; +0,3 point en FY27/28 |
-| Solde primaire | 5,0 % | 4,7 % | Hypothèse : coût du déploiement, en partie compensé par Suez ; 4,8 % en FY27/28 |
-| Amortissements | 30,2 % | 30,7 % | Hypothèse : maturités raccourcies après les sorties d'octobre |
-| Croissance réelle | 4,4 % | 4,4 % | Pas de signal de ralentissement ; la croissance a atteint 5,1 % en FY2025/26 |
-| Ajustement stock-flux | 3,5 % | 3,5 % | Un roulement de dépôt n'a pas d'effet sur le stock |
-
-### Résultats
-
-| Scénario | FY26/27 | FY27/28 | FY30/31 | BFB FY26/27 |
-| --- | --- | --- | --- | --- |
-| Base FMI | 82,8 % | 80,9 % | 70,8 % | 37,0 % |
-| Défavorable FMI | 84,1 % | 83,1 % | 73,4 % | 39,3 % |
-| Mer Rouge + engagement militaire | 88,1 % | 89,0 % | 80,4 % | 43,2 % |
-| Choc + soutien saoudien (15 Md$) | 83,4 % | 83,4 % | 74,1 % | 40,6 % |
-| **Recalé au 5 décembre** | **85,7 %** | **84,3 %** | **74,3 %** | **38,4 %** |
-
-![Pont de la dette 2026/27 : de 82,8 % du PIB dans la base du FMI à 85,7 % dans le scénario recalé](posts/media/dsa-egypte-quatre-scenarios-2026/pont-dette-2026-27.svg)
-
-Pour FY2026/27, la dette recalée se situe 2,9 points au-dessus de la base. Le tableau suivant isole la contribution de chaque paramètre, en faisant varier un seul paramètre à la fois.
-
-| Facteur | Effet sur la dette FY26/27 (pts de PIB) | Effet en FY30/31 |
-| --- | --- | --- |
-| Inflation plus basse (déflateur −2 pts) | +1,5 | +1,6 |
-| Dépréciation plus forte (+3,7 pts) | +0,8 | +0,8 |
-| Taux plus élevés | +0,4 | +0,6 |
-| Excédent primaire plus faible | +0,3 | +0,5 |
-| **Total** | **+2,9** | **+3,5** |
-
-Les effets pris un par un ne s'additionnent pas exactement au total, à cause des interactions entre paramètres et des arrondis.
-
-Ce résultat va à l'encontre de l'intuition. Pour un pays endetté en monnaie locale, une désinflation rapide est une bonne nouvelle pour la stabilité, mais une mauvaise nouvelle pour le ratio dette/PIB : le PIB nominal croît moins vite, et la dette est moins érodée. Le modèle ne capte pas l'effet inverse, qui viendra plus tard : une inflation plus basse finit par faire baisser les taux auxquels l'État se refinance.
-
-En FY2026/27, l'excédent primaire qui stabiliserait la dette est d'environ 4,8 % du PIB. L'excédent recalé est de 4,7 %. La dette fait donc du sur-place cette année : elle ne baisse plus, mais elle ne s'emballe pas.
-
-## Sensibilités : ce qui ferait basculer la trajectoire
-
-Après le 15 décembre, deux variables décident de la trajectoire : la discipline budgétaire, que le FMI ne garantira plus, et la livre. L'arbre ci-dessous croise les deux.
-
-![Arbre de décision : selon l'excédent primaire et le cours de la livre, la dette finit entre 74,3 % et 80,8 % du PIB en 2030/31](posts/media/dsa-egypte-quatre-scenarios-2026/arbre-decision.svg)
-
-| Variante (à partir du scénario recalé) | FY26/27 | FY30/31 |
-| --- | --- | --- |
-| Recalé au 5 décembre | 85,7 % | 74,3 % |
-| Livre à 58 pour 1 $ en juin 2027 (+18 % sur l'exercice) | 87,4 % | 76,0 % |
-| Excédent primaire ramené à 4 % à partir de FY27/28 | 85,7 % | 78,3 % |
-| Les deux, plus +50 pb de taux supplémentaires | 87,8 % | 80,8 % |
-
-Le change pèse sur le niveau à court terme. La discipline budgétaire pèse sur la trajectoire à moyen terme. Un point d'excédent primaire en moins pendant quatre ans coûte 4 points de dette à l'horizon 2030/31. C'est davantage qu'une dépréciation supplémentaire d'environ 8 %, qui en coûte 1,7.
-
-C'est le vrai test de l'après-programme. L'objectif de 5 % du PIB a été tenu sous la conditionnalité du FMI. Rien ne garantit qu'il le sera sans elle.
-
-## Refinancement : le risque de court terme
-
-Le stock de dette évolue lentement. Les besoins de financement, eux, se renouvellent chaque année. Trois indicateurs résument la situation.
-
-1. **Des besoins de financement autour de 38 % du PIB.** Le gouvernement vise une baisse de 5 points en FY2026/27, grâce à l'allongement des maturités, à des opérations de gestion de passif et aux produits de cessions d'actifs. Le modèle recalé n'intègre qu'une partie de cette baisse.
-2. **Un coût de marché élevé.** Le 29 octobre, le bon du Trésor à un an s'est placé à 26,08 % et le six mois à 25,46 %. Rapporté à l'inflation d'octobre, le taux réel dépasse 13 points.
-3. **Une base d'investisseurs volatile.** Pendant la semaine du 18 au 22 octobre, les étrangers ont vendu pour environ 115 Md EGP de titres d'État, soit environ 2 Md$. L'épisode rappelle la sortie de mars 2026.
-
-En face, les réserves de change nettes atteignent 57,5 Md$ fin octobre, un niveau record. Elles laissent à la banque centrale de quoi absorber un épisode de sorties. Elles ne règlent pas la question du coût de refinancement en monnaie locale.
-
-## Calendrier et signaux à suivre
-
-| Date | Événement | Ce qu'il faut regarder |
-| --- | --- | --- |
-| Vers le 10 déc. 2026 | Inflation de novembre (CAPMAS) | La dépréciation d'octobre se transmet-elle aux prix ? |
-| 11 déc. 2026 (selon la presse) | Conseil d'administration du FMI : revue finale de l'EFF et 3e revue de la RSF | Décaissement d'environ 2,3 Md$ ; total d'environ 9,6 Md$ sur le programme |
-| 15 déc. 2026 | Expiration des deux facilités | Annonce d'un instrument de suivi, ou non |
-| 17 déc. 2026 | Comité de politique monétaire | Pause ou nouvelle hausse ; une hausse signalerait de nouvelles tensions sur la livre |
-| Décembre 2026 | Programme national de transformation économique 2027–2030 | Engagements chiffrés sur le solde primaire et la dette |
-| Juin 2027 | Clôture de FY2026/27 | Dette réalisée face aux 82,8 % du FMI et aux 85,7 % recalés |
-| Octobre 2027 | Échéance du dépôt saoudien, si la prolongation d'un an se confirme | Roulement, conversion en investissements ou remboursement |
-
-Je n'ai pas de calendrier vérifié des échéances d'euro-obligations en 2027. Il faut le reconstituer à partir d'une base de données obligataire avant de conclure sur le mur de refinancement en devises.
-
-## Lecture à douze mois
-
-Les probabilités ci-dessous sont mes estimations subjectives. Elles n'ont pas de précision statistique. Elles servent à hiérarchiser les risques.
-
-- **Central (environ 50 %) : sortie ordonnée du programme.** La discipline budgétaire est maintenue à un niveau proche de 5 %, éventuellement avec un instrument de suivi du FMI sans financement. La livre évolue entre 53 et 58. Suez se maintient entre 700 et 850 M$ par mois. La dette suit la trajectoire recalée.
-- **Favorable (environ 15 %) : désescalade en mer Rouge et dans le Golfe.** Les recettes de Suez reviennent à leur niveau d'avant-crise et les investisseurs étrangers reviennent sur le portage. La trajectoire converge vers la base du FMI.
-- **Défavorable (environ 30 %) : reprise des attaques houthies et relâchement budgétaire.** La livre dépasse 60 et la banque centrale remonte ses taux. Les non-résidents sortent de nouveau. La trajectoire rejoint le scénario de choc militaire, autour de 80 % en 2030/31.
-- **Extrême (environ 5 %) : crise de liquidité.** Aucun soutien du FMI, un choc dans le détroit d'Ormuz et un refus saoudien de rouler le dépôt en 2027 se cumulent. Un reprofilage de la dette devient alors probable.
-
-**Ce qui me ferait réviser ce jugement :**
-- un apport du Golfe en fonds propres ou en conversion de dépôts supérieur à 10 Md$, qui rapprocherait la trajectoire du scénario 4 ;
-- une nouvelle hausse des taux le 17 décembre, qui signalerait le basculement vers le scénario défavorable ;
-- un budget FY2027/28 dont l'excédent primaire est inférieur à 4,5 % du PIB.
-
-## Limites
-
-- Ce n'est pas la DSA du FMI (SRDSF). Il n'y a ni fan chart, ni module probabiliste de besoins de financement, et toutes les devises sont agrégées en une seule.
-- Le taux effectif, le déflateur, la part en devises, le PIB en dollars et les amortissements sont des approximations calibrées par l'auteur.
-- Le recalage traduit l'inflation des prix à la consommation en déflateur du PIB, alors que les deux peuvent diverger. Il suppose aussi une livre stable jusqu'en juin 2027. Ce sont les deux hypothèses les plus fragiles de la note.
-- Le résiduel stock-flux de la base, d'environ 3,5 points en FY2026/27 puis d'environ 1 point, absorbe tout ce que le modèle ne capte pas : garanties, arriérés de l'EGPC, effets de valorisation.
-- Le rapport du FMI cite une dette de 91,1 % du PIB en FY2025/26 dans son texte, contre 85,6 % dans son tableau. L'écart vient probablement d'une différence de couverture. Le modèle part de 85,6 %.
-- L'ampleur du déploiement militaire n'est pas connue publiquement. Le ministre des Affaires étrangères n'a donné ni effectifs ni équipements. Les détails rapportés (Rafale, hélicoptères, défense aérienne) viennent de sources militaires anonymes citées par Middle East Eye.
-- La prolongation du dépôt saoudien n'est rapportée que par une source, Arab Finance, et n'a pas été confirmée officiellement.
+Le modèle n'est pas l'analyse de soutenabilité du FMI : il ne simule pas de distribution de probabilités et traite toutes les devises comme une seule. Deux hypothèses sont fragiles. La première assimile l'inflation des prix à la consommation au déflateur du PIB, alors que les deux peuvent diverger. La seconde suppose une livre stable jusqu'en juin 2027. Le texte du rapport du FMI cite une dette de 91,1 % du PIB en 2025/26, son tableau 85,6 %, probablement en raison d'un périmètre différent ; le modèle part de 85,6 %. L'ampleur du déploiement militaire n'est pas publique. La prolongation du dépôt saoudien n'a pas été confirmée officiellement.
 
 ## Sources
 
@@ -238,10 +75,11 @@ Les probabilités ci-dessous sont mes estimations subjectives. Elles n'ont pas d
 - Banque centrale d'Égypte, réserves internationales fin octobre 2026 (provisoires), rapportées par [The Rio Times](https://www.riotimesonline.com/egypt-reserves-record-57-5-billion-october-2026/).
 - CAPMAS et banque centrale, inflation d'octobre 2026, rapportées par [Enterprise](https://enterpriseam.com/egypt/2026/11/10/egypts-urban-inflation-slowed-to-12-7-in-october-despite-non-food-momentum/).
 - Autorité du canal de Suez : recettes d'octobre ([Al-Ahram](https://english.ahram.org.eg/News/583266.aspx)) et de novembre 2026 ([Xinhua](https://english.news.cn/20261203/19c53464a6e44875865104cf6faaca1a/c.html)).
-- FMI, accord au niveau des services sur la revue finale (19 novembre 2026), rapporté par [The National](https://www.thenationalnews.com/business/economy/2026/11/19/imf-reaches-final-deal-with-egypt-as-loan-programme-nears-end/). La date du conseil du 11 décembre est donnée par [Arab Finance](https://www.arabfinance.com/en/news/newdetails/imf-board-to-discuss-final-review-of-egypt-program-on-december-11).
-- Après-programme et objectif de BFB : [Al-Ahram Weekly, 25 novembre 2026](https://english.ahram.org.eg/News/583261.aspx).
+- FMI, accord au niveau des services sur la revue finale (19 novembre 2026), rapporté par [The National](https://www.thenationalnews.com/business/economy/2026/11/19/imf-reaches-final-deal-with-egypt-as-loan-programme-nears-end/).
+- Après-programme et objectif de baisse des besoins de financement : [Al-Ahram Weekly, 25 novembre 2026](https://english.ahram.org.eg/News/583261.aspx).
 - Déploiement militaire : [The National, 11 novembre 2026](https://thenationalnews.com/news/mena/2026/11/11/egypts-foreign-minister-says-countrys-military-is-helping-saudi-arabia-defend-sensitive-sites) ; [Middle East Eye, 11 novembre 2026](https://www.middleeasteye.net/news/egypt-deployed-forces-saudi-arabia-before-sisi-pledge-military-support), sources anonymes.
 - Dépôt saoudien : [The New Arab, 22 septembre 2026](https://www.newarab.com/news/egypt-races-secure-54bn-saudi-deposit-amid-regional-wars) pour les montants ; [Arab Finance](https://arabfinance.com/ar/news/newdetails/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%AA%D9%85%D8%AF%D9%8A%D8%AF-%D9%88%D8%AF%D9%8A%D8%B9%D8%A9), en arabe, pour la prolongation.
+- Citations : Badr Abdelatty, rapporté par [Türkiye Today, 10 novembre 2026](https://www.turkiyetoday.com/region/egypt-says-troops-have-been-in-saudi-arabia-for-months-for-defensive-purposes-3232154) ; banque centrale et Mohamed Abdel Aal, rapportés par [Daily News Egypt, 31 octobre 2026](https://www.dailynewsegypt.com/2026/10/31/cbe-rate-hike-aims-to-sustain-disinflation-ensure-2027-inflation-target-is-met/) ; Amine Mati et engagements de la revue finale, rapportés par [Enterprise, 19 novembre 2026](https://enterpriseam.com/egypt/2026/11/19/imf-staff-and-the-government-reached-agreement-on-the-final-review-putting-up-to-usd-2-3-bn-on-the-table-before-the-program-expires/).
 - Énergie : attaque sur l'oléoduc Est-Ouest ([Al Jazeera, 9 novembre 2026](https://www.aljazeera.com/news/2026/11/10/saudi-arabia-reports-new-attack-on-key-east-west-pipeline)) ; revendication houthie sur Yanbu ([L'Orient-Le Jour](https://today.lorientlejour.com/article/1547742/yemens-houthis-say-they-attacked-aramco-facilities-in-yanbu-no-saudi-confirmation.html)) ; GNL et engrais (Reuters, repris par [gCaptain, 8 novembre 2026](https://gcaptain.com/egypt-deepens-gas-cuts-to-fertilizer-makers-as-energy-squeeze-tightens/)).
 - Yémen : retrait de Bab el-Mandeb ([Al Jazeera, 15 novembre 2026](https://www.aljazeera.com/news/2026/11/15/yemeni-government-forces-redeploy-from-bab-al-mandeb-to-defend-aden)) ; menaces sur les ports saoudiens ([Al Jazeera, 20 novembre 2026](https://aljazeera.com/news/2026/11/20/saudi-coalition-and-houthis-exchange-threats-to-bomb-key-ports)).
 - Émission obligataire du 3 novembre 2026 : [Egyptian Streets](https://egyptianstreets.com/2026/11/03/egypt-raises-500-million-by-reopening-existing-dollar-bonds/).

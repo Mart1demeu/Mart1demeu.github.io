@@ -25,8 +25,8 @@ window.POSTS = [
     slug: "dsa-egypte-quatre-scenarios-2026",
     date: "2026-12-05", lang: "fr", draft: false,
     type: { fr: "Note souveraine", en: "Sovereign note" },
-    title: "Égypte : la dette publique à la sortie du programme FMI",
-    summary: "Quatre scénarios recalés sur les données au 5 décembre 2026. La dette ne baisse plus cette année, le refinancement reste le risque principal, et la discipline budgétaire de l'après-FMI décidera de la trajectoire.",
+    title: "Égypte : la guerre n'a pas coulé la dette, l'après-FMI pourrait s'en charger",
+    summary: "Le Caire a mieux absorbé le choc de la mer Rouge que prévu. Le vrai test commence le 15 décembre, quand le FMI s'en va et que la discipline budgétaire ne dépend plus que de lui.",
     tags: ["Dette souveraine", "Égypte", "FMI", "Analyse de soutenabilité"],
     flag: "assets/flags/eg.svg",
     file: "posts/dsa-egypte-quatre-scenarios-2026.md"

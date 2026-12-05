@@ -3,14 +3,16 @@
   const POSTS = window.POSTS || [];
   const $ = (id) => document.getElementById(id);
   const UI = {
-    fr: { skip: "Aller au contenu", about: "À propos", work: "Projets", experience: "Expériences", education: "Formation", blog: "Blog", contactN: "Contact",
+    fr: { skip: "Aller au contenu", about: "À propos", work: "Projets", experience: "Expériences", education: "Formation", skills: "Compétences", beyond: "Au-delà", blog: "Blog", contactN: "Contact",
       home: "← Accueil", blogT: "Publications", blogIntro: "Articles, notes et travaux de recherche : dette souveraine, finance, énergie et IA.",
       all: "Tous", empty: "Les premières publications arrivent bientôt.", read: "Lire", pdf: "Télécharger le PDF", allPosts: "← Toutes les publications",
-      loading: "Chargement…", notFound: "Cet article est introuvable.", loadErr: "Impossible de charger le texte de cet article.", draft: "Brouillon", inLang: "En anglais", min: "min de lecture" },
-    en: { skip: "Skip to content", about: "About", work: "Work", experience: "Experience", education: "Education", blog: "Blog", contactN: "Contact",
+      loading: "Chargement…", notFound: "Cet article est introuvable.", loadErr: "Impossible de charger le texte de cet article.", draft: "Brouillon", inLang: "En anglais", min: "min de lecture",
+      disclaimer: "Opinions personnelles, publiées à titre d'analyse. Ce texte ne constitue ni un conseil en investissement ni une recommandation d'achat ou de vente, et n'engage aucun employeur, passé ou futur." },
+    en: { skip: "Skip to content", about: "About", work: "Work", experience: "Experience", education: "Education", skills: "Skills", beyond: "Beyond", blog: "Blog", contactN: "Contact",
       home: "← Home", blogT: "Writing", blogIntro: "Articles, notes and research: sovereign debt, finance, energy and AI.",
       all: "All", empty: "First posts coming soon.", read: "Read", pdf: "Download the PDF", allPosts: "← All posts",
-      loading: "Loading…", notFound: "This post could not be found.", loadErr: "Could not load the text of this post.", draft: "Draft", inLang: "In French", min: "min read" }
+      loading: "Loading…", notFound: "This post could not be found.", loadErr: "Could not load the text of this post.", draft: "Draft", inLang: "In French", min: "min read",
+      disclaimer: "Personal views, published as analysis. This text is not investment advice or a recommendation to buy or sell, and does not represent any past or future employer." }
   };
   const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} } };
   const qs = new URLSearchParams(location.search);
@@ -49,7 +51,7 @@
     const pdf = p.pdf ? `<a class="btn primary" href="${esc(p.pdf)}" target="_blank" rel="noopener">${u("pdf")}</a>` : "";
     head.innerHTML = `<p class="pmeta"><span class="cat">${t(p.type)}</span><time datetime="${esc(p.date)}">${esc(fmtDate(p.date))}</time><span id="rt"></span>${p.lang && p.lang !== lang ? `<span>${u("inLang")}</span>` : ""}</p>
       <h1 class="h1">${t(p.title)}</h1><p class="lead-s">${t(p.summary)}</p>
-      ${(p.tags || []).length ? `<ul class="tags">${p.tags.map((x) => `<li>${t(x)}</li>`).join("")}</ul>` : ""}${pdf ? `<div class="actions">${pdf}</div>` : ""}`;
+      ${(p.tags || []).length ? `<ul class="tags">${p.tags.map((x) => `<li>${t(x)}</li>`).join("")}</ul>` : ""}${pdf ? `<div class="actions">${pdf}</div>` : ""}${p.disclaimer ? `<p class="disclaimer">${u("disclaimer")}</p>` : ""}`;
     const file = L(p.file);
     if (!file) { body.innerHTML = ""; return; }
     try {

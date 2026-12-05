@@ -38,7 +38,8 @@ window.SITE = {
     links: {
       email: "martin.demeulenaere@hec.edu",
       linkedin: "https://www.linkedin.com/in/martin-demeulenaere-9914b5224/",
-      github: "https://github.com/Mart1demeu"
+      github: "https://github.com/Mart1demeu",
+      cv: "assets/docs/cv-martin-demeulenaere.pdf" // version publique : sans adresse, téléphone ni noms de clients
     }
   },
 
@@ -270,6 +271,7 @@ window.SITE = {
       highlight: ""
     },
     {
+      hidden: true, // masqué en ligne tant que ville / équipe / missions ne sont pas renseignées (visible avec ?edit)
       org: "Forvis Mazars",
       logo: "assets/logos/forvis-mazars.png",
       role: { en: "Summer intern", fr: "Stagiaire (stage d'été)" },

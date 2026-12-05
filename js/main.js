@@ -43,6 +43,7 @@
   const ICONS = {
     github: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 8.36 22.9c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>',
     linkedin: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 2H3.55C2.7 2 2 2.7 2 3.55v16.9C2 21.3 2.7 22 3.55 22h16.9c.85 0 1.55-.7 1.55-1.55V3.55C22 2.7 21.3 2 20.45 2zM8 19H5V9.5h3V19zM6.5 8.2a1.75 1.75 0 1 1 0-3.5 1.75 1.75 0 0 1 0 3.5zM19 19h-3v-4.6c0-1.1-.02-2.5-1.52-2.5-1.52 0-1.76 1.19-1.76 2.42V19h-3V9.5h2.88v1.3h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.52 2 3.52 4.6V19z"/></svg>',
+    cv: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm7 1.5V8h4.5L13 3.5zM8 12v2h8v-2H8zm0 4v2h8v-2H8z"/></svg>',
     email: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.3V17h16V7.3l-8 5.6-8-5.6zM5.6 7l6.4 4.5L18.4 7H5.6z"/></svg>'
   };
 
@@ -53,9 +54,10 @@
   const socialList = () => [
     ["linkedin", "LinkedIn", LK.linkedin],
     ["github", "GitHub", LK.github],
-    ["email", "Email", LK.email ? (isPh(LK.email) ? LK.email : "mailto:" + LK.email) : ""]
+    ["email", "Email", LK.email ? (isPh(LK.email) ? LK.email : "mailto:" + LK.email) : ""],
+    ["cv", "CV (PDF)", LK.cv]
   ].filter((x) => has(x[2]) && !(LIVE && isPh(x[2]))).map(([k, name, url]) => okUrl(url)
-    ? `<li><a href="${esc(url)}"${url.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}>${ICONS[k]}${name}</a></li>`
+    ? `<li><a href="${esc(url)}"${/^(http|assets\/)/.test(url) ? ' target="_blank" rel="noopener"' : ""}>${ICONS[k]}${name}</a></li>`
     : `<li><a href="#contact" aria-disabled="true">${ICONS[k]}<span class="ph" title="Lien à ajouter dans js/content.js">${name}</span></a></li>`
   ).join("");
 
@@ -120,7 +122,7 @@
   };
 
   /* ---------- EXPERIENCE ---------- */
-  $("timeline").innerHTML = (S.experience || []).map((e) => `<li class="tl">
+  $("timeline").innerHTML = (S.experience || []).filter((e) => !(LIVE && e.hidden)).map((e) => `<li class="tl">
     <div class="when"><b>${t(e.dates)}</b>${t(e.location)}</div>
     <span class="dot" aria-hidden="true"></span>
     <div class="what">

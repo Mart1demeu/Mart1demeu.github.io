@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mart1demeu.github.io/sitemap.xml

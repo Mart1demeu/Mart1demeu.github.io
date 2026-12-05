@@ -24,9 +24,9 @@ window.POSTS = [
   {
     slug: "logique-generale-du-systeme-automne-2026",
     date: "2026-12-05", lang: "fr", draft: false,
-    type: { fr: "Analyse (brouillon)", en: "Analysis (draft)" },
+    type: { fr: "Analyse", en: "Analysis" }, disclaimer: true,
     title: "Un système sous contrainte : la logique commune à une vingtaine de fiches d'analyse",
-    summary: "Premier brouillon d'analyse générale du système : dominance fiscale, choc énergétique, crédit privé et IA, maillon français, tokenisation. Toutes les sources citées.",
+    summary: "Analyse générale du système : dominance fiscale, choc énergétique, crédit privé et IA, maillon français, tokenisation. Toutes les sources citées.",
     tags: ["Dette souveraine", "Dominance fiscale", "Énergie", "IA"],
     file: "posts/logique-generale-du-systeme-automne-2026.md"
   },
@@ -37,7 +37,7 @@ window.POSTS = [
     title: "XRP comme couche de settlement-collateral",
     summary: "Thèse d'investissement — Actif neutre de règlement et de collatéral inter-silos dans la nouvelle plomberie financière tokenisée.",
     tags: ["XRP", "Collatéral", "Tokenisation", "Triffin", "RLUSD"],
-    file: "posts/these-xrp-correspondent-banking.md",
+    file: "posts/these-xrp-correspondent-banking.md", disclaimer: true,
     pdf: ""
   }
 ];

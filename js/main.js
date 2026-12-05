@@ -30,9 +30,14 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const isPh = (s) => /\[\[/.test(String(L(s) ?? ""));
   // texte -> HTML échappé, avec les [[placeholders]] encadrés
-  const t = (s) => esc(L(s)).replace(/\[\[(.+?)\]\]/g, '<span class="ph" title="À compléter dans js/content.js">$1</span>');
-  const plain = (s) => String(L(s) ?? "").replace(/\[\[(.+?)\]\]/g, "$1");
-  const has = (s) => String(L(s) ?? "").trim() !== "";
+  // En ligne (github.io), les [[placeholders]] sont masqués aux visiteurs ;
+  // ajoute ?edit à l'adresse pour les voir surlignés.
+  const LIVE = /\.github\.io$/.test(location.hostname) && !new URLSearchParams(location.search).has("edit");
+  const t = (s) => LIVE
+    ? esc(String(L(s) ?? "").replace(/\s*\[\[(.+?)\]\]\s*/g, " ").trim())
+    : esc(L(s)).replace(/\[\[(.+?)\]\]/g, '<span class="ph" title="À compléter dans js/content.js">$1</span>');
+  const plain = (s) => String(L(s) ?? "").replace(/\[\[(.+?)\]\]/g, LIVE ? "" : "$1");
+  const has = (s) => String(L(s) ?? "").replace(LIVE ? /\[\[(.+?)\]\]/g : /$^/, "").trim() !== "";
   const okUrl = (u) => has(u) && !isPh(u) && /^(https?:|mailto:|assets\/|\.\/)/.test(u);
 
   const ICONS = {
@@ -49,7 +54,7 @@
     ["linkedin", "LinkedIn", LK.linkedin],
     ["github", "GitHub", LK.github],
     ["email", "Email", LK.email ? (isPh(LK.email) ? LK.email : "mailto:" + LK.email) : ""]
-  ].filter((x) => has(x[2])).map(([k, name, url]) => okUrl(url)
+  ].filter((x) => has(x[2]) && !(LIVE && isPh(x[2]))).map(([k, name, url]) => okUrl(url)
     ? `<li><a href="${esc(url)}"${url.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}>${ICONS[k]}${name}</a></li>`
     : `<li><a href="#contact" aria-disabled="true">${ICONS[k]}<span class="ph" title="Lien à ajouter dans js/content.js">${name}</span></a></li>`
   ).join("");
@@ -87,7 +92,8 @@
   $("facts").innerHTML = (A.facts || []).map((f) => `<div><dt>${t(f.k)}</dt><dd>${t(f.v)}</dd></div>`).join("");
 
   /* ---------- PROJECTS ---------- */
-  const projects = S.projects || [];
+  // en ligne, un projet sans titre réel (ex. thèse pas encore renseignée) n'est pas affiché
+  const projects = (S.projects || []).filter((p) => has(p.title));
   const cats = [...new Set(projects.map((p) => plain(p.category)).filter(has))];
   if (!cats.includes(activeCat)) activeCat = "*";
   filters.innerHTML = cats.length > 1 ? [["*", u("all")], ...cats.map((c) => [c, c])].map(([v, lab]) => `<button type="button" data-c="${esc(v)}" aria-pressed="${v === activeCat}">${esc(lab)}</button>`).join("") : "";
@@ -98,11 +104,11 @@
     return `<article class="proj${p.featured ? " featured" : ""}" data-c="${esc(plain(p.category))}"${activeCat !== "*" && plain(p.category) !== activeCat ? " hidden" : ""}>
       <div class="cover">${img(p.image, p.title)}</div>
       <div class="body">
-        <p class="meta"><span class="cat">${t(p.category)}</span><span>${t(p.year)}</span><span>${t(p.context)}</span></p>
+        <p class="meta">${[t(p.category), t(p.year), t(p.context)].filter(Boolean).map((x, j) => `<span${j ? "" : ' class="cat"'}>${x}</span>`).join("")}</p>
         <h3>${t(p.title)}</h3>
         <p class="sum">${t(p.summary)}</p>
         <dl>${row(u("goal"), p.problem)}${row(u("role"), p.role)}${row(u("results"), p.results)}</dl>
-        <ul class="tags" aria-label="Technologies">${(p.tech || []).map((x) => `<li>${t(x)}</li>`).join("")}</ul>
+        <ul class="tags" aria-label="Technologies">${(p.tech || []).filter(has).map((x) => `<li>${t(x)}</li>`).join("")}</ul>
         <div class="plinks">${links}</div>
       </div>
     </article>`;
@@ -117,7 +123,7 @@
       <p class="org">${t(e.org)}${has(e.type) ? ` <span>· ${t(e.type)}</span>` : ""}</p>
       <ul class="m">${(e.missions || []).map((m) => `<li>${t(m)}</li>`).join("")}</ul>
       ${has(e.highlight) ? `<p class="hl"><b>${u("highlight")}</b> ${t(e.highlight)}</p>` : ""}
-      <ul class="tags" aria-label="Skills developed">${(e.skills || []).map((s) => `<li>${t(s)}</li>`).join("")}</ul>
+      <ul class="tags" aria-label="Skills developed">${(e.skills || []).filter(has).map((s) => `<li>${t(s)}</li>`).join("")}</ul>
     </div></li>`).join("");
 
   /* ---------- EDUCATION ---------- */

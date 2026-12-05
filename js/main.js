@@ -100,7 +100,7 @@
   const row = (k, v) => has(v) ? `<dt>${k}</dt><dd>${t(v)}</dd>` : "";
   const plink = (label, url) => okUrl(url) ? `<a href="${esc(url)}" target="_blank" rel="noopener">${label} ↗</a>` : "";
   $("projects").innerHTML = projects.map((p, i) => {
-    const links = plink(u("paper"), p.paper) + plink(u("code"), p.repo) + plink(u("demo"), p.demo);
+    const links = (p.post ? `<a href="article.html?a=${encodeURIComponent(p.post)}">${u("paper")} →</a>` : plink(u("paper"), p.paper)) + plink(u("code"), p.repo) + plink(u("demo"), p.demo);
     return `<article class="proj${p.featured ? " featured" : ""}" data-c="${esc(plain(p.category))}"${activeCat !== "*" && plain(p.category) !== activeCat ? " hidden" : ""}>
       <div class="cover">${img(p.image, p.title)}</div>
       <div class="body">
@@ -156,7 +156,7 @@
   /* ---------- DERNIÈRES PUBLICATIONS ---------- */
   const posts = (window.POSTS || []).filter((p) => !(LIVE && p.draft)).sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 3);
   $("writing").hidden = !posts.length;
-  const fmtDate = (d) => { const [y, m, j] = String(d).split("-").map(Number); return new Date(y, (m || 1) - 1, j || 1).toLocaleDateString(lang === "fr" ? "fr-FR" : "en-GB", { day: "numeric", month: "long", year: "numeric" }); };
+  const fmtDate = (d) => { const [y, m, j] = String(d).split("-").map(Number); return new Date(y, (m || 1) - 1, j || 1).toLocaleDateString(lang === "fr" ? "fr-FR" : "en-GB", j ? { day: "numeric", month: "long", year: "numeric" } : { month: "long", year: "numeric" }); };
   $("latestPosts").innerHTML = posts.map((p) => `<li class="post-item"><a href="article.html?a=${encodeURIComponent(p.slug)}">
     <p class="pmeta"><span class="cat">${t(p.type)}</span><time datetime="${esc(p.date)}">${esc(fmtDate(p.date))}</time></p>
     <h2>${t(p.title)}</h2><p class="psum">${t(p.summary)}</p></a></li>`).join("");

@@ -56,8 +56,8 @@ window.SITE = {
         text: { en: "Sovereign Advisory internship at Rothschild & Co, Paris, in 2027.",
                 fr: "Stage en Sovereign Advisory chez Rothschild & Co, à Paris, en 2027." } },
       { label: { en: "Writing", fr: "J'écris" },
-        text: { en: "A thesis on XRP and correspondent banking, to be published here.",
-                fr: "Une thèse sur le XRP et le correspondent banking, bientôt publiée ici." } }
+        text: { en: "A thesis on XRP as a settlement-collateral layer, now on the blog.",
+                fr: "Une thèse sur le XRP comme couche de settlement-collateral, à lire sur le blog." } }
     ]
   },
 
@@ -96,21 +96,19 @@ window.SITE = {
   /* Projets : featured: true => grande carte en tête. */
   projects: [
     {
-      // Thèse — sujet donné par Martin ; titre, problématique et conclusion à compléter.
-      title: "[[Titre exact de la thèse]]",
-      year: "[[Année]]",
+      // Thèse — texte complet sur la page article.html?a=these-xrp-correspondent-banking
+      title: "XRP comme couche de settlement-collateral",
+      year: "2026",
       category: { en: "Research", fr: "Recherche" },
       context: { en: "Thesis", fr: "Thèse" },
       featured: true,
-      summary: {
-        en: "Thesis on XRP and correspondent banking. [[Question de recherche en une phrase]]",
-        fr: "Thèse sur le XRP et le correspondent banking. [[Question de recherche en une phrase]]"
-      },
-      problem: "[[Problématique de la thèse]]",
+      summary: "Thèse d'investissement — Actif neutre de règlement et de collatéral inter-silos dans la nouvelle plomberie financière tokenisée.",
+      problem: "La thèse en trois mots : settlement, collatéral, inter-silos.",
       role: { en: "Author", fr: "Auteur" },
-      results: "[[Principale conclusion]]",
-      tech: ["XRP", "Correspondent banking", "[[Méthode / outils]]"],
-      paper: "",  // ex. "assets/these-xrp.pdf" => bouton "Lire la thèse"
+      results: "",
+      tech: ["XRP", "Collatéral", "Tokenisation", "Triffin", "RLUSD"],
+      post: "these-xrp-correspondent-banking", // => bouton « Lire la thèse »
+      paper: "",  // ex. "assets/docs/these-xrp.pdf"
       repo: "", demo: "", image: ""
     },
     {

@@ -251,6 +251,10 @@ html[lang=fr] .lang [data-l=fr],html[lang=en] .lang [data-l=en]{background:var(-
 .prose img{border-radius:8px;margin:1.4em auto}
 .prose code{font-size:.9em;background:var(--soft);padding:1px 5px;border-radius:4px}
 .prose pre{background:var(--soft);padding:14px;border-radius:8px;overflow-x:auto}
+.prose h4{font:600 17px/1.35 var(--sans);color:var(--ink);margin-top:1.4em}
+.prose td p,.prose th p{margin:0 0 .5em}
+.prose td p:last-child{margin-bottom:0}
+.prose table:has(> tbody > tr:only-child > td:only-child) td{background:var(--soft);border:0;border-left:2px solid var(--accent);padding:14px 18px}
 .prose hr{border:0;border-top:1px solid var(--line);margin:2em 0}
 
 /* responsive */

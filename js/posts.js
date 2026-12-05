@@ -3,33 +3,32 @@
    -------------------------------------------------------------------------
    Pour publier un article :
    1. Écris-le en Markdown dans le dossier /posts (ex. posts/mon-article.md).
-      Tu peux faire une version par langue : posts/mon-article.fr.md et
-      posts/mon-article.en.md.
-   2. Ajoute un bloc { ... } ci-dessous (le plus récent en premier).
-   3. draft: true => visible seulement en aperçu (ou avec ?edit), pas en ligne.
+      Version par langue possible : posts/x.fr.md et posts/x.en.md.
+   2. Ajoute un bloc { ... } ci-dessous.
+   3. draft: true => brouillon : visible seulement en aperçu (ou avec ?edit),
+      PAS sur le site en ligne. Passe à false pour publier.
    Champs :
      slug    identifiant dans l'adresse : article.html?a=slug
-     date    "AAAA-MM-JJ"
+     date    "AAAA-MM-JJ" ou "AAAA-MM" (mois seulement)
+     lang    langue du texte ("fr" / "en") — un badge s'affiche dans l'autre langue
      title / summary : texte ou { fr: "…", en: "…" }
-     type    ex. { fr: "Thèse", en: "Thesis" }, "Article", "Note"…
+     type    ex. { fr: "Thèse", en: "Thesis" }
      file    "posts/x.md"  ou  { fr: "posts/x.fr.md", en: "posts/x.en.md" }
      pdf     (facultatif) "assets/docs/x.pdf" => bouton « Télécharger le PDF »
      tags    liste de mots-clés
    ========================================================================= */
 
+const NOTE = { fr: "Note d'analyse", en: "Analysis note" };
+
 window.POSTS = [
   {
     slug: "these-xrp-correspondent-banking",
-    date: "2026-12-05",
-    draft: true, // passe à false quand la thèse est prête à être publiée
+    date: "2026-07", lang: "fr", draft: false,
     type: { fr: "Thèse", en: "Thesis" },
-    title: { fr: "[[Titre exact de la thèse]]", en: "[[Exact thesis title]]" },
-    summary: {
-      fr: "Thèse sur le XRP et le correspondent banking. [[Résumé en deux phrases]]",
-      en: "Thesis on XRP and correspondent banking. [[Two-sentence summary]]"
-    },
-    tags: ["XRP", "Correspondent banking"],
+    title: "XRP comme couche de settlement-collateral",
+    summary: "Thèse d'investissement — Actif neutre de règlement et de collatéral inter-silos dans la nouvelle plomberie financière tokenisée.",
+    tags: ["XRP", "Collatéral", "Tokenisation", "Triffin", "RLUSD"],
     file: "posts/these-xrp-correspondent-banking.md",
-    pdf: "" // ex. "assets/docs/these-xrp.pdf"
+    pdf: ""
   }
 ];

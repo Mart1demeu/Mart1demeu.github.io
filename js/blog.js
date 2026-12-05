@@ -6,11 +6,11 @@
     fr: { skip: "Aller au contenu", about: "À propos", work: "Projets", experience: "Expériences", education: "Formation", blog: "Blog", contactN: "Contact",
       home: "← Accueil", blogT: "Publications", blogIntro: "Articles, notes et travaux de recherche : dette souveraine, finance, énergie et IA.",
       all: "Tous", empty: "Les premières publications arrivent bientôt.", read: "Lire", pdf: "Télécharger le PDF", allPosts: "← Toutes les publications",
-      loading: "Chargement…", notFound: "Cet article est introuvable.", loadErr: "Impossible de charger le texte de cet article.", draft: "Brouillon", min: "min de lecture" },
+      loading: "Chargement…", notFound: "Cet article est introuvable.", loadErr: "Impossible de charger le texte de cet article.", draft: "Brouillon", inLang: "En anglais", min: "min de lecture" },
     en: { skip: "Skip to content", about: "About", work: "Work", experience: "Experience", education: "Education", blog: "Blog", contactN: "Contact",
       home: "← Home", blogT: "Writing", blogIntro: "Articles, notes and research: sovereign debt, finance, energy and AI.",
       all: "All", empty: "First posts coming soon.", read: "Read", pdf: "Download the PDF", allPosts: "← All posts",
-      loading: "Loading…", notFound: "This post could not be found.", loadErr: "Could not load the text of this post.", draft: "Draft", min: "min read" }
+      loading: "Loading…", notFound: "This post could not be found.", loadErr: "Could not load the text of this post.", draft: "Draft", inLang: "In French", min: "min read" }
   };
   const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} } };
   const qs = new URLSearchParams(location.search);
@@ -21,13 +21,13 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const ph = (html) => LIVE ? html.replace(/\s*\[\[(.+?)\]\]\s*/g, " ") : html.replace(/\[\[(.+?)\]\]/g, '<span class="ph">$1</span>');
   const t = (v) => ph(esc(L(v)));
-  const fmtDate = (d) => { const [y, m, j] = String(d).split("-").map(Number); return new Date(y, (m || 1) - 1, j || 1).toLocaleDateString(lang === "fr" ? "fr-FR" : "en-GB", { day: "numeric", month: "long", year: "numeric" }); };
+  const fmtDate = (d) => { const [y, m, j] = String(d).split("-").map(Number); return new Date(y, (m || 1) - 1, j || 1).toLocaleDateString(lang === "fr" ? "fr-FR" : "en-GB", j ? { day: "numeric", month: "long", year: "numeric" } : { month: "long", year: "numeric" }); };
   const visible = POSTS.filter((p) => !(LIVE && p.draft)).sort((a, b) => String(b.date).localeCompare(String(a.date)));
   let cat = "*";
 
   const card = (p) => `<li class="post-item">
     <a href="article.html?a=${encodeURIComponent(p.slug)}">
-      <p class="pmeta"><span class="cat">${t(p.type)}</span><time datetime="${esc(p.date)}">${esc(fmtDate(p.date))}</time>${p.draft ? `<span class="draft">${u("draft")}</span>` : ""}</p>
+      <p class="pmeta"><span class="cat">${t(p.type)}</span><time datetime="${esc(p.date)}">${esc(fmtDate(p.date))}</time>${p.lang && p.lang !== lang ? `<span>${u("inLang")}</span>` : ""}${p.draft ? `<span class="draft">${u("draft")}</span>` : ""}</p>
       <h2>${t(p.title)}</h2>
       <p class="psum">${t(p.summary)}</p>
       ${(p.tags || []).length ? `<ul class="tags">${p.tags.map((x) => `<li>${t(x)}</li>`).join("")}</ul>` : ""}
@@ -47,7 +47,7 @@
     if (!p) { head.innerHTML = ""; body.innerHTML = `<p>${u("notFound")}</p>`; return; }
     document.title = `${(L(p.title) || "").replace(/\[\[|\]\]/g, "")} — Martin Demeulenaere`;
     const pdf = p.pdf ? `<a class="btn primary" href="${esc(p.pdf)}" target="_blank" rel="noopener">${u("pdf")}</a>` : "";
-    head.innerHTML = `<p class="pmeta"><span class="cat">${t(p.type)}</span><time datetime="${esc(p.date)}">${esc(fmtDate(p.date))}</time><span id="rt"></span></p>
+    head.innerHTML = `<p class="pmeta"><span class="cat">${t(p.type)}</span><time datetime="${esc(p.date)}">${esc(fmtDate(p.date))}</time><span id="rt"></span>${p.lang && p.lang !== lang ? `<span>${u("inLang")}</span>` : ""}</p>
       <h1 class="h1">${t(p.title)}</h1><p class="lead-s">${t(p.summary)}</p>
       ${(p.tags || []).length ? `<ul class="tags">${p.tags.map((x) => `<li>${t(x)}</li>`).join("")}</ul>` : ""}${pdf ? `<div class="actions">${pdf}</div>` : ""}`;
     const file = L(p.file);

@@ -27,3 +27,7 @@ js/content.js     TON CONTENU
 js/main.js        rendu, langues, navigation
 assets/           photos, PDF
 ```
+
+## Mise à jour
+Après une modification, augmente le numéro `?v=` des fichiers dans `index.html` pour que les visiteurs voient tout de suite la nouvelle version.
+Sur le site en ligne, les éléments `[[...]]` non remplis sont masqués ; ajoute `?edit` à l'adresse pour les voir.

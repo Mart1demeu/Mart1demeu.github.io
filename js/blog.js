@@ -29,7 +29,7 @@
 
   const card = (p) => `<li class="post-item">
     <a href="article.html?a=${encodeURIComponent(p.slug)}">
-      <p class="pmeta"><span class="cat">${t(p.type)}</span><time datetime="${esc(p.date)}">${esc(fmtDate(p.date))}</time>${p.lang && p.lang !== lang ? `<span>${u("inLang")}</span>` : ""}${p.draft ? `<span class="draft">${u("draft")}</span>` : ""}</p>
+      <p class="pmeta">${p.flag ? `<img class="flag" src="${esc(p.flag)}" alt="" width="24" height="16">` : ""}<span class="cat">${t(p.type)}</span><time datetime="${esc(p.date)}">${esc(fmtDate(p.date))}</time>${p.lang && p.lang !== lang ? `<span>${u("inLang")}</span>` : ""}${p.draft ? `<span class="draft">${u("draft")}</span>` : ""}</p>
       <h2>${t(p.title)}</h2>
       <p class="psum">${t(p.summary)}</p>
       ${(p.tags || []).length ? `<ul class="tags">${p.tags.map((x) => `<li>${t(x)}</li>`).join("")}</ul>` : ""}
@@ -49,7 +49,7 @@
     if (!p) { head.innerHTML = ""; body.innerHTML = `<p>${u("notFound")}</p>`; return; }
     document.title = `${(L(p.title) || "").replace(/\[\[|\]\]/g, "")} — Martin Demeulenaere`;
     const pdf = p.pdf ? `<a class="btn primary" href="${esc(p.pdf)}" target="_blank" rel="noopener">${u("pdf")}</a>` : "";
-    head.innerHTML = `<p class="pmeta"><span class="cat">${t(p.type)}</span><time datetime="${esc(p.date)}">${esc(fmtDate(p.date))}</time><span id="rt"></span>${p.lang && p.lang !== lang ? `<span>${u("inLang")}</span>` : ""}</p>
+    head.innerHTML = `<p class="pmeta">${p.flag ? `<img class="flag" src="${esc(p.flag)}" alt="" width="24" height="16">` : ""}<span class="cat">${t(p.type)}</span><time datetime="${esc(p.date)}">${esc(fmtDate(p.date))}</time><span id="rt"></span>${p.lang && p.lang !== lang ? `<span>${u("inLang")}</span>` : ""}</p>
       <h1 class="h1">${t(p.title)}</h1><p class="lead-s">${t(p.summary)}</p>
       ${(p.tags || []).length ? `<ul class="tags">${p.tags.map((x) => `<li>${t(x)}</li>`).join("")}</ul>` : ""}${pdf ? `<div class="actions">${pdf}</div>` : ""}${p.disclaimer ? `<p class="disclaimer">${u("disclaimer")}</p>` : ""}`;
     const file = L(p.file);

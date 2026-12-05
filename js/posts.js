@@ -28,6 +28,7 @@ window.POSTS = [
     title: "Égypte : la dette publique à la sortie du programme FMI",
     summary: "Quatre scénarios recalés sur les données au 5 décembre 2026. La dette ne baisse plus cette année, le refinancement reste le risque principal, et la discipline budgétaire de l'après-FMI décidera de la trajectoire.",
     tags: ["Dette souveraine", "Égypte", "FMI", "Analyse de soutenabilité"],
+    flag: "assets/flags/eg.svg",
     file: "posts/dsa-egypte-quatre-scenarios-2026.md"
   },
   {

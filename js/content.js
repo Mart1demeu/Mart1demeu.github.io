@@ -37,7 +37,7 @@ window.SITE = {
     ],
     links: {
       email: "martin.demeulenaere@hec.edu",
-      linkedin: "[[https://www.linkedin.com/in/ton-profil]]",
+      linkedin: "https://www.linkedin.com/in/martin-demeulenaere-9914b5224/",
       github: "https://github.com/Mart1demeu"
     }
   },
@@ -270,6 +270,16 @@ window.SITE = {
       ],
       skills: ["Valuation", "Damages quantification", "Due diligence"],
       highlight: ""
+    },
+    {
+      org: "Forvis Mazars",
+      logo: "assets/logos/forvis-mazars.png",
+      role: { en: "Summer intern", fr: "Stagiaire (stage d'été)" },
+      dates: { en: "Summer 2024 · 2 months", fr: "été 2024 · 2 mois" },
+      location: "[[Ville]]",
+      type: "[[Équipe / métier]]",
+      missions: ["[[Mission principale]]"],
+      skills: [], highlight: ""
     }
   ],
 
@@ -313,6 +323,16 @@ window.SITE = {
       location: "Paris",
       note: { en: "Admissible to the ENS Ulm entrance exam", fr: "Admissible au concours de l'ENS Ulm" },
       courses: [{ en: "Economics", fr: "Économie" }, { en: "Sociology", fr: "Sociologie" }, { en: "Statistics", fr: "Statistiques" }, { en: "Philosophy", fr: "Philosophie" }, { en: "History", fr: "Histoire" }]
+    },
+    {
+      school: { en: "Lycée français de Moscou", fr: "Lycée français de Moscou" },
+      logo: "assets/logos/lycee-francais-moscou.png",
+      degree: { en: "Secondary school, from 6e to terminale", fr: "Tout le secondaire, de la 6e à la terminale" },
+      field: "",
+      dates: "2014 – 2021",
+      location: { en: "Moscow", fr: "Moscou" },
+      note: "",
+      courses: []
     }
   ],
 

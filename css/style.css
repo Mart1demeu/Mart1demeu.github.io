@@ -248,7 +248,40 @@ html[lang=fr] .lang [data-l=fr],html[lang=en] .lang [data-l=en]{background:var(-
 .post-head .tags{margin-bottom:18px}
 .post-head .actions{margin-bottom:0}
 .disclaimer{margin:18px 0 0;padding:12px 16px;border-left:2px solid var(--accent);background:var(--soft);font-size:13.5px;color:var(--muted);line-height:1.55}
+.post-wrap{max-width:1080px}
+.post-wrap>.back,.post-wrap>.post-head{max-width:740px}
+.post-layout{display:grid;grid-template-columns:minmax(0,740px) 230px;gap:56px;align-items:start}
+.toc{position:sticky;top:84px;font-size:13.5px;line-height:1.45}
+.toc summary{font-weight:600;color:var(--ink);cursor:pointer;list-style:none;margin-bottom:10px;text-transform:uppercase;letter-spacing:.06em;font-size:12px}
+.toc summary::-webkit-details-marker{display:none}
+.toc ol{list-style:none;padding:0;margin:0;border-left:1px solid var(--line)}
+.toc li a{display:block;padding:5px 0 5px 14px;margin-left:-1px;border-left:2px solid transparent;color:var(--muted);text-decoration:none}
+.toc li a:hover{color:var(--ink)}
+.toc li a.on{color:var(--ink);border-left-color:var(--accent);font-weight:500}
+.progress{position:fixed;top:0;left:0;right:0;height:3px;background:var(--accent);transform:scaleX(0);transform-origin:0 50%;z-index:70}
 .prose{font-size:17px;line-height:1.75}
+.prose h2{scroll-margin-top:80px}
+.prose blockquote.note{font:400 15px/1.6 var(--sans);color:var(--muted);background:var(--soft);border-left:2px solid var(--accent);padding:14px 18px;border-radius:0 8px 8px 0;margin:0 0 1.6em}
+.prose blockquote.note strong{color:var(--ink)}
+.prose blockquote.note p{margin:0}
+.keybox{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:6px 24px 18px;margin:1.6em 0}
+.keybox h2{margin-top:.8em!important;font-size:13px!important;font-family:var(--sans)!important;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)!important}
+.keybox ul{margin-top:.6em}
+.keybox li{font-size:16px;line-height:1.6}
+.keybox li+li{margin-top:.7em}
+.fig{margin:1.8em 0;padding:16px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.fig img{margin:0 auto!important;width:100%;max-width:560px;height:auto;display:block}
+.fig figcaption{margin-top:10px;font-size:13px;color:var(--muted);text-align:center}
+.prose .scroll{overflow-x:auto;margin:1.4em 0;border:1px solid var(--line);border-radius:10px}
+.prose .scroll table{margin:0}
+.prose thead th{background:var(--soft);font-size:13px;text-transform:none;white-space:nowrap}
+.prose td.num,.prose th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.prose tbody tr:last-child td{border-bottom:0}
+.prose tr.total td{font-weight:600;background:var(--soft)}
+.prose pre{text-align:center;font-size:14.5px;white-space:pre-wrap}
+.prose td:first-child{min-width:130px}
+@media (max-width:1099px){.post-layout{grid-template-columns:minmax(0,1fr)}.post-layout .toc{position:static;order:-1;border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-bottom:24px}.post-layout{gap:0}.toc summary{margin:0}.toc details[open] summary{margin-bottom:10px}.post-wrap>.back,.post-wrap>.post-head{max-width:none}}
+@media (max-width:600px){.prose{font-size:16px}.keybox{padding:4px 16px 14px}.fig{padding:8px}.prose pre{text-align:left;font-size:13px}.prose th,.prose td{padding:7px 8px;font-size:13.5px}}
 .prose>*+*{margin-top:1.1em}
 .prose h2{font:600 26px/1.25 var(--serif);color:var(--ink);margin-top:2em}
 .prose h3{font:600 20px/1.3 var(--serif);color:var(--ink);margin-top:1.6em}

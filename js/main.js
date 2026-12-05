@@ -11,13 +11,13 @@
       workT: "Selected work", experienceT: "Experience", educationT: "Education", skillsT: "Skills", beyondT: "Beyond work",
       beyondNote: "The person behind the CV.", talk: "Let's talk.", copy: "Copy", copied: "Copied ✓", copyFail: "Select & copy", top: "Back to top ↑",
       all: "All", goal: "Goal", role: "My role", results: "Results", code: "Code", demo: "Live demo", paper: "Read the thesis",
-      highlight: "Highlight", linksTodo: "Liens GitHub / démo à ajouter", photoTodo: "Photo à ajouter : assets/portrait.jpg" },
+      highlight: "Highlight", blog: "Blog", writingT: "Writing", allPostsR: "All posts →", linksTodo: "Liens GitHub / démo à ajouter", photoTodo: "Photo à ajouter : assets/portrait.jpg" },
     fr: { skip: "Aller au contenu", about: "À propos", work: "Projets", experience: "Expériences", education: "Formation", skills: "Compétences", beyond: "Au-delà",
       hello: "Bonjour, je suis", discover: "Découvrir mon travail", touch: "Me contacter", now: "En ce moment", updated: "Mis à jour", aboutT: "Qui suis-je ?",
       workT: "Projets choisis", experienceT: "Expériences", educationT: "Formation", skillsT: "Compétences", beyondT: "Au-delà du parcours",
       beyondNote: "La personne derrière le CV.", talk: "Parlons-en.", copy: "Copier", copied: "Copié ✓", copyFail: "Sélectionne et copie", top: "Haut de page ↑",
       all: "Tous", goal: "Objectif", role: "Mon rôle", results: "Résultats", code: "Code", demo: "Démo", paper: "Lire la thèse",
-      highlight: "Fait marquant", linksTodo: "Liens GitHub / démo à ajouter", photoTodo: "Photo à ajouter : assets/portrait.jpg" }
+      highlight: "Fait marquant", blog: "Blog", writingT: "Publications", allPostsR: "Toutes les publications →", linksTodo: "Liens GitHub / démo à ajouter", photoTodo: "Photo à ajouter : assets/portrait.jpg" }
   };
   const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} } };
   const qLang = new URLSearchParams(location.search).get("lang");
@@ -152,6 +152,14 @@
   $("tiles").innerHTML = (S.beyond || []).map((b, i) => `<article class="tile">
     <div class="pic">${img(b.image, b.title)}</div>
     <p class="k">${t(b.kind)}</p><h3>${t(b.title)}</h3><p>${t(b.text)}</p></article>`).join("");
+
+  /* ---------- DERNIÈRES PUBLICATIONS ---------- */
+  const posts = (window.POSTS || []).filter((p) => !(LIVE && p.draft)).sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 3);
+  $("writing").hidden = !posts.length;
+  const fmtDate = (d) => { const [y, m, j] = String(d).split("-").map(Number); return new Date(y, (m || 1) - 1, j || 1).toLocaleDateString(lang === "fr" ? "fr-FR" : "en-GB", { day: "numeric", month: "long", year: "numeric" }); };
+  $("latestPosts").innerHTML = posts.map((p) => `<li class="post-item"><a href="article.html?a=${encodeURIComponent(p.slug)}">
+    <p class="pmeta"><span class="cat">${t(p.type)}</span><time datetime="${esc(p.date)}">${esc(fmtDate(p.date))}</time></p>
+    <h2>${t(p.title)}</h2><p class="psum">${t(p.summary)}</p></a></li>`).join("");
 
   /* ---------- CONTACT ---------- */
   $("pitch").innerHTML = t((S.contact || {}).pitch);

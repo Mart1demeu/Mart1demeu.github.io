@@ -29,7 +29,7 @@ window.SITE = {
       en: "X-HEC data science student and incoming Sovereign Advisory intern at Rothschild & Co. I am interested in what happens when a State changes the rules of the game."
     },
     location: "Paris, France",
-    photo: "", // ex. "assets/portrait.jpg" (format portrait 4:5 conseillé)
+    photo: "assets/portrait.jpg", // format portrait 4:5 conseillé
     interests: [
       { en: "Sovereign debt", fr: "Dette souveraine" },
       { en: "Energy & geopolitics", fr: "Énergie et géopolitique" },

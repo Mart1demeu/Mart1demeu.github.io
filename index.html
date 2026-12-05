@@ -9,13 +9,14 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Martin Demeulenaere — Finance &amp; AI">
 <meta property="og:description" content="Projects, experience and the person behind the CV.">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://mart1demeu.github.io/assets/portrait.jpg">
+<meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#0b1f3a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1f3a'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' text-anchor='middle' fill='%23fff'%3EM%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="css/style.css?v=6">
+<link rel="stylesheet" href="css/style.css?v=7">
 <link rel="alternate" hreflang="fr" href="https://mart1demeu.github.io/?lang=fr">
 <link rel="alternate" hreflang="en" href="https://mart1demeu.github.io/?lang=en">
 </head>
@@ -31,6 +32,7 @@
     <a href="#education" data-i18n="education">Education</a>
     <a href="#skills" data-i18n="skills">Skills</a>
     <a href="#beyond" data-i18n="beyond">Beyond</a>
+    <a href="blog.html" data-i18n="blog">Blog</a>
     <a href="#contact" class="cta">Contact</a>
   </nav>
   <button class="lang" id="langBtn" type="button" aria-label="Changer de langue / Switch language"><span data-l="fr">FR</span><span data-l="en">EN</span></button>
@@ -126,6 +128,17 @@
     </div>
   </section>
 
+  <!-- DERNIERS ARTICLES (masqué s'il n'y en a pas) -->
+  <section class="band" id="writing" aria-labelledby="writingTitle" hidden>
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="writingTitle" class="h2" data-i18n="writingT">Publications</h2>
+        <a class="more" href="blog.html" data-i18n="allPostsR">Toutes les publications →</a>
+      </div>
+      <ol class="posts" id="latestPosts"></ol>
+    </div>
+  </section>
+
   <!-- CONTACT -->
   <section class="contact band" id="contact" aria-labelledby="contactTitle">
     <div class="wrap contact-grid">
@@ -154,7 +167,8 @@
   <button type="button" id="phToggle">Masquer les repères</button>
 </div>
 
-<script src="js/content.js?v=6"></script>
-<script src="js/main.js?v=6"></script>
+<script src="js/content.js?v=7"></script>
+<script src="js/posts.js?v=7"></script>
+<script src="js/main.js?v=7"></script>
 </body>
 </html>

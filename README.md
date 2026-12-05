@@ -31,3 +31,12 @@ assets/           photos, PDF
 ## Mise à jour
 Après une modification, augmente le numéro `?v=` des fichiers dans `index.html` pour que les visiteurs voient tout de suite la nouvelle version.
 Sur le site en ligne, les éléments `[[...]]` non remplis sont masqués ; ajoute `?edit` à l'adresse pour les voir.
+
+## Publier un article (onglet Blog)
+1. Écris ton article en Markdown dans `posts/`, par ex. `posts/dollar-deux-horizons.md`
+   (titres `##`, **gras**, listes, liens, citations `>`, tableaux). Version anglaise facultative :
+   `posts/dollar-deux-horizons.en.md` (et alors `file: { fr: "posts/….md", en: "posts/….en.md" }`).
+2. Ajoute une entrée en haut de la liste dans `js/posts.js` : slug, date, type, titre, résumé, tags, file, pdf.
+3. Un PDF (ta thèse par ex.) se dépose dans `assets/docs/` et se renseigne dans `pdf`.
+4. `draft: true` = brouillon, invisible en ligne (visible avec `?edit`). Passe à `false` pour publier.
+5. Pousse sur GitHub : l'article apparaît sur `blog.html` et dans « Publications » sur l'accueil.

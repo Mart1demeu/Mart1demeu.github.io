@@ -120,7 +120,7 @@
   };
 
   /* ---------- EXPERIENCE ---------- */
-  $("timeline").innerHTML = (S.experience || []).map((e) => `<li class="tl">
+  $("timeline").innerHTML = (S.experience || []).filter((e) => !(LIVE && e.hidden)).map((e) => `<li class="tl">
     <div class="when"><b>${t(e.dates)}</b>${t(e.location)}</div>
     <span class="dot" aria-hidden="true"></span>
     <div class="what">

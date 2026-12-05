@@ -270,6 +270,7 @@ window.SITE = {
       highlight: ""
     },
     {
+      hidden: true, // masqué en ligne tant que ville / équipe / missions ne sont pas renseignées (visible avec ?edit)
       org: "Forvis Mazars",
       logo: "assets/logos/forvis-mazars.png",
       role: { en: "Summer intern", fr: "Stagiaire (stage d'été)" },

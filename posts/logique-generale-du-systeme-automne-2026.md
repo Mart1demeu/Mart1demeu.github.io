@@ -1,4 +1,4 @@
-> **Premier brouillon — travail d'analyse générale du système.**
+> **Document de travail — analyse générale du système.**
 > Ce texte cherche la logique commune à une série de fiches de lecture que j'ai rédigées entre l'été et la fin de l'automne 2026. Ce n'est ni une prévision, ni un conseil en investissement. Les auteurs cités sont traités comme **objets d'analyse**, pas comme autorités : beaucoup sont des commentateurs hétérodoxes, avec des biais déclarés. Les chiffres du corps du texte sont ceux rapportés dans les fiches à leur date (septembre à novembre 2026). Les principales prévisions ont été confrontées aux données disponibles au 5 décembre 2026 : voir l'encadré « Ce qui s'est passé depuis » ci-dessous. Étiquettes utilisées : **[FAIT rapporté]**, **[THÈSE]** (l'avis d'un auteur), **[CONTREPOINT]**, **[MA LECTURE]**.
 
 # Un système sous contrainte : la logique commune à une vingtaine de fiches d'analyse
@@ -149,7 +149,7 @@ En assemblant les fiches, la chaîne qui ressort est la suivante :
 - Une normalisation rapide des flux énergétiques (réouverture effective d'Ormuz).
 - En Europe : un spread français qui se resserre sans intervention de la BCE.
 
-## 9. Limites de ce brouillon
+## 9. Limites de ce travail
 
 - Les chiffres du corps du texte viennent des fiches, à leur date. Les principales prévisions ont été mises à jour au 5 décembre 2026, en partie à partir de sources secondaires (agrégateurs de données, presse) ; une version définitive devrait s'appuyer uniquement sur les sources primaires (Fed, Trésor américain, EIA, AFT, Banque de France).
 - Le corpus n'est pas représentatif : il surreprésente les voix critiques du système. Une version aboutie devrait partir du consensus (FMI, BRI, agences de notation, banques centrales) puis introduire ces lectures alternatives.

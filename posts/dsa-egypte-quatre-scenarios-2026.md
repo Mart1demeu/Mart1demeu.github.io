@@ -12,24 +12,62 @@
 
 ## Ce qui a changé depuis octobre
 
-La version d'octobre testait quatre scénarios. Sept semaines plus tard, la réalité ne correspond à aucun des quatre. Elle les recoupe en partie.
+La version d'octobre testait quatre scénarios. Sept semaines plus tard, la réalité ne correspond à aucun des quatre. Les comptes extérieurs ressemblent au scénario de base. Le change et les taux ressemblent à une version atténuée du scénario de choc. Le soutien du Golfe améliore le refinancement sans réduire la dette, ce qui éloigne le scénario 4.
 
 | Variable | Hypothèse d'octobre | Observé au 5 décembre | Lecture |
 | --- | --- | --- | --- |
-| Engagement militaire | Scénario 3 : engagement aux côtés de Riyad | Parlement favorable en octobre ; présence militaire confirmée le 10 novembre, mission « défensive » | Réalisé, mais sous forme défensive |
-| Livre (EGP pour 1 $) | Base : +6 % sur l'exercice ; choc militaire : +26 % | 49,13 au 30 juin, plus bas historique à 56,39 fin octobre, 53,92 le 4 décembre | +9,7 % depuis juillet : entre la base et le scénario défavorable |
+| Engagement militaire | Scénario 3 : engagement aux côtés de Riyad | Autorisé par le Parlement en octobre ; présence confirmée le 10 novembre, mission « défensive » | Réalisé, sous forme défensive |
+| Livre (EGP pour 1 $) | Base : +6 % sur l'exercice ; choc militaire : +26 % | 49,13 au 30 juin, record à 56,31 le 27 octobre, 53,92 le 4 décembre | +9,7 % depuis juillet : entre la base et le scénario défavorable |
 | Taux directeur | Choc : +300 pb sur les émissions | +100 pb le 29 octobre (dépôt à 20 %, prêt à 21 %) | Resserrement préventif, plus modéré que le choc |
 | Inflation urbaine | FMI : environ 16,7 % en moyenne au S2 2026 | 12,7 % en octobre (13,9 % en septembre) | Plus basse que prévu |
-| Canal de Suez | Défavorable FMI : recettes figées | 724 M$ en octobre (+94 % sur un an), 780 M$ en novembre (+105 %) | Contredit le scénario défavorable |
+| Canal de Suez | Défavorable FMI : recettes figées | 724 M$ en octobre, 780 M$ en novembre | Contredit le scénario défavorable |
+| Pétrole (Brent) | Défavorable FMI : 103 $ | Environ 90 à 96 $ fin novembre | Moins pénalisant que prévu |
 | Soutien du Golfe | Scénario 4 : 15 Md$ affectés au désendettement | Aucun paquet annoncé ; prolongation du dépôt saoudien de 5,3 Md$ rapportée par une seule source | Le scénario 4 ne s'est pas matérialisé |
-| Pétrole (Brent) | Défavorable FMI : 103 $ | Environ 90–96 $ fin novembre, −19 % sur le mois | Moins pénalisant que prévu |
-| Réserves de change | — | 57,5 Md$ fin octobre, un record | Coussin de liquidité solide |
 
-Deux points méritent d'être soulignés.
+### Front militaire et mer Rouge
 
-**Le soutien du Golfe a pris la forme d'un roulement, pas d'un apport.** Prolonger un dépôt évite un pic de remboursement en devises. Cela ne réduit pas le stock de dette. Le canal de désendettement direct du scénario 4, d'environ 2,7 points de PIB, ne joue donc pas.
+**Faits.** Le 17 octobre, le président al-Sissi s'est dit prêt à soutenir militairement l'Arabie saoudite. Le Parlement a autorisé l'envoi de forces le même mois. Le 10 novembre, sur France 24, le ministre des Affaires étrangères Badr Abdelatty a confirmé que des forces égyptiennes étaient déjà présentes dans le royaume depuis plusieurs mois. Leur mission est officiellement défensive : protéger des « sites sensibles », dont les lieux saints. Ni les effectifs ni les équipements n'ont été publiés.
 
-**La hausse de taux du 29 octobre visait d'abord les capitaux étrangers.** La banque centrale l'a qualifiée de « préventive », pour contenir l'inflation importée. Elle est intervenue au moment où la livre passait 56 et où les non-résidents vendaient massivement des bons du Trésor. L'inflation, elle, baissait. C'est le canal de transmission que la version d'octobre identifiait : le refinancement domestique dépend de la confiance des investisseurs étrangers.
+Le conflit s'est durci en novembre :
+- **9 novembre** : Riyad signale une nouvelle attaque contre l'oléoduc Est-Ouest, dans la région de Médine. L'incendie est limité et l'exploitation n'est pas interrompue. Cet oléoduc achemine environ 4 millions de barils par jour vers Yanbu, en contournement d'Ormuz. Les Houthis revendiquent aussi une frappe sur une installation d'Aramco à Yanbu, que Riyad n'a pas confirmée.
+- **15 novembre** : les forces alliées au gouvernement yéménite quittent les abords de Bab el-Mandeb pour défendre Aden.
+- **Fin novembre** : les Houthis menacent Djeddah et l'ensemble des ports saoudiens de la mer Rouge si la coalition frappe Hodeïda. Ils appellent les armateurs à en retirer leurs navires. La coalition annonce une opération contre le port de Hodeïda.
+
+**Lecture.** L'Égypte est désormais partie au conflit aux yeux des Houthis. Pourtant, le trafic à Suez repart. Cette reprise repose sur la retenue des Houthis envers les navires qui transitent, pas sur une sécurisation de la zone. Elle peut donc s'inverser du jour au lendemain.
+
+### Énergie
+
+**Faits.** Le Brent a perdu près de 19 % en novembre et clôturait autour de 90 à 96 $ le 30 novembre, selon l'échéance. C'est moins que les 103 $ du scénario défavorable du FMI. Le gaz pèse davantage. Le ministère du Pétrole avait budgété environ 10,1 Md$ d'importations de GNL pour l'exercice 2026/27. Il en avait déjà dépensé 5,8 Md$ au 6 octobre. Pour limiter la facture, le gouvernement a réduit d'un tiers les livraisons de gaz aux producteurs d'engrais début novembre, après une première baisse de 20 %.
+
+**Lecture.** Le pétrole soulage le compte courant, mais le GNL l'alourdit. Le dépassement probable du budget gazier est l'un des canaux par lesquels le solde primaire peut glisser sous 5 %.
+
+### Comptes extérieurs
+
+![Recettes mensuelles du canal de Suez, en millions de dollars](posts/media/dsa-egypte-quatre-scenarios-2026/suez-recettes-2026.svg)
+
+**Faits.**
+- **Suez.** Les recettes ont atteint 724 M$ en octobre et 780 M$ en novembre, soit +105 % sur un an. Novembre représente 91 % de la moyenne mensuelle de 2023, l'année record (10,25 Md$).
+- **Réserves.** Les réserves nettes ont atteint 57,5 Md$ fin octobre, un record. Les chiffres de novembre ne sont pas encore publiés.
+- **Besoins extérieurs.** Le rapport du FMI de juillet projette des besoins de financement extérieurs d'environ 32,6 Md$.
+- **Accès au marché.** Le 3 novembre, le Trésor a levé 500 M$ en rouvrant deux obligations en dollars existantes (échéances 2030 et 2033). Le marché reste ouvert, mais pour de petits montants.
+
+### Change, taux et inflation
+
+![Cours du dollar en livres égyptiennes, fin de mois, 2026](posts/media/dsa-egypte-quatre-scenarios-2026/change-usd-egp-2026.svg)
+
+**Faits.** Le dollar valait 47,95 livres fin février, avant la guerre. Il a atteint un record de 56,31 livres le 27 octobre, puis est revenu à 53,92 le 4 décembre. La banque centrale a relevé ses taux de 100 pb le 29 octobre, pour la première fois depuis mars 2024. L'inflation urbaine est tombée à 12,7 % en octobre, et l'inflation sous-jacente à 13,1 %.
+
+**Pourquoi deux chiffres de dépréciation.** Depuis l'avant-guerre, le dollar a pris 12,4 % face à la livre, et jusqu'à 17 % au plus haut d'octobre. Le modèle, lui, raisonne par exercice budgétaire, qui commence le 1ᵉʳ juillet. Le bon point de départ est donc le cours du 30 juin, 49,13. Sur cette base, la hausse est de 9,7 %. La dépréciation subie entre mars et juin appartient à l'exercice 2025/26, déjà intégré au point de départ de 85,6 %.
+
+**Lecture.** La hausse de taux visait d'abord les capitaux étrangers. La banque centrale l'a qualifiée de « préventive », pour contenir l'inflation importée. Elle est intervenue au moment où la livre passait 56 et où les non-résidents vendaient massivement des bons du Trésor. L'inflation, elle, baissait. C'est le canal que la version d'octobre identifiait : le refinancement domestique dépend de la confiance des investisseurs étrangers.
+
+### Financement officiel
+
+**Faits.** Les services du FMI et le gouvernement ont conclu un accord sur la revue finale le 19 novembre. Son approbation débloquerait environ 2,3 Md$, soit 1,5 Md$ au titre de l'EFF et jusqu'à 0,8 Md$ au titre de la RSF. Le total versé sur le programme atteindrait alors environ 9,6 Md$. Les deux facilités expirent le 15 décembre. Le gouvernement dit ne pas avoir besoin d'un nouveau programme. Il présente à la place un programme national de transformation économique pour 2027–2030.
+
+Côté Golfe, l'Arabie saoudite détenait un dépôt d'environ 5,3 Md$ à la banque centrale, arrivant à échéance en octobre 2026. Selon Arab Finance, seule source à le rapporter, Riyad aurait accepté de le prolonger d'un an. Aucun nouveau paquet n'a été annoncé.
+
+**Lecture.** Un roulement de dépôt évite un pic de remboursement en devises. Il ne réduit pas le stock de dette. Le canal de désendettement direct du scénario 4, d'environ 2,7 points de PIB, ne joue donc pas.
 
 ## Le modèle recalé
 
@@ -153,7 +191,7 @@ Les probabilités ci-dessous sont mes estimations subjectives. Elles n'ont pas d
 ## Sources
 
 **Modèle**
-- FMI, *Egypt — Seventh Review under the Extended Fund Facility*, Country Report No. 26/224 (juillet 2026) : Text Table 2, Encadré 1, §4.
+- FMI, *Egypt — Seventh Review under the Extended Fund Facility*, Country Report No. 26/224 (juillet 2026) : Text Table 2, Text Table 6 (besoins de financement extérieurs), Encadré 1, §4.
 - FMI, *Arab Republic of Egypt — 2025 Article IV Consultation*, Country Report No. 25/186 : Table 1, Table 3a.
 
 **Données et faits récents**
@@ -165,5 +203,9 @@ Les probabilités ci-dessous sont mes estimations subjectives. Elles n'ont pas d
 - Après-programme et objectif de BFB : [Al-Ahram Weekly, 25 novembre 2026](https://english.ahram.org.eg/News/583261.aspx).
 - Déploiement militaire : [The National, 11 novembre 2026](https://thenationalnews.com/news/mena/2026/11/11/egypts-foreign-minister-says-countrys-military-is-helping-saudi-arabia-defend-sensitive-sites) ; [Middle East Eye, 11 novembre 2026](https://www.middleeasteye.net/news/egypt-deployed-forces-saudi-arabia-before-sisi-pledge-military-support), sources anonymes.
 - Dépôt saoudien : [The New Arab, 22 septembre 2026](https://www.newarab.com/news/egypt-races-secure-54bn-saudi-deposit-amid-regional-wars) pour les montants ; [Arab Finance](https://arabfinance.com/ar/news/newdetails/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%AA%D9%85%D8%AF%D9%8A%D8%AF-%D9%88%D8%AF%D9%8A%D8%B9%D8%A9), en arabe, pour la prolongation.
+- Énergie : attaque sur l'oléoduc Est-Ouest ([Al Jazeera, 9 novembre 2026](https://www.aljazeera.com/news/2026/11/10/saudi-arabia-reports-new-attack-on-key-east-west-pipeline)) ; revendication houthie sur Yanbu ([L'Orient-Le Jour](https://today.lorientlejour.com/article/1547742/yemens-houthis-say-they-attacked-aramco-facilities-in-yanbu-no-saudi-confirmation.html)) ; GNL et engrais (Reuters, repris par [gCaptain, 8 novembre 2026](https://gcaptain.com/egypt-deepens-gas-cuts-to-fertilizer-makers-as-energy-squeeze-tightens/)).
+- Yémen : retrait de Bab el-Mandeb ([Al Jazeera, 15 novembre 2026](https://www.aljazeera.com/news/2026/11/15/yemeni-government-forces-redeploy-from-bab-al-mandeb-to-defend-aden)) ; menaces sur les ports saoudiens ([Al Jazeera, 20 novembre 2026](https://aljazeera.com/news/2026/11/20/saudi-coalition-and-houthis-exchange-threats-to-bomb-key-ports)).
+- Émission obligataire du 3 novembre 2026 : [Egyptian Streets](https://egyptianstreets.com/2026/11/03/egypt-raises-500-million-by-reopening-existing-dollar-bonds/).
+- Recettes de Suez en 2023 : Autorité du canal de Suez, rapportées par [Africanews](https://www.africanews.com/2025/04/17/egypts-revenue-from-the-suez-canal-plunged-sharply-in-2024/).
 - Pétrole : clôture du 30 novembre 2026, rapportée par [The Nation](https://www.nationthailand.com/news/world/40074120).
 - Taux de change : cours de marché quotidiens USD/EGP compilés par [Pound Sterling Live](https://www.poundsterlinglive.com/history/USD-EGP-2026).

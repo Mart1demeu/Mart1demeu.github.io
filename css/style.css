@@ -341,3 +341,5 @@ html[lang=fr] .lang [data-l=fr],html[lang=en] .lang [data-l=en]{background:var(-
   html{scroll-behavior:auto}
 }
 body[data-page] main{min-height:calc(100vh - 140px)}
+
+.pmeta{align-items:center}.pmeta .flag{width:24px;height:16px;border-radius:2px;box-shadow:0 0 0 1px rgba(11,31,58,.15);margin-right:-4px}

@@ -38,7 +38,8 @@ window.SITE = {
     links: {
       email: "martin.demeulenaere@hec.edu",
       linkedin: "https://www.linkedin.com/in/martin-demeulenaere-9914b5224/",
-      github: "https://github.com/Mart1demeu"
+      github: "https://github.com/Mart1demeu",
+      cv: "assets/docs/cv-martin-demeulenaere.pdf" // version publique : sans adresse, téléphone ni noms de clients
     }
   },
 

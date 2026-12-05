@@ -17,7 +17,11 @@ window.SITE = {
   meta: {
     title: "Martin Demeulenaere — Finance, States & AI",
     defaultLang: "fr", // "fr" ou "en" : langue affichée à la première visite
-    description: "Martin Demeulenaere — HEC Paris, X-HEC Data Science & AI. Sovereign advisory, project finance and AI engineering.",
+    // = l'accroche (person.tagline) ; reprise telle quelle dans <meta name="description"> et og:description de index.html
+    description: {
+      fr: "Étudiant X-HEC en data science, futur stagiaire en conseil souverain chez Rothschild & Co, je m'intéresse à ce qui se passe quand un État change les règles du jeu.",
+      en: "X-HEC data science student and incoming Sovereign Advisory intern at Rothschild & Co. I am interested in what happens when a State changes the rules of the game."
+    },
     url: "https://mart1demeu.github.io/"
   },
 

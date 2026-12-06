@@ -96,8 +96,8 @@ window.SITE = {
     { kind: { fr: "Lettres", en: "Letters" },
       title: { fr: "Trois livres sur la fabrique de l'opinion", en: "Three books on how opinion is made" },
       quote: { text: { fr: "« La manipulation consciente et intelligente des habitudes et des opinions organisées des masses est un élément important de la société démocratique. »", en: "“The conscious and intelligent manipulation of the organized habits and opinions of the masses is an important element in democratic society.”" }, src: { fr: "Edward Bernays, Propaganda (1928), première phrase (traduction personnelle)", en: "Edward Bernays, Propaganda (1928), opening sentence" } },
-      text: { fr: "Mes trois livres préférés : Propaganda de Bernays, Le Viol des foules par la propagande politique de Serge Tchakhotine (1939) et Nous d'Evgueni Zamiatine, écrit en 1920-1921. Ils expliquent pourquoi j'ai passé une partie de 2026 à travailler sur la désinformation, côté attaque comme côté défense.",
-        en: "My three favourite books: Bernays's Propaganda, Serge Tchakhotine's The Rape of the Masses (1939) and Yevgeny Zamyatin's We, written in 1920–21. They explain why I spent part of 2026 working on disinformation, from the attacker's side as well as the defender's." } }
+      text: { fr: "Mes trois livres préférés : Propaganda de Bernays, Le Viol des foules par la propagande politique de Serge Tchakhotine (1939) et Nous d'Evgueni Zamiatine, écrit en 1920-1921. Ils expliquent pourquoi j'ai passé une partie de 2026 à travailler sur la désinformation, jusqu'à un exercice de red team pour la DGA.",
+        en: "My three favourite books: Bernays's Propaganda, Serge Tchakhotine's The Rape of the Masses (1939) and Yevgeny Zamyatin's We, written in 1920–21. They explain why I spent part of 2026 working on disinformation, up to a red-team exercise for the DGA." } }
   ],
 
   /* Projets : featured: true => grande carte en tête. */
@@ -120,21 +120,6 @@ window.SITE = {
       tech: ["Options", "Disinformation", "Red teaming"],
       repo: "", demo: "", image: ""
     },
-    {
-      title: "Hackathon Artefact « Adopt AI »",
-      year: "2026",
-      category: { en: "Competitions", fr: "Compétitions" },
-      context: { en: "With ENSAE and Sciences Po students", fr: "Avec des étudiants de l'ENSAE et de Sciences Po" },
-      summary: {
-        en: "Disinformation and democratic sovereignty: giving citizens the cognitive tools to resist manipulation (inoculation, prebunking).",
-        fr: "Désinformation et souveraineté démocratique : donner aux citoyens les outils cognitifs pour résister à la manipulation (inoculation, prebunking)."
-      },
-      problem: "", role: "",
-      results: "[[Issue du hackathon]]",
-      tech: ["AI", "Disinformation"],
-      repo: "", demo: "", image: ""
-    },
-
     {
       // Note d'investissement personnelle (ex-« thèse ») — texte complet sur la page article.html?a=these-xrp-correspondent-banking
       title: "XRP comme couche de settlement-collateral",
@@ -174,8 +159,8 @@ window.SITE = {
         { en: "Building the tech and AI function of a newly launched mid-cap PE fund from scratch, directly with the partners. The bottleneck was not finding targets, but the same company being reviewed three times by three people with no memory of the first two. Hence the principle: memory before intelligence.",
           fr: "Construction de zéro de la fonction tech et IA d'un nouveau fonds de PE mid-cap, directement avec les associés. Le goulot d'étranglement n'était pas de trouver des cibles, mais qu'une même société soit examinée trois fois par trois personnes sans mémoire des deux premières. D'où le principe : la mémoire avant l'intelligence." },
         { en: "Azure-hosted internal portal: dealflow, LP fundraising, “Ask Orso” chat, multi-agent orchestration.", fr: "Portail interne hébergé sur Azure : dealflow, levée LP, chat « Ask Orso », orchestration multi-agents." },
-        { en: "Teaser pipeline on 500+ teasers and IMs from brokers: LLM extraction (name, sector, revenue, EBITDA, headcount), fuzzy de-duplication, enrichment from company registries. Built in n8n to iterate fast with two partners, with a planned move to Python services once the flows are validated: we build for the stage the fund is in, not the one it would like to be in.",
-          fr: "Pipeline sur 500+ teasers et IMs de courtiers : extraction par LLM (nom, secteur, CA, EBITDA, effectifs), dédoublonnage approximatif, enrichissement par les registres d'entreprises. Construit sous n8n pour itérer vite à deux associés, avec une migration prévue vers des services Python une fois les flux validés : on construit pour la phase où est le fonds, pas pour celle où il voudrait être." },
+        { en: "Teaser pipeline on 500+ teasers and IMs from brokers: LLM extraction (name, sector, revenue, EBITDA, headcount), fuzzy de-duplication, enrichment from company registries. Built in Python, kept deliberately simple to iterate fast with two partners: we build for the stage the fund is in, not the one it would like to be in.",
+          fr: "Pipeline sur 500+ teasers et IMs de courtiers : extraction par LLM (nom, secteur, CA, EBITDA, effectifs), dédoublonnage approximatif, enrichissement par les registres d'entreprises. Construit en Python, volontairement simple pour itérer vite à deux associés : on construit pour la phase où est le fonds, pas pour celle où il voudrait être." },
         { en: "A useful mistake: de-duplication only looked at names, so two subsidiaries with the same name but different company IDs were merged. A partner spotted it; I added the legal identifier. It is the best argument I know for putting tools in front of users early.",
           fr: "L'erreur utile : le dédoublonnage ne portait que sur le nom, et deux filiales homonymes aux SIREN différents ont été fusionnées. Un associé l'a vu ; j'ai ajouté l'identifiant légal. C'est le meilleur argument que je connaisse pour mettre les outils entre les mains des utilisateurs tôt." },
         { en: "Migrated 1,500+ historical and 140 live deals to a CRM connected to Claude; drafted the fund's AI governance policy, signed by the partners.", fr: "Migration de 1 500+ deals historiques et 140 deals actifs vers un CRM connecté à Claude ; rédaction de la politique de gouvernance IA du fonds, signée par les associés." }
@@ -297,7 +282,7 @@ window.SITE = {
   skills: [
     { group: "Finance", items: [{ name: "Project finance (CFADS, DSCR, LLCR)" }, { name: "Valuation (DCF, LBO)" }, { name: { en: "Debt sustainability analysis", fr: "Analyse de soutenabilité de la dette" } }, { name: "Due diligence & disputes" }] },
     { group: { en: "AI & LLMs", fr: "IA et LLM" }, items: [{ name: "Prompt engineering" }, { name: "RAG pipelines" }, { name: "Multi-agent systems" }, { name: "LLM evaluation & fine-tuning" }] },
-    { group: { en: "Programming", fr: "Programmation" }, items: [{ name: "Python (pandas, NumPy, scikit-learn)" }, { name: "SQL" }, { name: "n8n" }] },
+    { group: { en: "Programming", fr: "Programmation" }, items: [{ name: "Python (pandas, NumPy, scikit-learn)" }, { name: "SQL" }] },
     { group: { en: "Software & tools", fr: "Logiciels et outils" }, items: [{ name: { en: "Excel (advanced modelling)", fr: "Excel (modélisation avancée)" } }, { name: "PowerPoint" }, { name: "Capital IQ" }, { name: "MergerMarket" }] },
     { group: { en: "Languages", fr: "Langues" }, items: [
       { name: { en: "French — native", fr: "Français — langue maternelle" } },

@@ -51,8 +51,8 @@ window.SITE = {
 
   about: {
     lead: {
-      fr: "Né à Caracas en 2004, j'ai grandi entre la France, Calgary et Moscou, avec six mois à Barcelone.",
-      en: "Born in Caracas in 2004, I grew up between France, Calgary and Moscow, with six months in Barcelona."
+      fr: "Né à Caracas en 2004, j'ai grandi entre la France, Calgary et Moscou.",
+      en: "Born in Caracas in 2004, I grew up between France, Calgary and Moscow."
     },
     paragraphs: [
       { fr: "Mon intérêt pour la dette des États ne vient pas d'un cours. Il vient d'abord d'une histoire de famille : au Venezuela, les projets pétroliers de la ceinture de l'Orénoque ont été nationalisés sous Hugo Chávez. J'en ai gardé une idée simple : du jour au lendemain, un État peut réécrire un contrat.",
@@ -285,7 +285,7 @@ window.SITE = {
       field: "",
       dates: "2014 – 2021",
       location: { en: "Moscow", fr: "Moscou" },
-      note: "",
+      note: { fr: "Échange AEFE de six mois au Lycée français de Barcelone. Jeux internationaux de la jeunesse (AEFE-UNSS) au Liban en 2019, dans l'équipe « Russie ».", en: "Six-month AEFE exchange at the Lycée français de Barcelone. International Youth Games (AEFE-UNSS) in Lebanon in 2019, on the 'Russia' team." },
       courses: []
     }
   ],

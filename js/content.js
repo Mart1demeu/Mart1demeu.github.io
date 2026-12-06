@@ -51,8 +51,8 @@ window.SITE = {
 
   about: {
     lead: {
-      fr: "Né à Caracas en 2004, j'ai grandi entre la France, Calgary et Moscou, avec six mois à Barcelone.",
-      en: "Born in Caracas in 2004, I grew up between France, Calgary and Moscow, with six months in Barcelona."
+      fr: "Né à Caracas en 2004, j'ai grandi entre la France, Calgary et Moscou.",
+      en: "Born in Caracas in 2004, I grew up between France, Calgary and Moscow."
     },
     paragraphs: [
       { fr: "Mon intérêt pour la dette des États ne vient pas d'un cours. Il vient d'abord d'une histoire de famille : au Venezuela, les projets pétroliers de la ceinture de l'Orénoque ont été nationalisés sous Hugo Chávez. J'en ai gardé une idée simple : du jour au lendemain, un État peut réécrire un contrat.",
@@ -72,32 +72,44 @@ window.SITE = {
      avec éventuellement une formule (formula) ou une citation (quote: { text, src }). */
   notebook: [
     { kind: { fr: "Chiffres", en: "Numbers" },
+      visual: { fr: "assets/carnet/austerite-fr.svg", en: "assets/carnet/austerite-en.svg" },
+      short: { fr: "Couper le déficit peut faire monter le ratio de dette : tout dépend du multiplicateur.", en: "Cutting the deficit can raise the debt ratio: it all depends on the multiplier." },
       title: { fr: "Quand l'austérité fait monter la dette", en: "When austerity raises the debt ratio" },
       formula: "Δd ≈ x · (m · d − 1)",
       text: { fr: "Réduire le déficit de x points de PIB fait baisser la dette, mais le PIB recule aussi, de m·x, où m est le multiplicateur budgétaire. Si m·d dépasse 1, le ratio de dette monte à court terme. Pour la France, dont la dette atteint environ 119 % du PIB (INSEE, 2e trimestre 2026), le seuil est un multiplicateur d'environ 0,84. Or Olivier Blanchard et Daniel Leigh ont montré en 2013, au FMI, que les prévisions avaient sous-estimé les multiplicateurs pendant la crise européenne. Le contrepoint existe, l'« austérité expansionniste » de Giavazzi, Pagano puis Alesina, et c'est ce débat qui m'intéresse.",
         en: "Cutting the deficit by x points of GDP lowers the debt, but GDP falls too, by m·x, where m is the fiscal multiplier. If m·d exceeds 1, the debt ratio rises in the short run. For France, with debt at about 119% of GDP (INSEE, Q2 2026), the threshold is a multiplier of about 0.84. Yet Olivier Blanchard and Daniel Leigh showed in 2013, at the IMF, that forecasts had underestimated multipliers during the euro crisis. The counterpoint exists, the 'expansionary austerity' of Giavazzi, Pagano and later Alesina, and that debate is what interests me." } },
     { kind: { fr: "Chiffres", en: "Numbers" },
+      visual: { fr: "assets/carnet/credit-depot-fr.svg", en: "assets/carnet/credit-depot-en.svg" },
+      short: { fr: "Une banque ne prête pas les dépôts qu'elle reçoit : c'est le crédit qui crée le dépôt.", en: "A bank does not lend out the deposits it receives: the loan creates the deposit." },
       title: { fr: "Les crédits font les dépôts", en: "Loans create deposits" },
       text: { fr: "On apprend souvent qu'une banque prête les dépôts qu'elle reçoit. La Banque d'Angleterre a rappelé en 2014 que c'est l'inverse : accorder un crédit crée un dépôt. Ce qui limite le crédit, c'est le prix de la liquidité, le capital des banques et la demande d'emprunt. C'est pour cela que le quantitative easing n'a pas mécaniquement produit d'inflation.",
         en: "We are often taught that a bank lends out the deposits it receives. The Bank of England reminded us in 2014 that it is the other way round: granting a loan creates a deposit. What limits credit is the price of liquidity, bank capital and the demand for borrowing. That is why quantitative easing did not mechanically produce inflation." } },
     { kind: { fr: "Chiffres", en: "Numbers" },
+      visual: { fr: "assets/carnet/dollar-fr.svg", en: "assets/carnet/dollar-en.svg" },
+      short: { fr: "En 2026, la hausse des taux américains vient du taux réel, pas de l'inflation.", en: "In 2026, the rise in US yields came from the real rate, not from inflation." },
       title: { fr: "Le dollar ne perd pas sa place, il perd une prime", en: "The dollar is not losing its place, it is losing a premium" },
       text: { fr: "Entre fin janvier et début octobre 2026, le dollar a gagné environ 6 %. Mais la hausse du taux américain à 10 ans, +1,04 point, venait presque entièrement du taux réel (+1,02) et presque pas de l'inflation anticipée (+0,02). Depuis fin septembre, le long de la courbe monte sans que le dollar suive. Ma lecture, à l'automne 2026 : le dollar garde sa place, mais perd une partie de sa prime de valeur refuge. Et si les banques centrales achètent de l'or, c'est que l'or ne dépend d'aucun État.",
         en: "Between late January and early October 2026, the dollar gained about 6%. But the rise in the US 10-year yield, +1.04 points, came almost entirely from the real rate (+1.02) and hardly from expected inflation (+0.02). Since late September, the long end has kept rising without the dollar following. My reading, in autumn 2026: the dollar keeps its place but loses part of its safe-haven premium. And if central banks are buying gold, it is because gold depends on no State." } },
     { kind: { fr: "Lettres", en: "Letters" },
+      feature: true,
+      short: { fr: "Une crise fiscale précède la Révolution ; une loi de finances a embrasé le Kenya en 2024.", en: "A fiscal crisis came before the Revolution; a finance bill set Kenya alight in 2024." },
       title: { fr: "Tocqueville et la loi de finances kényane", en: "Tocqueville and Kenya's finance bill" },
       quote: { text: { fr: "« Le moment le plus dangereux pour un mauvais gouvernement est d'ordinaire celui où il commence à se réformer. »", en: "“The most dangerous moment for a bad government is usually when it begins to reform.”" }, src: { fr: "Tocqueville, L'Ancien Régime et la Révolution (1856)", en: "Tocqueville, The Old Regime and the Revolution (1856)" } },
       text: { fr: "Tocqueville montre qu'une crise fiscale précède la Révolution. En juin 2024 au Kenya, c'est une loi de finances qui a fait descendre la jeunesse dans la rue. La dette n'est jamais seulement une affaire de ratios : c'est un contrat politique, et il se renégocie parfois dans la rue.",
         en: "Tocqueville shows that a fiscal crisis came before the Revolution. In June 2024 in Kenya, it was a finance bill that brought young people into the streets. Debt is never just a matter of ratios: it is a political contract, and it is sometimes renegotiated in the street." } },
     { kind: { fr: "Lettres", en: "Letters" },
+      visual: { fr: "assets/carnet/kolyma-fr.svg", en: "assets/carnet/kolyma-en.svg" },
+      short: { fr: "Magadan par la route construite par les détenus du Goulag, en 2020.", en: "To Magadan by the road built by Gulag prisoners, in 2020." },
       title: { fr: "La route de la Kolyma", en: "The Kolyma road" },
       text: { fr: "En 2020, j'ai pris la route de la Kolyma jusqu'à Magadan. On l'appelle la « route des os » : elle a été construite par les détenus du Goulag, ceux dont parlent les Récits de la Kolyma de Varlam Chalamov. Ce voyage a nourri un exposé en russe sur Svetlana Alexievitch, prix Nobel de littérature 2015, qui a fait de la parole des témoins un genre à part entière.",
         en: "In 2020 I took the Kolyma highway to Magadan. It is called the 'road of bones': it was built by Gulag prisoners, the ones Varlam Shalamov wrote about in Kolyma Tales. The trip fed into a talk I gave in Russian on Svetlana Alexievich, Nobel laureate in 2015, who turned the voices of witnesses into a genre of its own." } },
     { kind: { fr: "Lettres", en: "Letters" },
-      title: { fr: "Trois livres sur la fabrique de l'opinion", en: "Three books on how opinion is made" },
+      covers: ["assets/carnet/livres/bernays.jpg", "assets/carnet/livres/tchakhotine.jpg", "assets/carnet/livres/bernanos.jpg"],
+      short: { fr: "Mes trois livres préférés : ce que la propagande et la machine font à la liberté de penser.", en: "My three favourite books: what propaganda and machines do to freedom of thought." },
+      title: { fr: "Trois livres sur la liberté de penser", en: "Three books on freedom of thought" },
       quote: { text: { fr: "« La manipulation consciente et intelligente des habitudes et des opinions organisées des masses est un élément important de la société démocratique. »", en: "“The conscious and intelligent manipulation of the organized habits and opinions of the masses is an important element in democratic society.”" }, src: { fr: "Edward Bernays, Propaganda (1928), première phrase (traduction personnelle)", en: "Edward Bernays, Propaganda (1928), opening sentence" } },
-      text: { fr: "Mes trois livres préférés : Propaganda de Bernays, Le Viol des foules par la propagande politique de Serge Tchakhotine (1939) et Nous d'Evgueni Zamiatine, écrit en 1920-1921. Ils expliquent pourquoi j'ai passé une partie de 2026 à travailler sur la désinformation, côté attaque comme côté défense.",
-        en: "My three favourite books: Bernays's Propaganda, Serge Tchakhotine's The Rape of the Masses (1939) and Yevgeny Zamyatin's We, written in 1920–21. They explain why I spent part of 2026 working on disinformation, from the attacker's side as well as the defender's." } }
+      text: { fr: "Mes trois livres préférés : Propaganda de Bernays, Le Viol des foules par la propagande politique de Serge Tchakhotine (1939) et La France contre les robots de Georges Bernanos. Les deux premiers démontent la fabrique de l'opinion ; le troisième se demande ce que la civilisation des machines laisse à la liberté. Ils expliquent pourquoi j'ai passé une partie de 2026 à travailler sur la désinformation, jusqu'à un exercice de red team pour la DGA.",
+        en: "My three favourite books: Bernays's Propaganda, Serge Tchakhotine's The Rape of the Masses (1939) and Georges Bernanos's La France contre les robots. The first two take apart how opinion is manufactured; the third asks what a civilisation of machines leaves of freedom. They explain why I spent part of 2026 working on disinformation, up to a red-team exercise for the DGA." } }
   ],
 
   /* Projets : featured: true => grande carte en tête. */
@@ -120,21 +132,6 @@ window.SITE = {
       tech: ["Options", "Disinformation", "Red teaming"],
       repo: "", demo: "", image: ""
     },
-    {
-      title: "Hackathon Artefact « Adopt AI »",
-      year: "2026",
-      category: { en: "Competitions", fr: "Compétitions" },
-      context: { en: "With ENSAE and Sciences Po students", fr: "Avec des étudiants de l'ENSAE et de Sciences Po" },
-      summary: {
-        en: "Disinformation and democratic sovereignty: giving citizens the cognitive tools to resist manipulation (inoculation, prebunking).",
-        fr: "Désinformation et souveraineté démocratique : donner aux citoyens les outils cognitifs pour résister à la manipulation (inoculation, prebunking)."
-      },
-      problem: "", role: "",
-      results: "[[Issue du hackathon]]",
-      tech: ["AI", "Disinformation"],
-      repo: "", demo: "", image: ""
-    },
-
     {
       // Note d'investissement personnelle (ex-« thèse ») — texte complet sur la page article.html?a=these-xrp-correspondent-banking
       title: "XRP comme couche de settlement-collateral",
@@ -174,8 +171,8 @@ window.SITE = {
         { en: "Building the tech and AI function of a newly launched mid-cap PE fund from scratch, directly with the partners. The bottleneck was not finding targets, but the same company being reviewed three times by three people with no memory of the first two. Hence the principle: memory before intelligence.",
           fr: "Construction de zéro de la fonction tech et IA d'un nouveau fonds de PE mid-cap, directement avec les associés. Le goulot d'étranglement n'était pas de trouver des cibles, mais qu'une même société soit examinée trois fois par trois personnes sans mémoire des deux premières. D'où le principe : la mémoire avant l'intelligence." },
         { en: "Azure-hosted internal portal: dealflow, LP fundraising, “Ask Orso” chat, multi-agent orchestration.", fr: "Portail interne hébergé sur Azure : dealflow, levée LP, chat « Ask Orso », orchestration multi-agents." },
-        { en: "Teaser pipeline on 500+ teasers and IMs from brokers: LLM extraction (name, sector, revenue, EBITDA, headcount), fuzzy de-duplication, enrichment from company registries. Built in n8n to iterate fast with two partners, with a planned move to Python services once the flows are validated: we build for the stage the fund is in, not the one it would like to be in.",
-          fr: "Pipeline sur 500+ teasers et IMs de courtiers : extraction par LLM (nom, secteur, CA, EBITDA, effectifs), dédoublonnage approximatif, enrichissement par les registres d'entreprises. Construit sous n8n pour itérer vite à deux associés, avec une migration prévue vers des services Python une fois les flux validés : on construit pour la phase où est le fonds, pas pour celle où il voudrait être." },
+        { en: "Teaser pipeline on 500+ teasers and IMs from brokers: LLM extraction (name, sector, revenue, EBITDA, headcount), fuzzy de-duplication, enrichment from company registries. Built in Python, kept deliberately simple to iterate fast with two partners: we build for the stage the fund is in, not the one it would like to be in.",
+          fr: "Pipeline sur 500+ teasers et IMs de courtiers : extraction par LLM (nom, secteur, CA, EBITDA, effectifs), dédoublonnage approximatif, enrichissement par les registres d'entreprises. Construit en Python, volontairement simple pour itérer vite à deux associés : on construit pour la phase où est le fonds, pas pour celle où il voudrait être." },
         { en: "A useful mistake: de-duplication only looked at names, so two subsidiaries with the same name but different company IDs were merged. A partner spotted it; I added the legal identifier. It is the best argument I know for putting tools in front of users early.",
           fr: "L'erreur utile : le dédoublonnage ne portait que sur le nom, et deux filiales homonymes aux SIREN différents ont été fusionnées. Un associé l'a vu ; j'ai ajouté l'identifiant légal. C'est le meilleur argument que je connaisse pour mettre les outils entre les mains des utilisateurs tôt." },
         { en: "Migrated 1,500+ historical and 140 live deals to a CRM connected to Claude; drafted the fund's AI governance policy, signed by the partners.", fr: "Migration de 1 500+ deals historiques et 140 deals actifs vers un CRM connecté à Claude ; rédaction de la politique de gouvernance IA du fonds, signée par les associés." }
@@ -288,7 +285,7 @@ window.SITE = {
       field: "",
       dates: "2014 – 2021",
       location: { en: "Moscow", fr: "Moscou" },
-      note: "",
+      note: { fr: "Échange AEFE de six mois au Lycée français de Barcelone. Jeux internationaux de la jeunesse (AEFE-UNSS) au Liban en 2019, dans l'équipe « Russie ».", en: "Six-month AEFE exchange at the Lycée français de Barcelone. International Youth Games (AEFE-UNSS) in Lebanon in 2019, on the 'Russia' team." },
       courses: []
     }
   ],
@@ -297,7 +294,7 @@ window.SITE = {
   skills: [
     { group: "Finance", items: [{ name: "Project finance (CFADS, DSCR, LLCR)" }, { name: "Valuation (DCF, LBO)" }, { name: { en: "Debt sustainability analysis", fr: "Analyse de soutenabilité de la dette" } }, { name: "Due diligence & disputes" }] },
     { group: { en: "AI & LLMs", fr: "IA et LLM" }, items: [{ name: "Prompt engineering" }, { name: "RAG pipelines" }, { name: "Multi-agent systems" }, { name: "LLM evaluation & fine-tuning" }] },
-    { group: { en: "Programming", fr: "Programmation" }, items: [{ name: "Python (pandas, NumPy, scikit-learn)" }, { name: "SQL" }, { name: "n8n" }] },
+    { group: { en: "Programming", fr: "Programmation" }, items: [{ name: "Python (pandas, NumPy, scikit-learn)" }, { name: "SQL" }] },
     { group: { en: "Software & tools", fr: "Logiciels et outils" }, items: [{ name: { en: "Excel (advanced modelling)", fr: "Excel (modélisation avancée)" } }, { name: "PowerPoint" }, { name: "Capital IQ" }, { name: "MergerMarket" }] },
     { group: { en: "Languages", fr: "Langues" }, items: [
       { name: { en: "French — native", fr: "Français — langue maternelle" } },
@@ -311,16 +308,20 @@ window.SITE = {
   beyond: [
     { kind: { en: "Travel", fr: "Voyages" },
       title: { en: "Where State, energy and history meet", fr: "Là où l'État, l'énergie et l'histoire se touchent" },
+      short: { en: "Uzbekistan, Russia, Lake Baikal, Dagestan, India.", fr: "Ouzbékistan, Russie, Baïkal, Daghestan, Inde." },
       text: { en: "Two weeks in an Uzbek school near Samarkand, with the flag raised every morning. A month in a Russian school. Lake Baikal, Dagestan, and many roads across India during my months in New Delhi.", fr: "Deux semaines dans une école ouzbèke près de Samarcande, avec le lever du drapeau chaque matin. Un mois dans une école russe. Le lac Baïkal, le Daghestan, et beaucoup de routes en Inde pendant mes mois à New Delhi." },
-      image: "" },
+      image: "assets/beyond/lac-montagnes.jpg" },
     { kind: "Sport", title: "Rugby HEC",
+      short: { en: "Flanker, 7s and 15s.", fr: "Troisième ligne aile, à VII et à XV." },
       text: { en: "Flanker in competitive 7s and 15s: Ovalies, Natixis Cup, Top Eight. A good part of my HEC friendships started on the pitch.", fr: "Troisième ligne aile, à VII et à XV en compétition : Ovalies, Natixis Cup, Top Eight. Une bonne partie de mes amitiés à HEC a commencé sur le terrain." },
-      image: "" },
+      image: "assets/beyond/rugby-hec.jpg" },
     { kind: { en: "At home", fr: "Chez moi" },
       title: { en: "A Russian living room", fr: "Un salon russe" },
       text: { en: "Samovars, matryoshkas, a Soviet red star and a street sign from Varsonofyevsky Lane, next to the Lubyanka. Two large bookcases face each other: Russian on one side, French classics, religion and science on the other. We have people over, and we dance rock'n'roll.", fr: "Samovars, matriochkas, une étoile rouge soviétique et une plaque de la ruelle Varsonofievski, voisine de la Loubianka. Deux grandes bibliothèques se font face : le russe d'un côté, les classiques français, la religion et les sciences de l'autre. On y reçoit, et on y danse le rock." },
       image: "" },
     { kind: { en: "Commitment", fr: "Engagement" }, title: "HEC Tech Nexus",
+      logo: "assets/logos/hec-tech-nexus.png",
+      short: { en: "President of the AI & ML association.", fr: "Président de l'association IA et ML." },
       text: { en: "President, leading 40+ members building AI & ML campus tools. Also a member of HEC Bourse, HESquared and HEC Latin America.", fr: "Président, à la tête de plus de 40 membres qui construisent des outils d'IA et de ML pour le campus. Membre aussi d'HEC Bourse, d'HESquared et d'HEC Latin America." },
       image: "" }
   ],
@@ -328,10 +329,8 @@ window.SITE = {
   /* Galerie « Au-delà » : photos compressées, sans métadonnées, dans assets/beyond/.
      caption : lieu ou légende (les [[...]] sont masqués en ligne). */
   gallery: [
-    { src: "assets/beyond/lac-montagnes.jpg", alt: { fr: "Martin assis sur un rocher au-dessus d'un lac entouré de montagnes", en: "Martin sitting on a rock above a lake surrounded by mountains" }, caption: { fr: "Près du lac de Pushkar, Inde", en: "Near Pushkar Lake, India" } },
     { src: "assets/beyond/drapeaux-prieres.jpg", alt: { fr: "Drapeaux de prières colorés le long d'un chemin", en: "Colourful prayer flags along a path" }, caption: "[[Lieu]]" },
     { src: "assets/beyond/terrasse-lac.jpg", alt: { fr: "Martin sur une terrasse au bord d'un lac, au coucher du soleil", en: "Martin on a lakeside terrace at sunset" }, caption: "[[Lieu]]" },
-    { src: "assets/beyond/rugby-hec.jpg", alt: { fr: "L'équipe de rugby d'HEC posant sur le terrain", en: "The HEC rugby team posing on the pitch" }, caption: "Rugby HEC" },
     { src: "assets/beyond/plaine-enneigee.jpg", alt: { fr: "Plaine enneigée avec des yourtes au loin", en: "Snowy plain with yurts in the distance" }, caption: "[[Lieu]]" },
     { src: "assets/beyond/ville-montagne.jpg", alt: { fr: "Ville à flanc de montagne, sommets enneigés au fond", en: "Hillside town with snowy peaks behind" }, caption: "[[Lieu]]" },
     { src: "assets/beyond/sculpture-glace.jpg", alt: { fr: "Sculpture de glace sur un lac gelé", en: "Ice sculpture on a frozen lake" }, caption: { fr: "Lac Baïkal, février 2021", en: "Lake Baikal, February 2021" } },

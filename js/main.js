@@ -6,13 +6,13 @@
 
   /* ---------- langues (FR / EN) ---------- */
   const UI = {
-    en: { skip: "Skip to content", about: "About", work: "Work", experience: "Experience", education: "Education", skills: "Skills", beyond: "Beyond", notebook: "Notebook", notebookT: "Notebook", notebookNote: "Letters and numbers: what I read, what I calculate.",
+    en: { skip: "Skip to content", about: "About", work: "Work", experience: "Experience", education: "Education", skills: "Skills", beyond: "Beyond", notebook: "Notebook", notebookT: "Notebook", notebookNote: "Letters and numbers: what I read, what I calculate.", more: "Read more",
       hello: "Hello, I'm", discover: "Discover my work", touch: "Get in touch", now: "Currently", updated: "Updated", aboutT: "About me",
       workT: "Selected work", experienceT: "Experience", educationT: "Education", skillsT: "Skills", beyondT: "Beyond work",
       beyondNote: "The person behind the CV.", talk: "Let's talk.", copy: "Copy", copied: "Copied ✓", copyFail: "Select & copy", top: "Back to top ↑",
       all: "All", goal: "Goal", role: "My role", results: "Results", code: "Code", demo: "Live demo", paper: "Read the note",
       highlight: "Highlight", blog: "Blog", writingT: "Writing", allPostsR: "All posts →", linksTodo: "Liens GitHub / démo à ajouter", photoTodo: "Photo à ajouter : assets/portrait.jpg" },
-    fr: { skip: "Aller au contenu", about: "À propos", work: "Projets", experience: "Expériences", education: "Formation", skills: "Compétences", beyond: "Au-delà", notebook: "Carnet", notebookT: "Carnet", notebookNote: "Lettres et chiffres : ce que je lis, ce que je calcule.",
+    fr: { skip: "Aller au contenu", about: "À propos", work: "Projets", experience: "Expériences", education: "Formation", skills: "Compétences", beyond: "Au-delà", notebook: "Carnet", notebookT: "Carnet", notebookNote: "Lettres et chiffres : ce que je lis, ce que je calcule.", more: "Lire la suite",
       hello: "Bonjour, je suis", discover: "Découvrir mon travail", touch: "Me contacter", now: "En ce moment", updated: "Mis à jour", aboutT: "Qui suis-je ?",
       workT: "Projets choisis", experienceT: "Expériences", educationT: "Formation", skillsT: "Compétences", beyondT: "Au-delà du parcours",
       beyondNote: "La personne derrière le CV.", talk: "Parlons-en.", copy: "Copier", copied: "Copié ✓", copyFail: "Sélectionne et copie", top: "Haut de page ↑",
@@ -158,16 +158,26 @@
   /* ---------- CARNET ---------- */
   const NB = S.notebook || [];
   $("notebook").hidden = !NB.length;
-  $("notes").innerHTML = NB.map((n) => `<article class="note-card">
-    <p class="k">${t(n.kind)}</p><h3>${t(n.title)}</h3>
-    ${has(n.formula) ? `<p class="formula">${t(n.formula)}</p>` : ""}
-    ${n.quote && has(n.quote.text) ? `<blockquote><p>${t(n.quote.text)}</p><cite>${t(n.quote.src)}</cite></blockquote>` : ""}
-    <p>${t(n.text)}</p></article>`).join("");
+  const quoteHtml = (q) => q && has(q.text) ? `<blockquote><p>${t(q.text)}</p><cite>${t(q.src)}</cite></blockquote>` : "";
+  $("notes").innerHTML = NB.map((n) => `<article class="note-card${n.feature ? " feature" : ""}">
+    ${n.feature ? `<div class="nv nq">${quoteHtml(n.quote)}</div>` : (okUrl(L(n.visual)) ? `<figure class="nv"><img src="${esc(L(n.visual))}" alt="" loading="lazy"></figure>` : "")}
+    <div class="nb"><p class="k">${t(n.kind)}</p><h3>${t(n.title)}</h3>
+    ${has(n.short) ? `<p class="short">${t(n.short)}</p>` : ""}
+    <details><summary>${u("more")}</summary>
+      ${has(n.formula) ? `<p class="formula">${t(n.formula)}</p>` : ""}
+      ${n.feature ? "" : quoteHtml(n.quote)}
+      <p>${t(n.text)}</p></details></div></article>`).join("");
 
   /* ---------- BEYOND ---------- */
-  $("tiles").innerHTML = (S.beyond || []).map((b, i) => `<article class="tile">
-    <div class="pic">${img(b.image, b.title)}</div>
-    <p class="k">${t(b.kind)}</p><h3>${t(b.title)}</h3><p>${t(b.text)}</p></article>`).join("");
+  $("tiles").innerHTML = (S.beyond || []).map((b) => {
+    const pic = okUrl(b.image) ? img(b.image, b.title)
+      : has(b.sign) ? `<span class="plate">${t(b.sign)}</span>`
+      : has(b.stat) ? `<span class="stat">${t(b.stat)}</span>` : "";
+    return `<article class="tile">
+    <div class="pic${okUrl(b.image) ? "" : " navy"}">${pic}</div>
+    <div class="tb"><p class="k">${t(b.kind)}</p><h3>${t(b.title)}</h3>
+    ${has(b.short) ? `<p class="short">${t(b.short)}</p><details><summary>${u("more")}</summary><p>${t(b.text)}</p></details>` : `<p>${t(b.text)}</p>`}</div></article>`;
+  }).join("");
   $("gallery").innerHTML = (S.gallery || []).filter((g) => okUrl(g.src)).map((g) => `<figure class="ph-item">
     <img src="${esc(g.src)}" alt="${esc(plain(g.alt))}" loading="lazy" decoding="async">${has(g.caption) ? `<figcaption>${t(g.caption)}</figcaption>` : ""}</figure>`).join("");
 

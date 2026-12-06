@@ -200,25 +200,44 @@ html[lang=fr] .lang [data-l=fr],html[lang=en] .lang [data-l=en]{background:var(-
 .ph-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
 .ph-item:hover img{transform:scale(1.03)}
 .ph-item figcaption{position:absolute;left:0;right:0;bottom:0;padding:18px 12px 8px;font-size:12.5px;color:#fff;background:linear-gradient(transparent,rgba(11,31,58,.7))}
-.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}
-.note-card{display:flex;flex-direction:column;gap:10px;padding:26px;background:var(--bg);border:1px solid var(--line);border-radius:10px}
-.note-card .k{font-size:12.5px;font-weight:600;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+.notes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:20px;align-items:start}
+.note-card{display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease}
+.note-card:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(11,31,58,.08)}
+.note-card .nv{margin:0;aspect-ratio:400/220;background:var(--soft)}
+.note-card .nv img{width:100%;height:100%;display:block}
+.note-card .nq{display:flex;align-items:center;padding:22px 26px;background:var(--navy);color:#fff}
+.note-card .nq blockquote{border:0;padding:0}
+.note-card .nq blockquote p{font:400 italic 19px/1.45 var(--serif);color:#fff}
+.note-card .nq cite{display:block;margin-top:10px;font-size:12px;font-style:normal;color:#9fb6d9}
+.note-card .nb{display:flex;flex-direction:column;gap:8px;padding:20px 24px 22px}
+.note-card .k,.tile .k{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.05em;text-transform:uppercase}
 .note-card h3{font:600 20px/1.25 var(--serif);color:var(--ink)}
-.note-card p{font-size:15px}
-.note-card .formula{font:400 19px/1.4 var(--serif);font-style:italic;color:var(--ink);padding:10px 14px;background:var(--soft);border-radius:6px;text-align:center}
-.note-card blockquote{border-left:2px solid var(--accent);padding:2px 0 2px 14px}
-.note-card blockquote p{font:400 italic 16.5px/1.5 var(--serif);color:var(--ink)}
-.note-card cite{display:block;margin-top:4px;font-size:12.5px;font-style:normal;color:var(--muted)}
-.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
-.tile{display:flex;flex-direction:column;gap:8px;padding:24px;border:1px solid var(--line);border-radius:10px}
-.tile .pic{aspect-ratio:4/3;border-radius:6px;overflow:hidden;margin-bottom:8px}
-.tile .pic img{width:100%;height:100%;object-fit:cover}
+.note-card p,.tile p{font-size:15px}
+.note-card .short,.tile .short{color:var(--text)}
+details summary{cursor:pointer;font-size:13.5px;font-weight:600;color:var(--ink);list-style:none;margin-top:2px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:" +";color:var(--muted)}
+details[open] summary::after{content:" −"}
+details[open] summary{margin-bottom:10px}
+details > *:not(summary){animation:fadein .3s ease}
+@keyframes fadein{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+details p + p,details blockquote + p{margin-top:10px}
+.note-card .formula{font:400 19px/1.4 var(--serif);font-style:italic;color:var(--ink);padding:10px 14px;background:var(--soft);border-radius:6px;text-align:center;margin-bottom:10px}
+.note-card details blockquote{border-left:2px solid var(--accent);padding:2px 0 2px 14px}
+.note-card details blockquote p{font:400 italic 16px/1.5 var(--serif);color:var(--ink)}
+.note-card details cite{display:block;margin-top:4px;font-size:12.5px;font-style:normal;color:var(--muted)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:20px;align-items:start}
+.tile{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg);transition:transform .25s ease,box-shadow .25s ease}
+.tile:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(11,31,58,.08)}
+.tile .pic{aspect-ratio:4/3;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.tile .pic img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.tile:hover .pic img{transform:scale(1.04)}
+.tile .pic.navy{background:var(--navy)}
 .tile .pic:empty{display:none}
-.tile .k{font-size:12.5px;font-weight:600;color:var(--muted)}
+.tile .plate{font:600 17px/1.2 var(--sans);color:#fff;background:#1f4e9c;border:3px solid #fff;outline:3px solid #1f4e9c;border-radius:4px;padding:12px 16px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.tile .stat{font:600 64px/1 var(--serif);color:#fff}
+.tile .tb{display:flex;flex-direction:column;gap:6px;padding:18px 22px 20px}
 .tile h3{font:600 19px/1.25 var(--serif);color:var(--ink)}
-.tile p{font-size:15px}
-
-/* contact */
 .contact{background:var(--navy);color:#dfe6f1;border-top:0}
 .contact-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px 64px;align-items:start}
 .big{font:600 clamp(36px,5vw,52px)/1.1 var(--serif);color:#fff}
@@ -354,3 +373,4 @@ html[lang=fr] .lang [data-l=fr],html[lang=en] .lang [data-l=en]{background:var(-
 body[data-page] main{min-height:calc(100vh - 140px)}
 
 .pmeta{align-items:center}.pmeta .flag{width:24px;height:16px;border-radius:2px;box-shadow:0 0 0 1px rgba(11,31,58,.15);margin-right:-4px}
+@media (max-width:600px){.tile .pic{aspect-ratio:16/9}.tiles{gap:14px}}

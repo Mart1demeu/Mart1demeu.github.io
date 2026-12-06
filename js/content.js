@@ -104,12 +104,12 @@ window.SITE = {
       text: { fr: "En 2020, j'ai pris la route de la Kolyma jusqu'à Magadan. On l'appelle la « route des os » : elle a été construite par les détenus du Goulag, ceux dont parlent les Récits de la Kolyma de Varlam Chalamov. Ce voyage a nourri un exposé en russe sur Svetlana Alexievitch, prix Nobel de littérature 2015, qui a fait de la parole des témoins un genre à part entière.",
         en: "In 2020 I took the Kolyma highway to Magadan. It is called the 'road of bones': it was built by Gulag prisoners, the ones Varlam Shalamov wrote about in Kolyma Tales. The trip fed into a talk I gave in Russian on Svetlana Alexievich, Nobel laureate in 2015, who turned the voices of witnesses into a genre of its own." } },
     { kind: { fr: "Lettres", en: "Letters" },
-      visual: { fr: "assets/carnet/livres-fr.svg", en: "assets/carnet/livres-en.svg" },
-      short: { fr: "Mes trois livres préférés parlent tous de la manipulation des foules.", en: "My three favourite books are all about manipulating crowds." },
-      title: { fr: "Trois livres sur la fabrique de l'opinion", en: "Three books on how opinion is made" },
+      covers: ["assets/carnet/livres/bernays.jpg", "assets/carnet/livres/tchakhotine.jpg", "assets/carnet/livres/bernanos.jpg"],
+      short: { fr: "Mes trois livres préférés : ce que la propagande et la machine font à la liberté de penser.", en: "My three favourite books: what propaganda and machines do to freedom of thought." },
+      title: { fr: "Trois livres sur la liberté de penser", en: "Three books on freedom of thought" },
       quote: { text: { fr: "« La manipulation consciente et intelligente des habitudes et des opinions organisées des masses est un élément important de la société démocratique. »", en: "“The conscious and intelligent manipulation of the organized habits and opinions of the masses is an important element in democratic society.”" }, src: { fr: "Edward Bernays, Propaganda (1928), première phrase (traduction personnelle)", en: "Edward Bernays, Propaganda (1928), opening sentence" } },
-      text: { fr: "Mes trois livres préférés : Propaganda de Bernays, Le Viol des foules par la propagande politique de Serge Tchakhotine (1939) et Nous d'Evgueni Zamiatine, écrit en 1920-1921. Ils expliquent pourquoi j'ai passé une partie de 2026 à travailler sur la désinformation, jusqu'à un exercice de red team pour la DGA.",
-        en: "My three favourite books: Bernays's Propaganda, Serge Tchakhotine's The Rape of the Masses (1939) and Yevgeny Zamyatin's We, written in 1920–21. They explain why I spent part of 2026 working on disinformation, up to a red-team exercise for the DGA." } }
+      text: { fr: "Mes trois livres préférés : Propaganda de Bernays, Le Viol des foules par la propagande politique de Serge Tchakhotine (1939) et La France contre les robots de Georges Bernanos. Les deux premiers démontent la fabrique de l'opinion ; le troisième se demande ce que la civilisation des machines laisse à la liberté. Ils expliquent pourquoi j'ai passé une partie de 2026 à travailler sur la désinformation, jusqu'à un exercice de red team pour la DGA.",
+        en: "My three favourite books: Bernays's Propaganda, Serge Tchakhotine's The Rape of the Masses (1939) and Georges Bernanos's La France contre les robots. The first two take apart how opinion is manufactured; the third asks what a civilisation of machines leaves of freedom. They explain why I spent part of 2026 working on disinformation, up to a red-team exercise for the DGA." } }
   ],
 
   /* Projets : featured: true => grande carte en tête. */
@@ -322,7 +322,7 @@ window.SITE = {
       text: { en: "Samovars, matryoshkas, a Soviet red star and a street sign from Varsonofyevsky Lane, next to the Lubyanka. Two large bookcases face each other: Russian on one side, French classics, religion and science on the other. We have people over, and we dance rock'n'roll.", fr: "Samovars, matriochkas, une étoile rouge soviétique et une plaque de la ruelle Varsonofievski, voisine de la Loubianka. Deux grandes bibliothèques se font face : le russe d'un côté, les classiques français, la religion et les sciences de l'autre. On y reçoit, et on y danse le rock." },
       image: "" },
     { kind: { en: "Commitment", fr: "Engagement" }, title: "HEC Tech Nexus",
-      stat: "40+",
+      logo: "assets/logos/hec-tech-nexus.png",
       short: { en: "President of the AI & ML association.", fr: "Président de l'association IA et ML." },
       text: { en: "President, leading 40+ members building AI & ML campus tools. Also a member of HEC Bourse, HESquared and HEC Latin America.", fr: "Président, à la tête de plus de 40 membres qui construisent des outils d'IA et de ML pour le campus. Membre aussi d'HEC Bourse, d'HESquared et d'HEC Latin America." },
       image: "" }

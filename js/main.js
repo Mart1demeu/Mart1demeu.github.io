@@ -160,7 +160,7 @@
   $("notebook").hidden = !NB.length;
   const quoteHtml = (q) => q && has(q.text) ? `<blockquote><p>${t(q.text)}</p><cite>${t(q.src)}</cite></blockquote>` : "";
   $("notes").innerHTML = NB.map((n) => `<article class="note-card${n.feature ? " feature" : ""}">
-    ${n.feature ? `<div class="nv nq">${quoteHtml(n.quote)}</div>` : (okUrl(L(n.visual)) ? `<figure class="nv"><img src="${esc(L(n.visual))}" alt="" loading="lazy"></figure>` : "")}
+    ${n.feature ? `<div class="nv nq">${quoteHtml(n.quote)}</div>` : (n.covers || []).length ? `<div class="nv covers">${n.covers.filter(okUrl).map((c) => `<img src="${esc(c)}" alt="" loading="lazy">`).join("")}</div>` : (okUrl(L(n.visual)) ? `<figure class="nv"><img src="${esc(L(n.visual))}" alt="" loading="lazy"></figure>` : "")}
     <div class="nb"><p class="k">${t(n.kind)}</p><h3>${t(n.title)}</h3>
     ${has(n.short) ? `<p class="short">${t(n.short)}</p>` : ""}
     <details><summary>${u("more")}</summary>
@@ -172,7 +172,7 @@
   $("tiles").innerHTML = (S.beyond || []).map((b) => {
     const pic = okUrl(b.image) ? img(b.image, b.title)
       : has(b.sign) ? `<span class="plate">${t(b.sign)}</span>`
-      : has(b.stat) ? `<span class="stat">${t(b.stat)}</span>` : "";
+      : okUrl(b.logo) ? `<img class="blogo" src="${esc(b.logo)}" alt="${esc(plain(b.title))}" loading="lazy">` : has(b.stat) ? `<span class="stat">${t(b.stat)}</span>` : "";
     return `<article class="tile">
     <div class="pic${okUrl(b.image) ? "" : " navy"}">${pic}</div>
     <div class="tb"><p class="k">${t(b.kind)}</p><h3>${t(b.title)}</h3>

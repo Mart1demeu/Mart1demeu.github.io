@@ -75,8 +75,10 @@
   $("navName").textContent = [P.firstName, P.lastName].filter((x) => has(x) && !isPh(x)).map(plain).join(" ");
   $("tagline").innerHTML = t(P.tagline);
   $("interests").innerHTML = (P.interests || []).map((i) => `<li>${t(i)}</li>`).join("");
+  $("interests").hidden = !(P.interests || []).length;
   $("location").innerHTML = t(P.location);
-  $("heroSocials").innerHTML = socialList();
+  // liens (LinkedIn, GitHub, email, CV) : une seule fois, dans la section Contact
+  $("heroSocials").hidden = true;
   $("portrait").innerHTML = okUrl(P.photo)
     ? `<img src="${esc(P.photo)}" alt="Portrait de ${esc(plain(P.firstName))}">`
     : `<span class="initials" aria-hidden="true">${esc(plain(P.firstName).charAt(0))}${isPh(P.lastName) ? "" : esc(plain(P.lastName).charAt(0))}</span><figcaption>${u("photoTodo")}</figcaption>`;
@@ -84,6 +86,7 @@
   /* ---------- CURRENTLY ---------- */
   const C = S.currently || {};
   $("nowUpdated").innerHTML = has(C.updated) ? u("updated") + " " + t(C.updated) : "";
+  $("now").hidden = !(C.items || []).length;
   $("nowList").innerHTML = (C.items || []).map((i) => `<div><dt>${t(i.label)}</dt><dd>${t(i.text)}</dd></div>`).join("");
 
   /* ---------- ABOUT ---------- */
@@ -91,6 +94,7 @@
   $("aboutLead").innerHTML = t(A.lead);
   $("aboutParas").innerHTML = (A.paragraphs || []).map((p) => `<p>${t(p)}</p>`).join("");
   $("steps").innerHTML = (A.steps || []).map((st) => `<li><p class="sw">${t(st.when)}</p><h3>${t(st.title)}</h3><p>${t(st.text)}</p></li>`).join("");
+  $("facts").hidden = !(A.facts || []).length;
   $("facts").innerHTML = (A.facts || []).map((f) => `<div><dt>${t(f.k)}</dt><dd>${t(f.v)}</dd></div>`).join("");
 
   /* ---------- PROJECTS ---------- */

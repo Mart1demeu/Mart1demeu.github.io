@@ -317,8 +317,6 @@ window.SITE = {
       image: "assets/beyond/rugby-hec.jpg" },
     { kind: { en: "At home", fr: "Chez moi" },
       title: { en: "A Russian living room", fr: "Un salon russe" },
-      sign: "Варсонофьевский пер.",
-      short: { en: "Samovars, two bookcases, and rock'n'roll.", fr: "Samovars, deux bibliothèques, et du rock." },
       text: { en: "Samovars, matryoshkas, a Soviet red star and a street sign from Varsonofyevsky Lane, next to the Lubyanka. Two large bookcases face each other: Russian on one side, French classics, religion and science on the other. We have people over, and we dance rock'n'roll.", fr: "Samovars, matriochkas, une étoile rouge soviétique et une plaque de la ruelle Varsonofievski, voisine de la Loubianka. Deux grandes bibliothèques se font face : le russe d'un côté, les classiques français, la religion et les sciences de l'autre. On y reçoit, et on y danse le rock." },
       image: "" },
     { kind: { en: "Commitment", fr: "Engagement" }, title: "HEC Tech Nexus",

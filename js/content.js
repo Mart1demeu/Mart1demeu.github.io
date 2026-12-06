@@ -51,26 +51,54 @@ window.SITE = {
 
   about: {
     lead: {
-      fr: "Né à Caracas, j'ai grandi entre la France, le Canada et la Russie.",
-      en: "Born in Caracas, I grew up between France, Canada and Russia."
+      fr: "Né à Caracas en 2004, j'ai grandi entre la France, Calgary et Moscou, avec six mois à Barcelone.",
+      en: "Born in Caracas in 2004, I grew up between France, Calgary and Moscow, with six months in Barcelona."
     },
     paragraphs: [
-      {
-        fr: "Mon intérêt pour la dette des États ne vient pas d'un cours. Il vient d'une nationalisation au Venezuela racontée en famille, d'une nuit de décembre 2014 à Moscou où le taux directeur est passé de 10,5 à 17 %, et de transactions où j'ai vu que, dans un pays émergent, le plafond d'un projet est presque toujours l'État.",
-        en: "My interest in sovereign debt did not come from a course. It came from a nationalisation in Venezuela told in my family, from a December 2014 night in Moscow when the key rate jumped from 10.5% to 17%, and from deals where I saw that, in an emerging market, the ceiling of a project is almost always the State."
-      }
+      { fr: "Mon intérêt pour la dette des États ne vient pas d'un cours. Il vient d'abord d'une histoire de famille : au Venezuela, les projets pétroliers de la ceinture de l'Orénoque ont été nationalisés sous Hugo Chávez. J'en ai gardé une idée simple : du jour au lendemain, un État peut réécrire un contrat.",
+        en: "My interest in sovereign debt did not come from a course. It started with a family story: in Venezuela, the oil projects of the Orinoco belt were nationalised under Hugo Chávez. I kept one simple idea from it: overnight, a State can rewrite a contract." },
+      { fr: "Il y a eu ensuite Calgary, de 2011 à 2014, un pays où personne ne se demande si l'État paiera ses dettes. Puis Moscou, où nous sommes arrivés en septembre 2014. Trois mois plus tard, le rouble s'effondrait et, dans la nuit du 15 au 16 décembre, la banque centrale portait son taux directeur de 10,5 % à 17 %. J'ai appris là que la crédibilité d'un État se paie dans la vie quotidienne. J'y suis resté sept ans, le temps d'apprendre le russe et d'en aimer la littérature.",
+        en: "Then came Calgary, from 2011 to 2014, a country where nobody wonders whether the State will pay its debts. Then Moscow, where we arrived in September 2014. Three months later the rouble collapsed and, overnight on 15–16 December, the central bank raised its key rate from 10.5% to 17%. That is where I learned that a State's credibility is paid for in everyday life. I stayed seven years, long enough to learn Russian and to love its literature." },
+      { fr: "J'ai été formé deux fois. En prépa B/L à Henri-IV, la philosophie, l'histoire et la sociologie se travaillaient à côté des statistiques et de la théorie des jeux. Puis, en parallèle de ma première année à HEC, j'ai bouclé en un an une licence de mathématiques fondamentales : mesure, topologie, probabilités. Je n'ai jamais voulu choisir. Un tableau de flux ne dit rien sans le récit politique qui l'explique, et un récit ne vaut rien s'il ne résiste pas au tableau.",
+        en: "I was trained twice. In the B/L preparatory class at Henri-IV, philosophy, history and sociology sat next to statistics and game theory. Then, alongside my first year at HEC, I completed a degree in fundamental mathematics in one year: measure theory, topology, probability. I never wanted to choose. A cash-flow table says nothing without the political story that explains it, and a story is worth nothing if it does not survive the table." },
+      { fr: "Une conviction m'accompagne vers le conseil aux États : derrière chaque restructuration, il y a des coupes dans la santé et l'éducation. L'architecture de la dette souveraine est en train de se redéfinir, et l'enjeu est que ces transitions coûtent le moins possible aux populations.",
+        en: "One conviction comes with me into advising States: behind every restructuring there are cuts to health and education. The architecture of sovereign debt is being redrawn, and what matters is that these transitions cost populations as little as possible." }
     ],
-    /* Le fil rouge : trois niveaux de risque */
-    steps: [
-      { when: "Accuracy · 2025", title: { fr: "Risque d'entreprise", en: "Corporate risk" },
-        text: { fr: "Dans un modèle d'acquisition sur les biocarburants, le prix et la demande dépendaient de décisions publiques.", en: "In a biofuels acquisition model, price and demand depended on public policy decisions." } },
-      { when: "SG CIB · 2026", title: { fr: "Risque de projet", en: "Project risk" },
-        text: { fr: "Un contrat d'achat d'électricité n'est bancable que parce que l'État le garantit.", en: "A power purchase agreement is bankable only because the State guarantees it." } },
-      { when: "Rothschild & Co · 2027", title: { fr: "Risque souverain", en: "Sovereign risk" },
-        text: { fr: "Passer du côté de celui qui conseille l'État : financement, notation, restructuration.", en: "Moving to the side that advises the State: financing, ratings, restructuring." } }
-    ],
-    facts: [] // retirés : Paris, études et langues figurent déjà ailleurs
+    steps: [], // les leçons de chaque étape sont dans Expériences (« Ce que j'en retiens »)
+    facts: []
   },
+
+  /* Carnet : le côté littéraire et le côté matheux. Chaque entrée = une idée,
+     avec éventuellement une formule (formula) ou une citation (quote: { text, src }). */
+  notebook: [
+    { kind: { fr: "Chiffres", en: "Numbers" },
+      title: { fr: "Quand l'austérité fait monter la dette", en: "When austerity raises the debt ratio" },
+      formula: "Δd ≈ x · (m · d − 1)",
+      text: { fr: "Réduire le déficit de x points de PIB fait baisser la dette, mais le PIB recule aussi, de m·x, où m est le multiplicateur budgétaire. Si m·d dépasse 1, le ratio de dette monte à court terme. Pour la France, dont la dette atteint environ 119 % du PIB (INSEE, 2e trimestre 2026), le seuil est un multiplicateur d'environ 0,84. Or Olivier Blanchard et Daniel Leigh ont montré en 2013, au FMI, que les prévisions avaient sous-estimé les multiplicateurs pendant la crise européenne. Le contrepoint existe, l'« austérité expansionniste » de Giavazzi, Pagano puis Alesina, et c'est ce débat qui m'intéresse.",
+        en: "Cutting the deficit by x points of GDP lowers the debt, but GDP falls too, by m·x, where m is the fiscal multiplier. If m·d exceeds 1, the debt ratio rises in the short run. For France, with debt at about 119% of GDP (INSEE, Q2 2026), the threshold is a multiplier of about 0.84. Yet Olivier Blanchard and Daniel Leigh showed in 2013, at the IMF, that forecasts had underestimated multipliers during the euro crisis. The counterpoint exists, the 'expansionary austerity' of Giavazzi, Pagano and later Alesina, and that debate is what interests me." } },
+    { kind: { fr: "Chiffres", en: "Numbers" },
+      title: { fr: "Les crédits font les dépôts", en: "Loans create deposits" },
+      text: { fr: "On apprend souvent qu'une banque prête les dépôts qu'elle reçoit. La Banque d'Angleterre a rappelé en 2014 que c'est l'inverse : accorder un crédit crée un dépôt. Ce qui limite le crédit, c'est le prix de la liquidité, le capital des banques et la demande d'emprunt. C'est pour cela que le quantitative easing n'a pas mécaniquement produit d'inflation.",
+        en: "We are often taught that a bank lends out the deposits it receives. The Bank of England reminded us in 2014 that it is the other way round: granting a loan creates a deposit. What limits credit is the price of liquidity, bank capital and the demand for borrowing. That is why quantitative easing did not mechanically produce inflation." } },
+    { kind: { fr: "Chiffres", en: "Numbers" },
+      title: { fr: "Le dollar ne perd pas sa place, il perd une prime", en: "The dollar is not losing its place, it is losing a premium" },
+      text: { fr: "Entre fin janvier et début octobre 2026, le dollar a gagné environ 6 %. Mais la hausse du taux américain à 10 ans, +1,04 point, venait presque entièrement du taux réel (+1,02) et presque pas de l'inflation anticipée (+0,02). Depuis fin septembre, le long de la courbe monte sans que le dollar suive. Ma lecture, à l'automne 2026 : le dollar garde sa place, mais perd une partie de sa prime de valeur refuge. Et si les banques centrales achètent de l'or, c'est que l'or ne dépend d'aucun État.",
+        en: "Between late January and early October 2026, the dollar gained about 6%. But the rise in the US 10-year yield, +1.04 points, came almost entirely from the real rate (+1.02) and hardly from expected inflation (+0.02). Since late September, the long end has kept rising without the dollar following. My reading, in autumn 2026: the dollar keeps its place but loses part of its safe-haven premium. And if central banks are buying gold, it is because gold depends on no State." } },
+    { kind: { fr: "Lettres", en: "Letters" },
+      title: { fr: "Tocqueville et la loi de finances kényane", en: "Tocqueville and Kenya's finance bill" },
+      quote: { text: { fr: "« Le moment le plus dangereux pour un mauvais gouvernement est d'ordinaire celui où il commence à se réformer. »", en: "“The most dangerous moment for a bad government is usually when it begins to reform.”" }, src: { fr: "Tocqueville, L'Ancien Régime et la Révolution (1856)", en: "Tocqueville, The Old Regime and the Revolution (1856)" } },
+      text: { fr: "Tocqueville montre qu'une crise fiscale précède la Révolution. En juin 2024 au Kenya, c'est une loi de finances qui a fait descendre la jeunesse dans la rue. La dette n'est jamais seulement une affaire de ratios : c'est un contrat politique, et il se renégocie parfois dans la rue.",
+        en: "Tocqueville shows that a fiscal crisis came before the Revolution. In June 2024 in Kenya, it was a finance bill that brought young people into the streets. Debt is never just a matter of ratios: it is a political contract, and it is sometimes renegotiated in the street." } },
+    { kind: { fr: "Lettres", en: "Letters" },
+      title: { fr: "La route de la Kolyma", en: "The Kolyma road" },
+      text: { fr: "En 2020, j'ai pris la route de la Kolyma jusqu'à Magadan. On l'appelle la « route des os » : elle a été construite par les détenus du Goulag, ceux dont parlent les Récits de la Kolyma de Varlam Chalamov. Ce voyage a nourri un exposé en russe sur Svetlana Alexievitch, prix Nobel de littérature 2015, qui a fait de la parole des témoins un genre à part entière.",
+        en: "In 2020 I took the Kolyma highway to Magadan. It is called the 'road of bones': it was built by Gulag prisoners, the ones Varlam Shalamov wrote about in Kolyma Tales. The trip fed into a talk I gave in Russian on Svetlana Alexievich, Nobel laureate in 2015, who turned the voices of witnesses into a genre of its own." } },
+    { kind: { fr: "Lettres", en: "Letters" },
+      title: { fr: "Trois livres sur la fabrique de l'opinion", en: "Three books on how opinion is made" },
+      quote: { text: { fr: "« La manipulation consciente et intelligente des habitudes et des opinions organisées des masses est un élément important de la société démocratique. »", en: "“The conscious and intelligent manipulation of the organized habits and opinions of the masses is an important element in democratic society.”" }, src: { fr: "Edward Bernays, Propaganda (1928), première phrase (traduction personnelle)", en: "Edward Bernays, Propaganda (1928), opening sentence" } },
+      text: { fr: "Mes trois livres préférés : Propaganda de Bernays, Le Viol des foules par la propagande politique de Serge Tchakhotine (1939) et Nous d'Evgueni Zamiatine, écrit en 1920-1921. Ils expliquent pourquoi j'ai passé une partie de 2026 à travailler sur la désinformation, côté attaque comme côté défense.",
+        en: "My three favourite books: Bernays's Propaganda, Serge Tchakhotine's The Rape of the Masses (1939) and Yevgeny Zamyatin's We, written in 1920–21. They explain why I spent part of 2026 working on disinformation, from the attacker's side as well as the defender's." } }
+  ],
 
   /* Projets : featured: true => grande carte en tête. */
   projects: [
@@ -132,7 +160,7 @@ window.SITE = {
       dates: "2027",
       location: "Paris",
       type: { en: "Upcoming", fr: "À venir" },
-      missions: [{ en: "Advising governments and state-owned entities on financing, restructuring and economic policy.", fr: "Conseil aux États et entreprises publiques : financement, restructuration, conseil de politique économique." }],
+      missions: [{ en: "A job split roughly into thirds: debt restructuring, financing and economic policy advice. In other words, the whole financial cycle of a State.", fr: "Un métier partagé à peu près en trois tiers : restructuration, financement et conseil de politique économique. Autrement dit, tout le cycle financier d'un État." }],
       skills: [], highlight: ""
     },
     {
@@ -146,11 +174,14 @@ window.SITE = {
         { en: "Building the tech and AI function of a newly launched mid-cap PE fund from scratch, directly with the partners. The bottleneck was not finding targets, but the same company being reviewed three times by three people with no memory of the first two. Hence the principle: memory before intelligence.",
           fr: "Construction de zéro de la fonction tech et IA d'un nouveau fonds de PE mid-cap, directement avec les associés. Le goulot d'étranglement n'était pas de trouver des cibles, mais qu'une même société soit examinée trois fois par trois personnes sans mémoire des deux premières. D'où le principe : la mémoire avant l'intelligence." },
         { en: "Azure-hosted internal portal: dealflow, LP fundraising, “Ask Orso” chat, multi-agent orchestration.", fr: "Portail interne hébergé sur Azure : dealflow, levée LP, chat « Ask Orso », orchestration multi-agents." },
-        { en: "Teaser pipeline on 500+ teasers and IMs: LLM extraction, fuzzy de-duplication, company data enrichment. Chose not to build a target-scoring model: without a track record, there is no ground truth.",
-          fr: "Pipeline sur 500+ teasers et IMs : extraction par LLM, dédoublonnage approximatif, enrichissement des fiches sociétés. Choix de ne pas construire de scoring des cibles : sans historique, pas de vérité terrain." }
+        { en: "Teaser pipeline on 500+ teasers and IMs from brokers: LLM extraction (name, sector, revenue, EBITDA, headcount), fuzzy de-duplication, enrichment from company registries. Built in n8n to iterate fast with two partners, with a planned move to Python services once the flows are validated: we build for the stage the fund is in, not the one it would like to be in.",
+          fr: "Pipeline sur 500+ teasers et IMs de courtiers : extraction par LLM (nom, secteur, CA, EBITDA, effectifs), dédoublonnage approximatif, enrichissement par les registres d'entreprises. Construit sous n8n pour itérer vite à deux associés, avec une migration prévue vers des services Python une fois les flux validés : on construit pour la phase où est le fonds, pas pour celle où il voudrait être." },
+        { en: "A useful mistake: de-duplication only looked at names, so two subsidiaries with the same name but different company IDs were merged. A partner spotted it; I added the legal identifier. It is the best argument I know for putting tools in front of users early.",
+          fr: "L'erreur utile : le dédoublonnage ne portait que sur le nom, et deux filiales homonymes aux SIREN différents ont été fusionnées. Un associé l'a vu ; j'ai ajouté l'identifiant légal. C'est le meilleur argument que je connaisse pour mettre les outils entre les mains des utilisateurs tôt." },
+        { en: "Migrated 1,500+ historical and 140 live deals to a CRM connected to Claude; drafted the fund's AI governance policy, signed by the partners.", fr: "Migration de 1 500+ deals historiques et 140 deals actifs vers un CRM connecté à Claude ; rédaction de la politique de gouvernance IA du fonds, signée par les associés." }
       ],
       skills: [],
-      highlight: { en: "Migrated 1,500+ historical and 140 live deals to a CRM connected to Claude; drafted the fund's AI governance policy, signed by the partners.", fr: "Migration de 1 500+ deals historiques et 140 deals actifs vers un CRM connecté à Claude ; rédaction de la politique de gouvernance IA du fonds, signée par les associés." }
+      highlight: { en: "What I refused to build: a target-scoring model. With no portfolio history, “a scoring model without ground truth is a random number generator with a nice interface.”", fr: "Ce que j'ai refusé de construire : un modèle de scoring des cibles. Sans portefeuille historique, « un modèle de scoring sans vérité terrain, c'est un générateur de nombres aléatoires avec une jolie interface »." }
     },
     {
       org: "HEC Junior Conseil × Mistral AI",
@@ -165,7 +196,7 @@ window.SITE = {
         { en: "ValsAI: 125 cases (250 prompts) across 9 categories and 3 difficulty levels, and annotation of financial documents.", fr: "ValsAI : 125 cas (250 prompts) en 9 catégories et 3 niveaux de difficulté, et annotation de documents financiers." }
       ],
       skills: [],
-      highlight: { en: "Lesson: one error in a golden answer corrupts every evaluation downstream.", fr: "Leçon : une erreur dans une réponse de référence corrompt toutes les évaluations en aval." }
+      highlight: { en: "One error in a golden answer corrupts every evaluation downstream. Hence a rule I have kept since: give an AI the calculations that can be checked, never the trade-offs that call for judgement.", fr: "Une erreur dans une réponse de référence corrompt toutes les évaluations en aval. D'où une règle que je garde depuis : confier à une IA les calculs vérifiables, jamais les arbitrages qui relèvent du jugement." }
     },
     {
       org: "Société Générale CIB",
@@ -176,10 +207,11 @@ window.SITE = {
       type: "Development & Structured Export Finance",
       missions: [
         { en: "Built and stress-tested project finance models for €50m–€2bn energy and infrastructure deals (offshore wind, CCPP, interconnectors, SMR) in Europe and emerging markets: DSCR-based debt sizing, sculpting, tariff and availability sensitivities.", fr: "Construction et stress-tests de modèles de project finance pour des deals énergie et infrastructure de 50 M€ à 2 Md€ (éolien offshore, CCPP, interconnexions, SMR) en Europe et marchés émergents : dimensionnement de dette par DSCR, sculpting, sensibilités tarif et disponibilité." },
-        { en: "Contributed to credit papers presented to committee.", fr: "Contribution à des notes de crédit présentées en comité." }
+        { en: "Contributed to credit papers presented to committee.", fr: "Contribution à des notes de crédit présentées en comité." },
+        { en: "Prepared financing discussions with export credit agencies and Japanese banks for a ~1 GW wind project in Central Asia; studied convertibility and transfer risk on the team's reference deal in Egypt.", fr: "Préparation des discussions de financement avec des agences de crédit export et des banques japonaises pour un projet éolien d'environ 1 GW en Asie centrale ; étude des risques de convertibilité et de transfert sur le dossier égyptien qui servait de référence à l'équipe." }
       ],
       skills: [],
-      highlight: { en: "Prepared financing discussions with export credit agencies and Japanese banks for a ~1 GW wind project in Central Asia.", fr: "Préparation des discussions de financement avec des agences de crédit export et des banques japonaises pour un projet éolien d'environ 1 GW en Asie centrale." }
+      highlight: { en: "A power purchase agreement is bankable only because the State guarantees payment. In an emerging market, the ceiling of a deal is almost always the State.", fr: "Un contrat d'achat d'électricité n'est bancable que parce que l'État en garantit le paiement. Dans un pays émergent, le plafond d'une transaction, c'est presque toujours l'État." }
     },
     {
       org: "Accuracy",
@@ -193,7 +225,7 @@ window.SITE = {
         { en: "Valuation models (DCF, LBO) for cross-border deals above €500m; market study on waste-to-energy and advanced biofuels for an Indian specialty-chemicals leader.", fr: "Modèles de valorisation (DCF, LBO) pour des opérations transfrontalières de plus de 500 M€ ; étude du marché waste-to-energy et biocarburants avancés pour un leader indien de la chimie de spécialité." }
       ],
       skills: [],
-      highlight: ""
+      highlight: { en: "In the biofuels model, the two decisive variables, price and demand, were not set by the market but by public decisions: blending mandates and subsidies.", fr: "Dans le modèle biocarburants, les deux variables décisives, le prix et la demande, n'étaient pas fixées par le marché mais par des décisions publiques : mandats d'incorporation, subventions." }
     },
     {
       hidden: true, // masqué en ligne tant que ville / équipe / missions ne sont pas renseignées (visible avec ?edit)
@@ -279,18 +311,14 @@ window.SITE = {
   beyond: [
     { kind: { en: "Travel", fr: "Voyages" },
       title: { en: "Where State, energy and history meet", fr: "Là où l'État, l'énergie et l'histoire se touchent" },
-      text: { en: "The Kolyma road to Magadan (2020), Lake Baikal, Dagestan, two weeks in an Uzbek school near Samarkand.", fr: "La route de la Kolyma jusqu'à Magadan (2020), le lac Baïkal, le Daghestan, deux semaines dans une école ouzbèke près de Samarcande." },
+      text: { en: "Two weeks in an Uzbek school near Samarkand, with the flag raised every morning. A month in a Russian school. Lake Baikal, Dagestan, and many roads across India during my months in New Delhi.", fr: "Deux semaines dans une école ouzbèke près de Samarcande, avec le lever du drapeau chaque matin. Un mois dans une école russe. Le lac Baïkal, le Daghestan, et beaucoup de routes en Inde pendant mes mois à New Delhi." },
       image: "" },
     { kind: "Sport", title: "Rugby HEC",
-      text: { en: "Flanker in competitive 7s and 15s: Ovalies, Natixis Cup, Top Eight.", fr: "Troisième ligne aile, à VII et à XV en compétition : Ovalies, Natixis Cup, Top Eight." },
+      text: { en: "Flanker in competitive 7s and 15s: Ovalies, Natixis Cup, Top Eight. A good part of my HEC friendships started on the pitch.", fr: "Troisième ligne aile, à VII et à XV en compétition : Ovalies, Natixis Cup, Top Eight. Une bonne partie de mes amitiés à HEC a commencé sur le terrain." },
       image: "" },
-    { kind: { en: "Reading", fr: "Lectures" },
-      title: { en: "Three favourite books", fr: "Trois livres préférés" },
-      text: { en: "Propaganda (Bernays), The Rape of the Masses (Tchakhotine), We (Zamyatin). And Russian literature: Dostoevsky, Shalamov, Solzhenitsyn, Alexievich.", fr: "Propaganda (Bernays), Le Viol des foules (Tchakhotine), Nous (Zamiatine). Et la littérature russe : Dostoïevski, Chalamov, Soljenitsyne, Alexievitch." },
-      image: "" },
-    { kind: { en: "Ideas", fr: "Sujets de fond" },
-      title: { en: "What I keep thinking about", fr: "Ce qui m'occupe l'esprit" },
-      text: { en: "Sovereign debt mechanics, the international monetary architecture (dollar, gold, stablecoins), energy shocks and emerging markets, and the effect of AI on tax bases.", fr: "La mécanique de la dette souveraine, l'architecture monétaire internationale (dollar, or, stablecoins), les chocs énergétiques et les émergents, et l'effet de l'IA sur les bases fiscales." },
+    { kind: { en: "At home", fr: "Chez moi" },
+      title: { en: "A Russian living room", fr: "Un salon russe" },
+      text: { en: "Samovars, matryoshkas, a Soviet red star and a street sign from Varsonofyevsky Lane, next to the Lubyanka. Two large bookcases face each other: Russian on one side, French classics, religion and science on the other. We have people over, and we dance rock'n'roll.", fr: "Samovars, matriochkas, une étoile rouge soviétique et une plaque de la ruelle Varsonofievski, voisine de la Loubianka. Deux grandes bibliothèques se font face : le russe d'un côté, les classiques français, la religion et les sciences de l'autre. On y reçoit, et on y danse le rock." },
       image: "" },
     { kind: { en: "Commitment", fr: "Engagement" }, title: "HEC Tech Nexus",
       text: { en: "President, leading 40+ members building AI & ML campus tools. Also a member of HEC Bourse, HESquared and HEC Latin America.", fr: "Président, à la tête de plus de 40 membres qui construisent des outils d'IA et de ML pour le campus. Membre aussi d'HEC Bourse, d'HESquared et d'HEC Latin America." },

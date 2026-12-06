@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;family=Inter:wght@400;500;600&amp;display=swap">
-<link rel="stylesheet" href="css/style.css?v=25">
+<link rel="stylesheet" href="css/style.css?v=26">
 <link rel="alternate" hreflang="fr" href="https://mart1demeu.github.io/?lang=fr">
 <link rel="alternate" hreflang="en" href="https://mart1demeu.github.io/?lang=en">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Martin Demeulenaere","url":"https://mart1demeu.github.io/","sameAs":["https://www.linkedin.com/in/martin-demeulenaere-9914b5224/","https://github.com/Mart1demeu"]}</script></head>
@@ -31,6 +31,7 @@
     <a href="#experience" data-i18n="experience">Expériences</a>
     <a href="#education" data-i18n="education">Formation</a>
     <a href="#skills" data-i18n="skills">Compétences</a>
+    <a href="#notebook" data-i18n="notebook">Carnet</a>
     <a href="#beyond" data-i18n="beyond">Au-delà</a>
     <a href="blog.html" data-i18n="blog">Blog</a>
     <a href="#contact" class="cta">Contact</a>
@@ -75,9 +76,9 @@
     <div class="wrap about">
       <h2 id="aboutTitle" class="h2" data-i18n="aboutT">Qui suis-je ?</h2>
       <div class="about-body">
-        <p class="lead" id="aboutLead">Né à Caracas, j'ai grandi entre la France, le Canada et la Russie.</p>
-        <div class="about-cols" id="aboutParas"><p>Mon intérêt pour la dette des États ne vient pas d'un cours. Il vient d'une nationalisation au Venezuela racontée en famille, d'une nuit de décembre 2014 à Moscou où le taux directeur est passé de 10,5 à 17 %, et de transactions où j'ai vu que, dans un pays émergent, le plafond d'un projet est presque toujours l'État.</p></div>
-        <ol class="steps" id="steps" aria-label="Path"><li><p class="sw">Accuracy · 2025</p><h3>Risque d'entreprise</h3><p>Dans un modèle d'acquisition sur les biocarburants, le prix et la demande dépendaient de décisions publiques.</p></li><li><p class="sw">SG CIB · 2026</p><h3>Risque de projet</h3><p>Un contrat d'achat d'électricité n'est bancable que parce que l'État le garantit.</p></li><li><p class="sw">Rothschild &amp; Co · 2027</p><h3>Risque souverain</h3><p>Passer du côté de celui qui conseille l'État : financement, notation, restructuration.</p></li></ol>
+        <p class="lead" id="aboutLead">Né à Caracas en 2004, j'ai grandi entre la France, Calgary et Moscou, avec six mois à Barcelone.</p>
+        <div class="about-cols" id="aboutParas"><p>Mon intérêt pour la dette des États ne vient pas d'un cours. Il vient d'abord d'une histoire de famille : au Venezuela, les projets pétroliers de la ceinture de l'Orénoque ont été nationalisés sous Hugo Chávez. J'en ai gardé une idée simple : du jour au lendemain, un État peut réécrire un contrat.</p><p>Il y a eu ensuite Calgary, de 2011 à 2014, un pays où personne ne se demande si l'État paiera ses dettes. Puis Moscou, où nous sommes arrivés en septembre 2014. Trois mois plus tard, le rouble s'effondrait et, dans la nuit du 15 au 16 décembre, la banque centrale portait son taux directeur de 10,5 % à 17 %. J'ai appris là que la crédibilité d'un État se paie dans la vie quotidienne. J'y suis resté sept ans, le temps d'apprendre le russe et d'en aimer la littérature.</p><p>J'ai été formé deux fois. En prépa B/L à Henri-IV, la philosophie, l'histoire et la sociologie se travaillaient à côté des statistiques et de la théorie des jeux. Puis, en parallèle de ma première année à HEC, j'ai bouclé en un an une licence de mathématiques fondamentales : mesure, topologie, probabilités. Je n'ai jamais voulu choisir. Un tableau de flux ne dit rien sans le récit politique qui l'explique, et un récit ne vaut rien s'il ne résiste pas au tableau.</p><p>Une conviction m'accompagne vers le conseil aux États : derrière chaque restructuration, il y a des coupes dans la santé et l'éducation. L'architecture de la dette souveraine est en train de se redéfinir, et l'enjeu est que ces transitions coûtent le moins possible aux populations.</p></div>
+        <ol class="steps" id="steps" aria-label="Path" hidden=""></ol>
       </div>
       <dl class="facts" id="facts" hidden=""></dl>
     </div>
@@ -136,7 +137,7 @@
       <h3>Stagiaire, Sovereign Advisory</h3>
       <p class="org">Rothschild &amp; Co <span>· À venir</span></p>
       </div></div>
-      <ul class="m"><li>Conseil aux États et entreprises publiques : financement, restructuration, conseil de politique économique.</li></ul>
+      <ul class="m"><li>Un métier partagé à peu près en trois tiers : restructuration, financement et conseil de politique économique. Autrement dit, tout le cycle financier d'un État.</li></ul>
       
       <ul class="tags" aria-label="Skills developed"></ul>
     </div></li><li class="tl">
@@ -147,8 +148,8 @@
       <h3>Founding GenAI Engineer</h3>
       <p class="org">Orso Partners <span>· Freelance</span></p>
       </div></div>
-      <ul class="m"><li>Construction de zéro de la fonction tech et IA d'un nouveau fonds de PE mid-cap, directement avec les associés. Le goulot d'étranglement n'était pas de trouver des cibles, mais qu'une même société soit examinée trois fois par trois personnes sans mémoire des deux premières. D'où le principe : la mémoire avant l'intelligence.</li><li>Portail interne hébergé sur Azure : dealflow, levée LP, chat « Ask Orso », orchestration multi-agents.</li><li>Pipeline sur 500+ teasers et IMs : extraction par LLM, dédoublonnage approximatif, enrichissement des fiches sociétés. Choix de ne pas construire de scoring des cibles : sans historique, pas de vérité terrain.</li></ul>
-      <p class="hl"><b>Fait marquant</b> Migration de 1 500+ deals historiques et 140 deals actifs vers un CRM connecté à Claude ; rédaction de la politique de gouvernance IA du fonds, signée par les associés.</p>
+      <ul class="m"><li>Construction de zéro de la fonction tech et IA d'un nouveau fonds de PE mid-cap, directement avec les associés. Le goulot d'étranglement n'était pas de trouver des cibles, mais qu'une même société soit examinée trois fois par trois personnes sans mémoire des deux premières. D'où le principe : la mémoire avant l'intelligence.</li><li>Portail interne hébergé sur Azure : dealflow, levée LP, chat « Ask Orso », orchestration multi-agents.</li><li>Pipeline sur 500+ teasers et IMs de courtiers : extraction par LLM (nom, secteur, CA, EBITDA, effectifs), dédoublonnage approximatif, enrichissement par les registres d'entreprises. Construit sous n8n pour itérer vite à deux associés, avec une migration prévue vers des services Python une fois les flux validés : on construit pour la phase où est le fonds, pas pour celle où il voudrait être.</li><li>L'erreur utile : le dédoublonnage ne portait que sur le nom, et deux filiales homonymes aux SIREN différents ont été fusionnées. Un associé l'a vu ; j'ai ajouté l'identifiant légal. C'est le meilleur argument que je connaisse pour mettre les outils entre les mains des utilisateurs tôt.</li><li>Migration de 1 500+ deals historiques et 140 deals actifs vers un CRM connecté à Claude ; rédaction de la politique de gouvernance IA du fonds, signée par les associés.</li></ul>
+      <p class="hl"><b>Fait marquant</b> Ce que j'ai refusé de construire : un modèle de scoring des cibles. Sans portefeuille historique, « un modèle de scoring sans vérité terrain, c'est un générateur de nombres aléatoires avec une jolie interface ».</p>
       <ul class="tags" aria-label="Skills developed"></ul>
     </div></li><li class="tl">
     <div class="when"><b>mai 2026 – août 2026</b>Paris</div>
@@ -159,7 +160,7 @@
       <p class="org">HEC Junior Conseil × Mistral AI <span>· Missions Zephyr et ValsAI</span></p>
       </div></div>
       <ul class="m"><li>Zephyr : 50+ cas de raisonnement financier au standard banque d'affaires (DCF, LBO, M&amp;A, FP&amp;A) construits à partir de documents SEC et de résultats réels, chacun avec prompt, réponse de référence, modèle Excel et grille d'évaluation JSON (critères atomiques, critères éliminatoires).</li><li>ValsAI : 125 cas (250 prompts) en 9 catégories et 3 niveaux de difficulté, et annotation de documents financiers.</li></ul>
-      <p class="hl"><b>Fait marquant</b> Leçon : une erreur dans une réponse de référence corrompt toutes les évaluations en aval.</p>
+      <p class="hl"><b>Fait marquant</b> Une erreur dans une réponse de référence corrompt toutes les évaluations en aval. D'où une règle que je garde depuis : confier à une IA les calculs vérifiables, jamais les arbitrages qui relèvent du jugement.</p>
       <ul class="tags" aria-label="Skills developed"></ul>
     </div></li><li class="tl">
     <div class="when"><b>janv. 2026 – juil. 2026</b>Paris</div>
@@ -169,8 +170,8 @@
       <h3>Analyste Project Finance · Financements ECA</h3>
       <p class="org">Société Générale CIB <span>· Development &amp; Structured Export Finance</span></p>
       </div></div>
-      <ul class="m"><li>Construction et stress-tests de modèles de project finance pour des deals énergie et infrastructure de 50 M€ à 2 Md€ (éolien offshore, CCPP, interconnexions, SMR) en Europe et marchés émergents : dimensionnement de dette par DSCR, sculpting, sensibilités tarif et disponibilité.</li><li>Contribution à des notes de crédit présentées en comité.</li></ul>
-      <p class="hl"><b>Fait marquant</b> Préparation des discussions de financement avec des agences de crédit export et des banques japonaises pour un projet éolien d'environ 1 GW en Asie centrale.</p>
+      <ul class="m"><li>Construction et stress-tests de modèles de project finance pour des deals énergie et infrastructure de 50 M€ à 2 Md€ (éolien offshore, CCPP, interconnexions, SMR) en Europe et marchés émergents : dimensionnement de dette par DSCR, sculpting, sensibilités tarif et disponibilité.</li><li>Contribution à des notes de crédit présentées en comité.</li><li>Préparation des discussions de financement avec des agences de crédit export et des banques japonaises pour un projet éolien d'environ 1 GW en Asie centrale ; étude des risques de convertibilité et de transfert sur le dossier égyptien qui servait de référence à l'équipe.</li></ul>
+      <p class="hl"><b>Fait marquant</b> Un contrat d'achat d'électricité n'est bancable que parce que l'État en garantit le paiement. Dans un pays émergent, le plafond d'une transaction, c'est presque toujours l'État.</p>
       <ul class="tags" aria-label="Skills developed"></ul>
     </div></li><li class="tl">
     <div class="when"><b>août 2025 – déc. 2025</b>New Delhi, Inde</div>
@@ -181,7 +182,7 @@
       <p class="org">Accuracy <span>· Due diligence, restructuring et contentieux</span></p>
       </div></div>
       <ul class="m"><li>Chiffrage du préjudice dans un litige post-transaction retardé d'environ dix ans : reconstitution de la chronologie et des flux à partir d'une data room fragmentée en anglais et hindi, et repérage de dates de référence incohérentes qui changeaient directement le montant.</li><li>Modèles de valorisation (DCF, LBO) pour des opérations transfrontalières de plus de 500 M€ ; étude du marché waste-to-energy et biocarburants avancés pour un leader indien de la chimie de spécialité.</li></ul>
-      
+      <p class="hl"><b>Fait marquant</b> Dans le modèle biocarburants, les deux variables décisives, le prix et la demande, n'étaient pas fixées par le marché mais par des décisions publiques : mandats d'incorporation, subventions.</p>
       <ul class="tags" aria-label="Skills developed"></ul>
     </div></li></ol>
     </div>
@@ -192,7 +193,7 @@
     <div class="wrap">
       <h2 id="eduTitle" class="h2" data-i18n="educationT">Formation</h2>
       <div class="edu" id="edu"><article>
-    <div class="logos"><span class="logo sq"><img src="assets/logos/polytechnique.png" alt="École polytechnique × HEC Paris" loading="lazy"></span><span class="logo"><img src="assets/logos/hec-paris.png" alt="École polytechnique × HEC Paris" loading="lazy"></span></div>
+    <div class="logos"><span class="logo"><img src="assets/logos/polytechnique.png" alt="École polytechnique × HEC Paris" loading="lazy"></span><span class="logo"><img src="assets/logos/hec-paris.png" alt="École polytechnique × HEC Paris" loading="lazy"></span></div>
     <p class="d">2026 – 2028 · Palaiseau</p>
     <h3>École polytechnique × HEC Paris</h3>
     <p class="deg">MSc X-HEC — Data Science &amp; AI</p>
@@ -248,6 +249,41 @@
     </div>
   </section>
 
+  <!-- CARNET : lettres et chiffres -->
+  <section class="band alt" id="notebook" aria-labelledby="nbTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="nbTitle" class="h2" data-i18n="notebookT">Carnet</h2>
+        <p class="muted sec-note" data-i18n="notebookNote">Lettres et chiffres : ce que je lis, ce que je calcule.</p>
+      </div>
+      <div class="notes" id="notes"><article class="note-card">
+    <p class="k">Chiffres</p><h3>Quand l'austérité fait monter la dette</h3>
+    <p class="formula">Δd ≈ x · (m · d − 1)</p>
+    
+    <p>Réduire le déficit de x points de PIB fait baisser la dette, mais le PIB recule aussi, de m·x, où m est le multiplicateur budgétaire. Si m·d dépasse 1, le ratio de dette monte à court terme. Pour la France, dont la dette atteint environ 119 % du PIB (INSEE, 2e trimestre 2026), le seuil est un multiplicateur d'environ 0,84. Or Olivier Blanchard et Daniel Leigh ont montré en 2013, au FMI, que les prévisions avaient sous-estimé les multiplicateurs pendant la crise européenne. Le contrepoint existe, l'« austérité expansionniste » de Giavazzi, Pagano puis Alesina, et c'est ce débat qui m'intéresse.</p></article><article class="note-card">
+    <p class="k">Chiffres</p><h3>Les crédits font les dépôts</h3>
+    
+    
+    <p>On apprend souvent qu'une banque prête les dépôts qu'elle reçoit. La Banque d'Angleterre a rappelé en 2014 que c'est l'inverse : accorder un crédit crée un dépôt. Ce qui limite le crédit, c'est le prix de la liquidité, le capital des banques et la demande d'emprunt. C'est pour cela que le quantitative easing n'a pas mécaniquement produit d'inflation.</p></article><article class="note-card">
+    <p class="k">Chiffres</p><h3>Le dollar ne perd pas sa place, il perd une prime</h3>
+    
+    
+    <p>Entre fin janvier et début octobre 2026, le dollar a gagné environ 6 %. Mais la hausse du taux américain à 10 ans, +1,04 point, venait presque entièrement du taux réel (+1,02) et presque pas de l'inflation anticipée (+0,02). Depuis fin septembre, le long de la courbe monte sans que le dollar suive. Ma lecture, à l'automne 2026 : le dollar garde sa place, mais perd une partie de sa prime de valeur refuge. Et si les banques centrales achètent de l'or, c'est que l'or ne dépend d'aucun État.</p></article><article class="note-card">
+    <p class="k">Lettres</p><h3>Tocqueville et la loi de finances kényane</h3>
+    
+    <blockquote><p>« Le moment le plus dangereux pour un mauvais gouvernement est d'ordinaire celui où il commence à se réformer. »</p><cite>Tocqueville, L'Ancien Régime et la Révolution (1856)</cite></blockquote>
+    <p>Tocqueville montre qu'une crise fiscale précède la Révolution. En juin 2024 au Kenya, c'est une loi de finances qui a fait descendre la jeunesse dans la rue. La dette n'est jamais seulement une affaire de ratios : c'est un contrat politique, et il se renégocie parfois dans la rue.</p></article><article class="note-card">
+    <p class="k">Lettres</p><h3>La route de la Kolyma</h3>
+    
+    
+    <p>En 2020, j'ai pris la route de la Kolyma jusqu'à Magadan. On l'appelle la « route des os » : elle a été construite par les détenus du Goulag, ceux dont parlent les Récits de la Kolyma de Varlam Chalamov. Ce voyage a nourri un exposé en russe sur Svetlana Alexievitch, prix Nobel de littérature 2015, qui a fait de la parole des témoins un genre à part entière.</p></article><article class="note-card">
+    <p class="k">Lettres</p><h3>Trois livres sur la fabrique de l'opinion</h3>
+    
+    <blockquote><p>« La manipulation consciente et intelligente des habitudes et des opinions organisées des masses est un élément important de la société démocratique. »</p><cite>Edward Bernays, Propaganda (1928), première phrase (traduction personnelle)</cite></blockquote>
+    <p>Mes trois livres préférés : Propaganda de Bernays, Le Viol des foules par la propagande politique de Serge Tchakhotine (1939) et Nous d'Evgueni Zamiatine, écrit en 1920-1921. Ils expliquent pourquoi j'ai passé une partie de 2026 à travailler sur la désinformation, côté attaque comme côté défense.</p></article></div>
+    </div>
+  </section>
+
   <!-- BEYOND -->
   <section class="band beyond" id="beyond" aria-labelledby="beyondTitle">
     <div class="wrap">
@@ -257,13 +293,11 @@
       </div>
       <div class="tiles" id="tiles"><article class="tile">
     <div class="pic"></div>
-    <p class="k">Voyages</p><h3>Là où l'État, l'énergie et l'histoire se touchent</h3><p>La route de la Kolyma jusqu'à Magadan (2020), le lac Baïkal, le Daghestan, deux semaines dans une école ouzbèke près de Samarcande.</p></article><article class="tile">
+    <p class="k">Voyages</p><h3>Là où l'État, l'énergie et l'histoire se touchent</h3><p>Deux semaines dans une école ouzbèke près de Samarcande, avec le lever du drapeau chaque matin. Un mois dans une école russe. Le lac Baïkal, le Daghestan, et beaucoup de routes en Inde pendant mes mois à New Delhi.</p></article><article class="tile">
     <div class="pic"></div>
-    <p class="k">Sport</p><h3>Rugby HEC</h3><p>Troisième ligne aile, à VII et à XV en compétition : Ovalies, Natixis Cup, Top Eight.</p></article><article class="tile">
+    <p class="k">Sport</p><h3>Rugby HEC</h3><p>Troisième ligne aile, à VII et à XV en compétition : Ovalies, Natixis Cup, Top Eight. Une bonne partie de mes amitiés à HEC a commencé sur le terrain.</p></article><article class="tile">
     <div class="pic"></div>
-    <p class="k">Lectures</p><h3>Trois livres préférés</h3><p>Propaganda (Bernays), Le Viol des foules (Tchakhotine), Nous (Zamiatine). Et la littérature russe : Dostoïevski, Chalamov, Soljenitsyne, Alexievitch.</p></article><article class="tile">
-    <div class="pic"></div>
-    <p class="k">Sujets de fond</p><h3>Ce qui m'occupe l'esprit</h3><p>La mécanique de la dette souveraine, l'architecture monétaire internationale (dollar, or, stablecoins), les chocs énergétiques et les émergents, et l'effet de l'IA sur les bases fiscales.</p></article><article class="tile">
+    <p class="k">Chez moi</p><h3>Un salon russe</h3><p>Samovars, matriochkas, une étoile rouge soviétique et une plaque de la ruelle Varsonofievski, voisine de la Loubianka. Deux grandes bibliothèques se font face : le russe d'un côté, les classiques français, la religion et les sciences de l'autre. On y reçoit, et on y danse le rock.</p></article><article class="tile">
     <div class="pic"></div>
     <p class="k">Engagement</p><h3>HEC Tech Nexus</h3><p>Président, à la tête de plus de 40 membres qui construisent des outils d'IA et de ML pour le campus. Membre aussi d'HEC Bourse, d'HESquared et d'HEC Latin America.</p></article></div>
       <div class="gallery" id="gallery"><figure class="ph-item">
@@ -320,10 +354,10 @@
   <button type="button" id="phToggle">Masquer les repères</button>
 </div>
 
-<script src="js/content.js?v=25"></script>
-<script src="js/posts.js?v=25"></script>
-<script src="js/main.js?v=25"></script>
-<script src="js/nav.js?v=25"></script>
+<script src="js/content.js?v=26"></script>
+<script src="js/posts.js?v=26"></script>
+<script src="js/main.js?v=26"></script>
+<script src="js/nav.js?v=26"></script>
 
 
 </body></html>

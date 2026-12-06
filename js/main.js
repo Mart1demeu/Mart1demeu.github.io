@@ -6,13 +6,13 @@
 
   /* ---------- langues (FR / EN) ---------- */
   const UI = {
-    en: { skip: "Skip to content", about: "About", work: "Work", experience: "Experience", education: "Education", skills: "Skills", beyond: "Beyond",
+    en: { skip: "Skip to content", about: "About", work: "Work", experience: "Experience", education: "Education", skills: "Skills", beyond: "Beyond", notebook: "Notebook", notebookT: "Notebook", notebookNote: "Letters and numbers: what I read, what I calculate.",
       hello: "Hello, I'm", discover: "Discover my work", touch: "Get in touch", now: "Currently", updated: "Updated", aboutT: "About me",
       workT: "Selected work", experienceT: "Experience", educationT: "Education", skillsT: "Skills", beyondT: "Beyond work",
       beyondNote: "The person behind the CV.", talk: "Let's talk.", copy: "Copy", copied: "Copied ✓", copyFail: "Select & copy", top: "Back to top ↑",
       all: "All", goal: "Goal", role: "My role", results: "Results", code: "Code", demo: "Live demo", paper: "Read the note",
       highlight: "Highlight", blog: "Blog", writingT: "Writing", allPostsR: "All posts →", linksTodo: "Liens GitHub / démo à ajouter", photoTodo: "Photo à ajouter : assets/portrait.jpg" },
-    fr: { skip: "Aller au contenu", about: "À propos", work: "Projets", experience: "Expériences", education: "Formation", skills: "Compétences", beyond: "Au-delà",
+    fr: { skip: "Aller au contenu", about: "À propos", work: "Projets", experience: "Expériences", education: "Formation", skills: "Compétences", beyond: "Au-delà", notebook: "Carnet", notebookT: "Carnet", notebookNote: "Lettres et chiffres : ce que je lis, ce que je calcule.",
       hello: "Bonjour, je suis", discover: "Découvrir mon travail", touch: "Me contacter", now: "En ce moment", updated: "Mis à jour", aboutT: "Qui suis-je ?",
       workT: "Projets choisis", experienceT: "Expériences", educationT: "Formation", skillsT: "Compétences", beyondT: "Au-delà du parcours",
       beyondNote: "La personne derrière le CV.", talk: "Parlons-en.", copy: "Copier", copied: "Copié ✓", copyFail: "Sélectionne et copie", top: "Haut de page ↑",
@@ -94,6 +94,7 @@
   $("aboutLead").innerHTML = t(A.lead);
   $("aboutParas").innerHTML = (A.paragraphs || []).map((p) => `<p>${t(p)}</p>`).join("");
   $("steps").innerHTML = (A.steps || []).map((st) => `<li><p class="sw">${t(st.when)}</p><h3>${t(st.title)}</h3><p>${t(st.text)}</p></li>`).join("");
+  $("steps").hidden = !(A.steps || []).length;
   $("facts").hidden = !(A.facts || []).length;
   $("facts").innerHTML = (A.facts || []).map((f) => `<div><dt>${t(f.k)}</dt><dd>${t(f.v)}</dd></div>`).join("");
 
@@ -153,6 +154,15 @@
   $("skillGrid").innerHTML = (S.skills || []).map((g) => `<div class="skill"><h3>${t(g.group)}</h3><ul>
     ${(g.items || []).map((s) => `<li><span>${t(s.name)}</span>${s.level ? `<span class="lvl" role="img" aria-label="Level ${s.level} of 5">${[1, 2, 3, 4, 5].map((n) => `<i class="${n <= s.level ? "f" : ""}"></i>`).join("")}</span>` : ""}</li>`).join("")}
   </ul></div>`).join("");
+
+  /* ---------- CARNET ---------- */
+  const NB = S.notebook || [];
+  $("notebook").hidden = !NB.length;
+  $("notes").innerHTML = NB.map((n) => `<article class="note-card">
+    <p class="k">${t(n.kind)}</p><h3>${t(n.title)}</h3>
+    ${has(n.formula) ? `<p class="formula">${t(n.formula)}</p>` : ""}
+    ${n.quote && has(n.quote.text) ? `<blockquote><p>${t(n.quote.text)}</p><cite>${t(n.quote.src)}</cite></blockquote>` : ""}
+    <p>${t(n.text)}</p></article>`).join("");
 
   /* ---------- BEYOND ---------- */
   $("tiles").innerHTML = (S.beyond || []).map((b, i) => `<article class="tile">
